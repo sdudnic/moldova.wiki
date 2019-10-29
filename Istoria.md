@@ -1,0 +1,109 @@
+# Denumirea obiectului școlar de istorie națională în Republica Moldova
+în contextul diversității etnice și egalității elevilor
+
+> Documentul, în original în limba româna, va fi tradus în [rusă](/istoria_ru.md), [engleză](/istoria_en.md) și [franceză](/istoria_fr.md). 
+
+### Preambul
+Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova. Ministerul impune, în curriculum ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - Istoria Românilor - numit în cinstea unei etnii, ce acumulează de-abia 7% din populație - etnia Română.
+Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
+Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit sa aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidenta fapte obiective, și nu atitudini personale ale autorilor. Ne propunem sa ne focalizam deci exclusiv asupra denumirii obiectului.
+
+## 1. Istoricul întrebării
+
+### 1.1 Cum s-a ajuns la asa situație?
+Scurt istoric al R. Moldova în contextul formării etnice.
+Triburile Dacice. Originea notiunii de "roman". Formarea statelor medievale Valahia si Moldova si reunificarea acestora in Romania. Interpretarea notiunii de "state romanesti". Formarea Basarabiei si rolul ei in crearea statului Republica Moldova. Intrarea Basarabiei sub administratia Romana in 1918. Crearea RSSM si formarea la baza acesteia a RM. 
+
+In acest SCURT paragraf nu se incerca de a convinge cititorul de apartenanta sau ne-apartenenta Moldovenilor la natiunea / etnia romana. Se explica doar de unde apare in Moldova notiunea de "istoria romanilor". se va omite utilizarea atributelor calificative ca "fals/a", "adevarat/a". Cititorul nu trebuie sa faca concluzii, doar sa inteleaga cauza denumirii obiectului. 
+
+### 1.2 Ce s-a făcut pentru a remedia situația?
+Acțiunile făcute de organizații guvernamentale și non-guvernamentale și rezultatele lor. 
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de catre parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - “Istorie -  curs integrat”. Dl Stepaniuc Victor, în calitate de (deputat / vice-prim-ministru? ) Moldovean de atunci, a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis “Istoria - curs integrat”. 
+In 2010 Ministerul Educatei din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
+In 2012, Asociaţia Istoricilor şi Politologilor PRO-Moldova, in frunte cu directorul exiecutiv al acesteia, istoricul Sergiu Nazaria, se adreseaza cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educaţiei privind introducerea în programele şcolare a obiectului "Istoria Românilor". Curtea examenezaza cererea pe 7 septembrie si respinge acţiunea, considerând-o nefondată şi care nu ţine de competenţa ei. Asociatia depune atunci un recurs la Curtea Supremă de Justiţie actiunile continua pana in 2014, fara niciun rezultat. 
+
+## 2. Starea actuală de lucruri
+
+Pe când în Republica Moldova există o limba oficială (oficial "moldovenească", academic - "româna"), consfințită în Constituția Republicii, nu se constata nicio etnie oficială.
+Cu toate ca nu exista nicio etnie oficială, vom descrie componența etnică a populației Republicii Moldova conform rezultatelor recensământului național, pentru a ne pune în contextul problemei și a vedea care e specificul etnic al populației la momentul actual.
+În următorul tabel, sunt prezentate cifrele oficiale ale recensământului populației, din 2004 și 2014, declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea:
+Moldovenii așadar s-au declarat în cadrul ultimului recensământ, din 2014, 73.5% din populație, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Este opinia directă, bruta, declarata a populației, fără a trece prin filtrul subiectiv a unor particulari, sau grupuri "științifice", politice, sau de alta natura.
+
+## 3. De ce e important de făcut ceva acum?
+
+Descrierea mai detaliată a următoarelor:
+Elevii din R. Moldova de etnie ne-română sunt puși în situație de inferioritate de mult (cât?) timp deja;
+Impunere a unui punct de vedere subiectiv la nivel de stat: Etnia română practic se impune de stat, implicit și explicit; etnicilor ce se considera actualmente moldoveni, nu li se lasă nicio alegere;
+Suveranitatea Moldovei sub semnul întrebării: În caz dacă elevii moldoveni se vor asocia cu etnia română din ce în ce mai mult, existența statului Republica Moldova se va pune din ce în ce mai mult sub semnul întrebării: la ce trebuie două state vecine cu aceeași etnie?
+
+## 4. De ce am putea constata o discriminare?
+
+Este un moment de profundă confuzie pentru părinții și elevii ce se considera Evrei, Moldoveni, Ucraineni, Ruși, Găgăuzi, sa explice copiilor la o vârstă fragedă, de ce trebuie sa învețe anume despre "români".
+In opinia noastră situația nu ar fi cu nimic mai avantajoasa dacă acest obiect s-ar numi "Istoria Moldovenilor", "Istoria Ucrainenilor" sau "Istoria Romilor" - în oricare din cazuri ar fi lezate sentimentele etnice ale celorlalte etnii, ce s-ar simți etnii "aparte", istoria cărora nu se merita de a fi inclusă în denumire a unui obiect școlar din unele sau altele motive.
+Amintesc doar articolul 3 din "Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960"
+ARTICOLUL 3
+În scopul de a elimina sau preveni orice discriminare în sensul prezenței Convenții, statele participante își iau angajamentul:
+a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
+(articol, ce era utilizat de CEDO împotriva Moldovei și Rusiei pentru cauza școlilor din Transnistria cu predare în grafia latină) precum și alte articole și convenții ce nu le voi lista aici pentru concizia mesajului.
+Deci întrebarea este dacă acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
+
+## 5. Precedente internaționale
+Aici se vor descrie exemple din practica internațională similare cu situația din RM.
+Nota: Exemplele trebuie sa fie localizate în timp și spațiu.
+
+## 6. Mecanisme de redresare
+
+### 6.1 Cine poate influența situația
+
+Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
+O adresare către Președintele Republicii Moldova a fost deja făcută în acest sens, fără nici un răspuns la aceasta zi, însă după redactarea acestei scrisori îi vom re-adresa apelul, pentru a-i da mai multe texte de referință și mecanisme de influență asupra Ministerului, pe care, înțelegem bine, nu-l poate influența direct.
+În cazul, foarte probabil, în care ministerul nu va considera aceasta întrebare drept prioritară, sau problematică, se va face o adresare la grupul de asociații ce lupta pentru egalitate în Europa "European Directory of Equality Bodies", agenția specializata a UE "European Union Agency for Fundamental Rights/Agence des droits fondamentaux de l'Union européenne", agențiile și departamentele specializate ale Consiliului Europei, Curții Europene pentru Drepturile Omului, OSCE, ONU, în paralel, pentru a influența Guvernul, și respectiv, Ministerul pentru a face pași în acest domeniu.
+Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom remarca că pentru a preveni orice încercări de presiuni din partea organismelor naționale asupra grupului de inițiativă, se va face apel inițial către organismele internaționale, și doar apoi la cele naționale:
+    
+#### Internațional (pentru înregistrarea problemei, informare și influențare)
+
+- ONU (Organizația Națiunilor Unite)
+  - UNESCO
+- Oficiul Înaltului Comisar ONU pentru Drepturile Omului;
+- UE
+  - Agenția pentru Drepturi Fundamentale a Uniunii Europene, FRA - European Union Agency for Fundamental Rights;
+- Consiliului Europei 
+  - Comisia Europeană împotriva Rasismului și Intoleranței;
+  - Comisarul pentru Drepturile Omului al Consiliului Europei;
+- Curtea Europeană pentru Drepturile Omului;
+- OSCE (a preciza departamentul concret);
+- Grupul de asociații ce lupta pentru egalitate în Europa "European Directory of Equality Bodies";
+- Child Rights International Network (CRIN, Londra)
+- Suedia
+  - Guvernul? Suediei
+- Danemarca
+  - Guvernul? Danemarcei
+- România
+  - Consiliul Național pentru Combaterea Discriminării;
+
+#### Moldova (pentru suport)
+
+Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova;
+Societatea Internațională a Drepturilor Omului, Secția din Republica Moldova;
+Biroul Relații Interetnice al Republicii Moldova;
+Promo LEX;
+Centrul pentru drepturile omului din Moldova (Ombudsman.md, sau Oficiul Avocatului Poporului din Moldova);
+Oficiul ONU pentru Drepturile Omului Moldova;
+Delegația Uniunii Europene în Republica Moldova;
+Consiliul Europei Oficiul în Moldova;
+Misiunea OSCE în Moldova;
+UNICEF Moldova;
+CReDO – Centrul de Resurse pentru Drepturile Omului;
+Asociația obștească "Juriștii pentru Drepturile Omului";
+Fundația Est-Europeană
+
+#### Moldova (pentru a informa)
+
+Guvernul Republicii Moldova (Prim Ministrul, Ministerul Educației, Culturii și Cercetării);
+Parlamentul Republicii Moldova;
+Președinția Republicii Moldova;
+
+### 6.2 Cum se poate redresa situația
+
+Se propune redenumirea obiectului școlar de istorie în una din variantele "Istoria națională", "Istoria Moldovei", sau "Istoria Republicii Moldova".
+Toate aceste denumiri nu pun în evidenta vreo etnie, și evidențiază specificul obiectului, fata de obiectul paralel "Istoria Universală", menit sa descrie istoria civilizației umane în context general.

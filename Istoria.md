@@ -83,25 +83,25 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 
 #### Moldova (pentru suport)
 
-Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova;
-Societatea Internațională a Drepturilor Omului, Secția din Republica Moldova;
-Biroul Relații Interetnice al Republicii Moldova;
-Promo LEX;
-Centrul pentru drepturile omului din Moldova (Ombudsman.md, sau Oficiul Avocatului Poporului din Moldova);
-Oficiul ONU pentru Drepturile Omului Moldova;
-Delegația Uniunii Europene în Republica Moldova;
-Consiliul Europei Oficiul în Moldova;
-Misiunea OSCE în Moldova;
-UNICEF Moldova;
-CReDO – Centrul de Resurse pentru Drepturile Omului;
-Asociația obștească "Juriștii pentru Drepturile Omului";
-Fundația Est-Europeană
+* Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova;
+* Societatea Internațională a Drepturilor Omului, Secția din Republica Moldova;
+* Biroul Relații Interetnice al Republicii Moldova;
+* Promo LEX;
+* Centrul pentru drepturile omului din Moldova (Ombudsman.md, sau Oficiul Avocatului Poporului din Moldova);
+* Oficiul ONU pentru Drepturile Omului Moldova;
+* Delegația Uniunii Europene în Republica Moldova;
+* Consiliul Europei Oficiul în Moldova;
+* Misiunea OSCE în Moldova;
+* UNICEF Moldova;
+* CReDO – Centrul de Resurse pentru Drepturile Omului;
+* Asociația obștească "Juriștii pentru Drepturile Omului";
+* Fundația Est-Europeană
 
 #### Moldova (pentru a informa)
 
-Guvernul Republicii Moldova (Prim Ministrul, Ministerul Educației, Culturii și Cercetării);
-Parlamentul Republicii Moldova;
-Președinția Republicii Moldova;
+* Guvernul Republicii Moldova (Prim Ministrul, Ministerul Educației, Culturii și Cercetării);
+* Parlamentul Republicii Moldova;
+* Președinția Republicii Moldova;
 
 ### 6.2 Cum se poate redresa situația
 

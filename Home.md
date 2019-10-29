@@ -1,3 +1,3 @@
 Welcome to the Moldova wiki!
 
-You can edit the original ([Romanian](/serge978/Moldova/wiki/Istoria)) version of the article, or its translations: [English](/serge978/Moldova/wiki/History), [French](/serge978/Moldova/wiki/Histoire), or [Russian](/serge978/Moldova/wiki/Istorija) ones.
+You can edit the original ([Romanian](/serge987/Moldova/wiki/Istoria)) version of the article, or its translations: [English](/serge987/Moldova/wiki/History), [French](/serge987/Moldova/wiki/Histoire), or [Russian](/serge987/Moldova/wiki/Istorija) ones.

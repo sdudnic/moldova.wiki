@@ -1,10 +1,10 @@
 # Denumirea obiectului școlar de istorie națională în Republica Moldova
 în contextul diversității etnice și egalității elevilor
 
-> Documentul, în original în limba româna, va fi tradus în [rusă](../%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F), [engleză](../hisotry) și [franceză](../histoire). 
+> Documentul, original în limba română, va fi tradus în [rusă](../%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F), [engleză](../hisotry) și [franceză](../histoire), după finalizarea originalului. 
 
 ### Preambul
-Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova. Ministerul impune, în curriculum ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - Istoria Românilor - numit în cinstea unei etnii, ce acumulează de-abia 7% din populație - etnia Română.
+Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova. Ministerul impune, în curriculum-ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamata de 7% din populația tării.
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
 Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit sa aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidenta fapte obiective, și nu atitudini personale ale autorilor. Ne propunem sa ne focalizam deci exclusiv asupra denumirii obiectului.
 
@@ -12,18 +12,18 @@ Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istori
 
 ### 1.1 Cum s-a ajuns la asa situație?
 Scurt istoric al R. Moldova în contextul formării etnice.
-Triburile Dacice. Originea notiunii de "roman". Formarea statelor medievale Valahia si Moldova si reunificarea acestora in Romania. Interpretarea notiunii de "state romanesti". Formarea Basarabiei si rolul ei in crearea statului Republica Moldova. Intrarea Basarabiei sub administratia Romana in 1918. Crearea RSSM si formarea la baza acesteia a RM. 
+Triburile Dacice. Originea noțiunii de "român". Formarea statelor medievale Valahia și Moldova și reunificarea acestora în România. Interpretarea noțiunii de "state românești". Formarea Basarabiei și rolul ei în crearea statului Republica Moldova. Intrarea Basarabiei sub administrația Româna în 1918. Crearea RSSM și formarea la baza acesteia a RM. 
 
-In acest SCURT paragraf nu se incerca de a convinge cititorul de apartenanta sau ne-apartenenta Moldovenilor la natiunea / etnia romana. Se explica doar de unde apare in Moldova notiunea de "istoria romanilor". se va omite utilizarea atributelor calificative ca "fals/a", "adevarat/a". Cititorul nu trebuie sa faca concluzii, doar sa inteleaga cauza denumirii obiectului. 
+In acest SCURT paragraf nu se încerca de a convinge cititorul de apartenența sau ne-apartenența Moldovenilor la națiunea / etnia româna. Se explica doar de unde apare in Moldova noțiunea de "istoria românilor". Se va omite utilizarea atributelor calificative ca "fals/a", "adevarat/a". Cititorul nu trebuie sa facă concluzii, doar sa înțeleagă cauza denumirii obiectului de către funcționari de la Ministerul Educației. 
 
 ### 1.2 Ce s-a făcut pentru a remedia situația?
 Acțiunile făcute de organizații guvernamentale și non-guvernamentale și rezultatele lor. 
 
-Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de catre parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - “Istorie -  curs integrat”. Dl Stepaniuc Victor, în calitate de (deputat / vice-prim-ministru? ) Moldovean de atunci, a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis “Istoria - curs integrat”. 
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - “Istorie -  curs integrat”. Dl Stepaniuc Victor, în calitate de (deputat / vice-prim-ministru? ) Moldovean de atunci, a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis “Istoria - curs integrat”. 
 
 In 2010 Ministerul Educatei din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
 
-In 2012, Asociaţia Istoricilor şi Politologilor PRO-Moldova, in frunte cu directorul exiecutiv al acesteia, istoricul Sergiu Nazaria, se adreseaza cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educaţiei privind introducerea în programele şcolare a obiectului "Istoria Românilor". Curtea examenezaza cererea pe 7 septembrie si respinge acţiunea, considerând-o nefondată şi care nu ţine de competenţa ei. Asociatia depune atunci un recurs la Curtea Supremă de Justiţie actiunile continua pana in 2014, fara niciun rezultat. 
+In 2012, Asociația Istoricilor și Politologilor PRO-Moldova, în frunte cu directorul executiv al acesteia, istoricul Sergiu Nazaria, se adresează cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educației privind introducerea în programele școlare a obiectului "Istoria Românilor". Curtea examinează cererea pe 7 septembrie și respinge acțiunea, considerând-o nefondată și care nu ține de competența ei. Asociația depune atunci un recurs la Curtea Supremă de Justiție acțiunile continua pana în 2014, fără niciun rezultat. 
 
 ## 2. Starea actuală de lucruri
 

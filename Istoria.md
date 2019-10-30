@@ -18,8 +18,11 @@ In acest SCURT paragraf nu se incerca de a convinge cititorul de apartenanta sau
 
 ### 1.2 Ce s-a făcut pentru a remedia situația?
 Acțiunile făcute de organizații guvernamentale și non-guvernamentale și rezultatele lor. 
+
 Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de catre parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - “Istorie -  curs integrat”. Dl Stepaniuc Victor, în calitate de (deputat / vice-prim-ministru? ) Moldovean de atunci, a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis “Istoria - curs integrat”. 
+
 In 2010 Ministerul Educatei din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
+
 In 2012, Asociaţia Istoricilor şi Politologilor PRO-Moldova, in frunte cu directorul exiecutiv al acesteia, istoricul Sergiu Nazaria, se adreseaza cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educaţiei privind introducerea în programele şcolare a obiectului "Istoria Românilor". Curtea examenezaza cererea pe 7 septembrie si respinge acţiunea, considerând-o nefondată şi care nu ţine de competenţa ei. Asociatia depune atunci un recurs la Curtea Supremă de Justiţie actiunile continua pana in 2014, fara niciun rezultat. 
 
 ## 2. Starea actuală de lucruri

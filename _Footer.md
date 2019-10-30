@@ -1,1 +1,1 @@
-custom _footer_
+Studiu: obiectul școlar "Istoria Românilor" în Republica Moldova

@@ -27,31 +27,33 @@ In 2012, Asociaţia Istoricilor şi Politologilor PRO-Moldova, in frunte cu dire
 
 ## 2. Starea actuală de lucruri
 
-Pe când în Republica Moldova există o limba oficială (oficial "moldovenească", academic - "româna"), consfințită în Constituția Republicii, nu se constata nicio etnie oficială.
-Cu toate ca nu exista nicio etnie oficială, vom descrie componența etnică a populației Republicii Moldova conform rezultatelor recensământului național, pentru a ne pune în contextul problemei și a vedea care e specificul etnic al populației la momentul actual.
-În următorul tabel, sunt prezentate cifrele oficiale ale recensământului populației, din 2004 și 2014, declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
+Pe când în Republica Moldova există o limba oficială - moldovenească (internațional și academic cunoscută sub denumirea de "română"), consfințită în Constituția Republicii, nu se constată nicio etnie oficială.
+
+Componența etnică a populației Republicii Moldova, conform rezultatelor recensământului național, este prezentată în următorul tabel, în care aflăm cifrele oficiale ale recensământului populației din 2004 și 2014. Recensământul înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
 
 _Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul National de Statistica al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_  
 ![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/image.png)
 
-Moldovenii așadar s-au declarat în cadrul ultimului recensământ, din 2014, 73.5% din populație, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Este opinia directă, bruta, declarata a populației, fără a trece prin filtrul subiectiv a unor particulari, sau grupuri "științifice", politice, sau de alta natura.
+Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-au declarat 73.5% din cetățeni, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Subliniem ca este opinia directă, brută, declarată a cetățenilor. Nu este aplicat niciun filtru subiectiv a unor "experți" individuali, sau grupuri "științifice", politice, sau de altă natură.
 
 ## 3. De ce e important de făcut ceva acum?
 
 Descrierea mai detaliată a următoarelor:
-Elevii din R. Moldova de etnie ne-română sunt puși în situație de inferioritate de mult (cât?) timp deja;
-Impunere a unui punct de vedere subiectiv la nivel de stat: Etnia română practic se impune de stat, implicit și explicit; etnicilor ce se considera actualmente moldoveni, nu li se lasă nicio alegere;
-Suveranitatea Moldovei sub semnul întrebării: În caz dacă elevii moldoveni se vor asocia cu etnia română din ce în ce mai mult, existența statului Republica Moldova se va pune din ce în ce mai mult sub semnul întrebării: la ce trebuie două state vecine cu aceeași etnie?
+* Elevii din R. Moldova de etnie ne-română sunt puși în situație de inferioritate de mult (cât?) timp deja;
+* Impunere a unui punct de vedere subiectiv la nivel de stat: Etnia română practic se impune de stat, implicit și explicit; etnicilor ce se considera actualmente moldoveni, nu li se lasă nicio alegere;
+* Suveranitatea Moldovei sub semnul întrebării: În caz dacă elevii moldoveni se vor asocia cu etnia română din ce în ce mai mult, existența statului Republica Moldova se va pune din ce în ce mai mult sub semnul întrebării: la ce trebuie două state vecine cu aceeași etnie?
 
 ## 4. De ce am putea constata o discriminare?
 
 Este un moment de profundă confuzie pentru părinții și elevii ce se considera Evrei, Moldoveni, Ucraineni, Ruși, Găgăuzi, sa explice copiilor la o vârstă fragedă, de ce trebuie sa învețe anume despre "români".
 In opinia noastră situația nu ar fi cu nimic mai avantajoasa dacă acest obiect s-ar numi "Istoria Moldovenilor", "Istoria Ucrainenilor" sau "Istoria Romilor" - în oricare din cazuri ar fi lezate sentimentele etnice ale celorlalte etnii, ce s-ar simți etnii "aparte", istoria cărora nu se merita de a fi inclusă în denumire a unui obiect școlar din unele sau altele motive.
-Amintesc doar articolul 3 din "Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960"
-ARTICOLUL 3
-În scopul de a elimina sau preveni orice discriminare în sensul prezenței Convenții, statele participante își iau angajamentul:
-a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
-(articol, ce era utilizat de CEDO împotriva Moldovei și Rusiei pentru cauza școlilor din Transnistria cu predare în grafia latină) precum și alte articole și convenții ce nu le voi lista aici pentru concizia mesajului.
+
+Aducem un extras din "Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960":
+> ARTICOLUL 3    
+> În scopul de a elimina sau preveni orice discriminare în sensul prezenței Convenții, statele participante își iau angajamentul:  
+> a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
+Acest articol, era utilizat de CEDO în cazul procesului profesorilor din Transnistria împotriva Moldovei și Rusiei pentru cauza școlilor cu predare în grafia latină).
+
 Deci întrebarea este dacă acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
 ## 5. Precedente internaționale

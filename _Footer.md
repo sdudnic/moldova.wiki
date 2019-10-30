@@ -1,1 +1,3 @@
-Studiu: obiectul școlar "Istoria Românilor" în Republica Moldova
+You can edit the original, [Romanian](../../wiki/ro) version of the article, or its translations: [English](../../wiki/en), [French](../../wiki/fr), or [Russian](../../wiki/ru) ones
+
+(c) 2019 "Studiu: obiectul școlar "Istoria Românilor" în Republica Moldova"

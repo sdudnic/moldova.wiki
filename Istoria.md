@@ -30,7 +30,8 @@ In 2012, Asociaţia Istoricilor şi Politologilor PRO-Moldova, in frunte cu dire
 Pe când în Republica Moldova există o limba oficială (oficial "moldovenească", academic - "româna"), consfințită în Constituția Republicii, nu se constata nicio etnie oficială.
 Cu toate ca nu exista nicio etnie oficială, vom descrie componența etnică a populației Republicii Moldova conform rezultatelor recensământului național, pentru a ne pune în contextul problemei și a vedea care e specificul etnic al populației la momentul actual.
 În următorul tabel, sunt prezentate cifrele oficiale ale recensământului populației, din 2004 și 2014, declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
-Fig. 1 Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul National de Statistica a Moldovei, statistica.md, Rezultatele recensământului populației din 2014) 
+
+_Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul National de Statistica a Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_  
 ![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/image.png)
 
 Moldovenii așadar s-au declarat în cadrul ultimului recensământ, din 2014, 73.5% din populație, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Este opinia directă, bruta, declarata a populației, fără a trece prin filtrul subiectiv a unor particulari, sau grupuri "științifice", politice, sau de alta natura.

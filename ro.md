@@ -4,7 +4,7 @@
 > Documentul, original în limba română, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
-Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova. Ministerul impune, în curriculum-ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamata de 7% din populația tării.
+Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Învățământului). Ministerul impune, în curricula-ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamata de 7% din populația tării.
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
 Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit sa aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidenta fapte obiective, și nu atitudini personale ale autorilor. Ne propunem sa ne focalizam deci exclusiv asupra denumirii obiectului.
 
@@ -18,6 +18,9 @@ In acest SCURT paragraf nu se încerca de a convinge cititorul de apartenența s
 Teritoriul actualei Moldove este locuit din vremea paleolitica. In sec. IV - III î.Hr. pe interfluviul Nistru-Prut, s-au așezat geții (geto-dacii) - unul dintre grupurile triburilor tracilor nordici. La sfârșitul sec. III - începutul sec. II î.Hr. teritoriul geților este invadat de către triburi de bastarii sau galateni.
 
 Istoria Moldovei medievale începe în 1359. Din 1812, au intrat în concurență, pentru locuitorii acestui teritoriu, două concepții identitare potrivnice: «românismul» care promova unirea politică și culturală a tuturor vorbitorilor graiurilor est-romanice indiferent de împărățiile ale căror supuși erau (Imperiul Habsburgic, Imperiul Rus sau Imperiul Otoman), și «moldovenismul» susținut de autoritățile rusești, care (fără să fie încă astfel denumit în acele vremi) promova deosebirea și despărțirea culturală și politică a vorbitorilor graiurilor est-romanice supuși ai « Țarului tuturor Rusiilor », de ceilalți. Istoria Republicii Moldova ca stat independent începe cu 106 ani mai târziu, în 1918, când gubernia Basarabiei se constituie ca Republică democrată moldovenească. Această istorie se prelungește ca provincie a României (sub numele de Basarabia, 1918-1940 și 1941-1944) și ca republică unională sovietică (RSSM, 1940-1941 și 1944-1991), în timp ce pe malul stîng al Nistrului, i se adaugă istoria regiunii autonome moldovenești din cadrul Ucrainei sovietice (1924-1940). 
+In prezent, porțiuni ale Principatului Moldovei medievale fac parte din teritoriile României Republicii Moldova și Ucrainei. Unele fracțiuni naționaliste moldovene doresc unirea acestor teritorii în cadrul "Moldovei Mari". Alte fracțiuni naționaliste românești pledează pentru unirea Republicii Moldova cu România în cadrul "României Mari". Problema Transnistriei separatiste şi a Găgăuziei creează în continuare tensiune internă şi contradicţii cu privire la definirea identităţii
+lingvistice, culturale şi naţionale moldoveneşti.
+
 
 ### 1.2 Ce s-a făcut pentru a remedia situația?
 Acțiunile făcute de organizații guvernamentale și non-guvernamentale și rezultatele lor. 
@@ -30,7 +33,7 @@ In 2012, Asociația Istoricilor și Politologilor PRO-Moldova, în frunte cu dir
 
 ## 2. Starea actuală de lucruri
 
-Pe când în Republica Moldova există o limba oficială - moldovenească (internațional și academic cunoscută sub denumirea de "română"), consfințită în Constituția Republicii, nu se constată nicio etnie oficială.
+Pe când în Republica Moldova există o limba oficială - moldovenească (cunoscută și sub denumirea de "română"), consfințită în Constituția Republicii, nu se constată nicio etnie oficială.
 
 Componența etnică a populației Republicii Moldova, conform rezultatelor recensământului național, este prezentată în următorul tabel, în care aflăm cifrele oficiale ale recensământului populației din 2004 și 2014. Recensământul înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
 
@@ -68,6 +71,12 @@ Nota: Exemplele trebuie sa fie localizate în timp și spațiu.
 ### 6.1 Cine poate influența situația
 
 Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
+Conform Legii Învăţămîntului şi în limitele regulamentelor curente ale proiectului Guvernului
+Modovei/Băncii Mondiale, problemele curriculare (procedurile de implementare şi politici) ţin de
+competenţa Ministerului Învăţămîntului şi sînt soluţionate la nivelul structurilor sale abilitate. Ministerul
+Învăţămîntului – prin intermediul Colegiului său „Consiliul de Conducere” – are un rol primordial în
+implementarea politicii educaţionale, determinînd şi promovînd noul concept în domeniul învăţămîntului,
+precum şi direcţiile principale de învăţămînt naţional.
 O adresare către Președintele Republicii Moldova a fost deja făcută în acest sens, fără nici un răspuns la aceasta zi, însă după redactarea acestei scrisori îi vom re-adresa apelul, pentru a-i da mai multe texte de referință și mecanisme de influență asupra Ministerului, pe care, înțelegem bine, nu-l poate influența direct.
 În cazul, foarte probabil, în care ministerul nu va considera aceasta întrebare drept prioritară, sau problematică, se va face o adresare la grupul de asociații ce lupta pentru egalitate în Europa "European Directory of Equality Bodies", agenția specializata a UE "European Union Agency for Fundamental Rights/Agence des droits fondamentaux de l'Union européenne", agențiile și departamentele specializate ale Consiliului Europei, Curții Europene pentru Drepturile Omului, OSCE, ONU, în paralel, pentru a influența Guvernul, și respectiv, Ministerul pentru a face pași în acest domeniu.
 Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom remarca că pentru a preveni orice încercări de presiuni din partea organismelor naționale asupra grupului de inițiativă, se va face apel inițial către organismele internaționale, și doar apoi la cele naționale:
@@ -82,6 +91,7 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 - Consiliului Europei 
   - Comisia Europeană împotriva Rasismului și Intoleranței;
   - Comisarul pentru Drepturile Omului al Consiliului Europei;
+- Organizația pentru Cooperare și Dezvoltare Economică / Organisation de coopération et de développement économiques;
 - Curtea Europeană pentru Drepturile Omului;
 - OSCE (a preciza departamentul concret);
 - Grupul de asociații ce lupta pentru egalitate în Europa "European Directory of Equality Bodies";
@@ -119,3 +129,10 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 
 Se propune redenumirea obiectului școlar de istorie în una din variantele "Istoria națională", "Istoria Moldovei", sau "Istoria Republicii Moldova".
 Toate aceste denumiri nu pun în evidenta vreo etnie, și evidențiază specificul obiectului, fata de obiectul paralel "Istoria Universală", menit sa descrie istoria civilizației umane în context general.
+
+## 7 Bibliografie
+
+### 7.1 Istorie
+
+### 7.2 Educație
+* Thematic review of national policies for education - Moldova, 2002 

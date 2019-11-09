@@ -69,8 +69,12 @@ Acest articol, era utilizat de CEDO în cazul procesului profesorilor din Transn
 Deci întrebarea este dacă acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
 ## 5. Precedente internaționale
-Aici se vor descrie exemple din practica internațională similare cu situația din RM.
-Nota: Exemplele trebuie sa fie localizate în timp și spațiu.
+
+Istoria se studiază în toate statele europene. Pentru elevii cu vârste între 10 şi 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferenţele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum şi în ceea ce priveşte vârsta la care istoria devine obiect de studiu opţional (14, 15 sau 17 ani). Alte diferenţe se referă la timpul de învăţare alocat săptămânal (între 45 şi peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum şi la modelul de construire al programelor şcolare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menţionat se referă la tendinţele comune cu privire la finalităţile studiului istoriei – înţelegerea de către elevi a lumii în care trăiesc, contribuţia la dezvoltarea cetăţeniei europene şi la dezvoltarea gândirii critice, precum şi la renunţarea la criteriul cronologic de organizare a conţinuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+
+
+In Romania vecina, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Romanilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academica din țara [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
+
 
 ## 6. Mecanisme de redresare
 
@@ -124,6 +128,7 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 * CReDO – Centrul de Resurse pentru Drepturile Omului;
 * Asociația obștească "Juriștii pentru Drepturile Omului";
 * Fundația Est-Europeană
+* EUROCLIO - European Association of History Educators [site web](https://www.euroclio.eu/)
 
 #### Moldova (pentru a informa)
 

@@ -1,7 +1,7 @@
 # Name of the school object of national history in the Republic of Moldova
 in the context of the diversity and ethnic equality of the students
 
-> The document, originally in Romanian, will be translated into [Russian] (ru), [English] (en) and [French] (fr), after the completion of the original.
+> The document, originally in Romanian, will be translated into [Russian](ru), [English](en) and [French](fr), after the completion of the original.
 
 ### Preamble
 This document presents a study on the subject of ethnic discrimination of students in schools of the Republic of Moldova by the Ministry of Education, Culture and Research of the Republic of Moldova (hereinafter, for simplicity - the Ministry of Education). The Ministry imposes, in the school curriculum, a mandatory object for all students in the Republic of Moldova - "History of Romanians" - named in honor of a single ethnicity. This ethnicity, Romanian, is claimed by 7% of the country's population.
@@ -42,7 +42,7 @@ While in the Republic of Moldova there is an official language - Moldovan (also 
 
 The ethnic composition of the population of the Republic of Moldova, according to the results of the national census, is presented in the following table, in which we find the official figures of the population census of 2004 and 2014. The census records the declaration of the citizens of the Republic of Moldova regarding their ethnicity / nationality:
 
-! [Table representing different nationalities / ethnicities of the Republic of Moldova] (https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
+![Table representing different nationalities / ethnicities of the Republic of Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 
 _Fig. 1 - Table representing different nationalities / ethnicities of the Republic of Moldova (source: National Bureau of Statistics of Moldova, statistics.md, Results of the 2014 population census) _
 
@@ -70,10 +70,10 @@ So the question is whether this subject can be a violation of the ethnic rights 
 
 ## 5. International background
 
-History is studied in all European states. For students between the ages of 10 and 14 years, the study of history is compulsory in all schools in Europe, and the differences appear in relation to the time of the beginning of the study (at 5, 7 or 10 years), as well as regarding the age at which history becomes an optional study object (14, 15 or 17 years). Other differences refer to the learning time allocated weekly (between 45 and over 90 minutes), to the disciplinary or integrated form of study, as well as to the model of construction of the school programs: linear, concentric or spiral. On the other hand, other common elements recorded by the mentioned study refer to the common tendencies regarding the aims of the study of history - the understanding by the students of the world in which they live, the contribution to the development of European citizenship and to the development of critical thinking, as well as to the renunciation of the chronological criterion for organizing the contents in favor of the thematic one (EUROCLIO, 2003, [link] (http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+History is studied in all European states. For students between the ages of 10 and 14 years, the study of history is compulsory in all schools in Europe, and the differences appear in relation to the time of the beginning of the study (at 5, 7 or 10 years), as well as regarding the age at which history becomes an optional study object (14, 15 or 17 years). Other differences refer to the learning time allocated weekly (between 45 and over 90 minutes), to the disciplinary or integrated form of study, as well as to the model of construction of the school programs: linear, concentric or spiral. On the other hand, other common elements recorded by the mentioned study refer to the common tendencies regarding the aims of the study of history - the understanding by the students of the world in which they live, the contribution to the development of European citizenship and to the development of critical thinking, as well as to the renunciation of the chronological criterion for organizing the contents in favor of the thematic one (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
 
 
-In neighboring Romania, with the country's accession to the EU (2007), the school object of "Roman History" was "Europeanized", sparking waves of dissatisfaction in the academic world of the country [source] (https://www.ziaruldeiasi.ro/ Iasi / laquo-history-romanilorraquo to-disappear-as-discipline-school-to-school-ni3un1).
+In neighboring Romania, with the country's accession to the EU (2007), the school object of "Roman History" was "Europeanized", sparking waves of dissatisfaction in the academic world of the country [source](https://www.ziaruldeiasi.ro/ Iasi / laquo-history-romanilorraquo to-disappear-as-discipline-school-to-school-ni3un1).
 
 
 ## 6. Recovery mechanisms
@@ -128,7 +128,7 @@ Below is a list to which this study will be / is / was addressed. We will note t
 * CReDO - Resource Center for Human Rights;
 * The public association "Human Rights Lawyers";
 * The East-European Foundation
-* EUROCLIO - European Association of History Educators [website] (https://www.euroclio.eu/)
+* EUROCLIO - European Association of History Educators [website](https://www.euroclio.eu/)
 
 #### Moldova (to inform)
 

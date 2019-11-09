@@ -44,7 +44,7 @@ The ethnic composition of the population of the Republic of Moldova, according t
 
 ![Table representing different nationalities / ethnicities of the Republic of Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 
-_Fig. 1 - Table representing different nationalities / ethnicities of the Republic of Moldova (source: National Bureau of Statistics of Moldova, statistics.md, Results of the 2014 population census) _
+_Fig. 1 - Table representing different nationalities / ethnicities of the Republic of Moldova (source: National Bureau of Statistics of Moldova, statistics.md, Results of the 2014 population census)_
 
 From the table it can be seen that in the last census, from 2014, Moldovans declared 73.5% of citizens, Romanians - 6.9%, Ukrainians - 6.5%, Gagauzians - 4.5%, Russians - 4%, etc. We emphasize that it is the direct, raw, declared opinion of the citizens. No subjective filter of individual "experts", or "scientific", political, or other groups is applied.
 

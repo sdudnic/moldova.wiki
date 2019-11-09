@@ -42,7 +42,7 @@ Pe când în Republica Moldova există o limba oficială - moldovenească (cunos
 
 Componența etnică a populației Republicii Moldova, conform rezultatelor recensământului național, este prezentată în următorul tabel, în care aflăm cifrele oficiale ale recensământului populației din 2004 și 2014. Recensământul înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
 
-![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](../../raw/master/content/image.png)
+![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 
 _Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul National de Statistica al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_  
 

@@ -30,7 +30,7 @@ In prezent, porțiuni ale Principatului Moldovei medievale fac parte din teritor
 ### 1.2 Ce s-a făcut pentru a remedia situația?
 Acțiunile făcute de organizații guvernamentale și non-guvernamentale și rezultatele lor. 
 
-Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - “Istorie -  curs integrat”. Dl Stepaniuc Victor, în calitate de (deputat / vice-prim-ministru? ) Moldovean de atunci, a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis “Istoria - curs integrat”. 
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - “Istorie -  curs integrat”. Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis “Istoria - curs integrat”. 
 
 In 2010 Ministerul Educatei din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
 

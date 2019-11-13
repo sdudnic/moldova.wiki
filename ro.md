@@ -70,15 +70,42 @@ Deci întrebarea este dacă acest subiect poate constitui o încălcare a dreptu
 
 ## 5. Precedente internaționale
 
-Istoria se studiază în toate statele europene. Pentru elevii cu vârste între 10 şi 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferenţele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum şi în ceea ce priveşte vârsta la care istoria devine obiect de studiu opţional (14, 15 sau 17 ani). Alte diferenţe se referă la timpul de învăţare alocat săptămânal (între 45 şi peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum şi la modelul de construire al programelor şcolare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menţionat se referă la tendinţele comune cu privire la finalităţile studiului istoriei – înţelegerea de către elevi a lumii în care trăiesc, contribuţia la dezvoltarea cetăţeniei europene şi la dezvoltarea gândirii critice, precum şi la renunţarea la criteriul cronologic de organizare a conţinuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+Istoria se studiază în toate statele europene. Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu optional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
 
 
 In Romania vecina, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Romanilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academica din țara [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
 
+## 6. Cadrul legal
+### 6.1 Legislația internațională / europeana 
+* **Declarația Universala a Drepturilor Omului** si **Conventia Natiunilor Unite** – stipulează eliminarea tuturor
+formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale;
+* **Convenția Europeana a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
+* Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului (1960, art. 3);
+* Convenția cu privire la drepturile copilului (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile  tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
+* Tratatul de la Amsterdam (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
+tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
+* Carta Drepturilor Fundamentale ale Uniunii Europene (2000) – se stipulează faptul ca toate persoanele sunt egale
+în fata legii și se interzice orice forma de discriminare, în special discriminarea pe motive de rasa, origine etnica
+sau sociala, caracteristici genetice, limba, convingeri politice sau de alta natura, aparținând unei minorități
+naționale, proprietate, naștere, handicap, vârsta sau orientare sexuala.
+* Directiva Consiliului 2000/78/EC din no. 2000 – stabilește cadrul general de combatere a discriminării. Sunt definiți
+termenii de "discriminare directă" și "discriminare indirectă":
+  * **Discriminarea directa** apare atunci când, într-o anumita situație, o persoana este tratata mai putin favorabil decât este tratata o alta persoana într-o situație asemănătoare,
+  * **Discriminarea indirecta** apare atunci când o dispoziție, un criteriu sau o practica aparent neutra creează la un moment dat dezavantaj unei persoane în raport cu alta persoana.
 
-## 6. Mecanisme de redresare
+### 6.2 Legislația națională din Republica Moldova
 
-### 6.1 Cine poate influența situația
+* Legea Nr. 121 din 25.05.2012 cu privire la asigurarea egalității ([sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
+> * _discriminare_ – orice deosebire, excludere, restricţie ori preferinţă în drepturi şi libertăţi a persoanei sau a unui grup de persoane, precum şi susţinerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
+> * _discriminare directă_ – tratarea unei persoane în baza oricăruia  dintre criteriile prohibitive în manieră mai puţin favorabilă decît tratarea altei persoane într-o situaţie comparabilă;  
+> * _discriminare indirectă_ – orice prevedere, acţiune, criteriu sau practică aparent neutră care are drept efect dezavantajarea unei persoane faţă de o altă persoană în baza criteriilor stipulate de prezenta lege, în afară de cazul în care acea prevedere, acţiune, criteriu sau practică se justifică în mod obiectiv, printr-un scop legitim şi dacă mijloacele de atingere a acelui scop sînt proporţionale, adecvate şi necesare;  
+> * _discriminare prin asociere_ – orice faptă de discriminare săvîrşită împotriva unei persoane care, deşi nu face parte dintr-o categorie de persoane identificată potrivit criteriilor stipulate de prezenta lege, este asociată cu una sau mai multe persoane aparținând unei astfel de categorii de persoane;  
+> * _segregare rasială_ – orice acţiune sau inacţiune care conduce direct sau indirect la separarea ori diferenţierea persoanelor pe baza criteriilor de rasă, culoare, origine naţională sau etnică;  
+> * _hărţuire_ – orice comportament nedorit care conduce la crearea unui mediu intimidant, ostil, degradant, umilitor sau ofensator, avînd drept scop sau efect lezarea demnităţii unei persoane pe baza criteriilor stipulate de prezenta lege;
+
+## 7. Mecanisme de redresare
+
+### 7.1 Cine poate influența situația
 
 Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
 Conform Legii Învăţămîntului şi în limitele regulamentelor curente ale proiectului Guvernului
@@ -141,9 +168,9 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 Se propune redenumirea obiectului școlar de istorie în una din variantele "Istoria națională", "Istoria Moldovei", sau "Istoria Republicii Moldova".
 Toate aceste denumiri nu pun în evidenta vreo etnie, și evidențiază specificul obiectului, fata de obiectul paralel "Istoria Universală", menit sa descrie istoria civilizației umane în context general.
 
-## 7 Bibliografie
+## 8 Bibliografie
 
-### 7.1 Istorie
+### 8.1 Istorie
 
-### 7.2 Educație
+### 8.2 Educație
 * Thematic review of national policies for education - Moldova, 2002 

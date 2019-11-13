@@ -13,7 +13,7 @@ Recunoscând egalitatea tuturor etniilor din țara noastră, dreptul egal la o e
 
 **AMINTIM** că așa o denumire de obiect școlar rămâne unică în lume, după ce România vecină a modernizat acest aspect al educației naționale, odată cu intrarea în UE, 
 
-**CEREM** ca funcționarii de la Ministerul Educației, Culturii și Cercetării al Republicii Moldova, gândind dincolo de opiniile sale personale, să recunoască și să respecte dreptul tuturor naționalităților la o atitudine egală, non-discriminatorie, și drept dovada acestui fapt să elimine factorul specific unei singure etnii din denumirea cursului școlar de istorie națională.
+**CEREM** ca funcționarii de la Ministerul Educației, Culturii și Cercetării al Republicii Moldova, gândind dincolo de opiniile sale personale, să recunoască și să respecte dreptul tuturor naționalităților la o atitudine egală, non-discriminatorie, și drept dovada acestui fapt să elimine factorul specific unei singure etnii din denumirea cursului școlar de istorie națională,
 
 **PROPUNEM** ca obiectul școlar sa fie redenumit în "Istoria Moldovei" sau orice alta denumire ce nu ar include elementul etnic.
 

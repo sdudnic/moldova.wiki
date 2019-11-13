@@ -88,6 +88,7 @@ tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive 
 în fata legii și se interzice orice forma de discriminare, în special discriminarea pe motive de rasa, origine etnica
 sau sociala, caracteristici genetice, limba, convingeri politice sau de alta natura, aparținând unei minorități
 naționale, proprietate, naștere, handicap, vârsta sau orientare sexuala.
+* Convenția internațională privind eliminarea tuturor formelor de discriminare rasială (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".  
 * Directiva Consiliului 2000/78/EC din no. 2000 – stabilește cadrul general de combatere a discriminării. Sunt definiți
 termenii de "discriminare directă" și "discriminare indirectă":
   * **Discriminarea directa** apare atunci când, într-o anumita situație, o persoana este tratata mai putin favorabil decât este tratata o alta persoana într-o situație asemănătoare,

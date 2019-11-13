@@ -80,19 +80,11 @@ In Romania vecina, odată cu aderarea tarii la UE (2007), obiectul școlar de "I
 * **Declarația Universala a Drepturilor Omului** si **Conventia Natiunilor Unite** – stipulează eliminarea tuturor
 formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale;
 * **Convenția Europeana a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
-* Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului (1960, art. 3);
-* Convenția cu privire la drepturile copilului (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile  tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
-* Tratatul de la Amsterdam (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
+* **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului** (1960, art. 3);
+* **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile  tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
+* **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
 tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
-* Carta Drepturilor Fundamentale ale Uniunii Europene (2000) – se stipulează faptul ca toate persoanele sunt egale
-în fata legii și se interzice orice forma de discriminare, în special discriminarea pe motive de rasa, origine etnica
-sau sociala, caracteristici genetice, limba, convingeri politice sau de alta natura, aparținând unei minorități
-naționale, proprietate, naștere, handicap, vârsta sau orientare sexuala.
-* Convenția internațională privind eliminarea tuturor formelor de discriminare rasială (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".  
-* Directiva Consiliului 2000/78/EC din no. 2000 – stabilește cadrul general de combatere a discriminării. Sunt definiți
-termenii de "discriminare directă" și "discriminare indirectă":
-  * **Discriminarea directa** apare atunci când, într-o anumita situație, o persoana este tratata mai putin favorabil decât este tratata o alta persoana într-o situație asemănătoare,
-  * **Discriminarea indirecta** apare atunci când o dispoziție, un criteriu sau o practica aparent neutra creează la un moment dat dezavantaj unei persoane în raport cu alta persoana.
+* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".  
 
 ### 6.2 Legislația națională din Republica Moldova
 

@@ -7,7 +7,7 @@ petiție
 
 Noi, cetățeni ai Republicii Moldova,
  
-recunoscând egalitatea tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee, și totodată constatând prezența în denumirea disciplinei obligatorii școlare de istorie națională a etnonimului "românilor", obiect școlar predat în toate școlile, gimnaziile și liceele din Republică;
+recunoscând egalitatea tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee, și totodată constatând prezența în denumirea disciplinei școlare de istorie națională a etnonimului "românilor", obiect de studiu predat în mod obligatoriu în toate școlile, gimnaziile și liceele din Republică (aflate sub controlul Guvernului central);
 
 **CREDEM** că:
 * fiecare etnie constituentă și-a adus aportul ei în făurirea statului nostru modern - Republica Moldova, 

@@ -1,13 +1,11 @@
-Pentru înlocuirea sintagmei "românilor" din denumirea cursului școlar de istorie națională
-
-## Pentru "Istoria Moldovei"
+## Pentru nediscriminare în denumirea istoriei naționale în Republica Moldova
 petiție
 
 ***
 
 Noi, cetățeni ai Republicii Moldova,
  
-_recunoscând egalitatea_ tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee, și totodată 
+_recunoscând egalitatea_ tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee, și totodată  
 _constatând prezența_ în denumirea disciplinei școlare de istorie națională - obiect de studiu predat în mod obligatoriu în toate școlile, gimnaziile și liceele din Republică (aflate sub controlul Guvernului central) - a singuraticului etnonim - "românilor";
 
 **CREDEM** că:
@@ -17,7 +15,7 @@ _constatând prezența_ în denumirea disciplinei școlare de istorie național�
 
 **AMINTIM** că așa o denumire de obiect școlar rămâne unică în lume (după ce România vecină a modernizat acest aspect al educației naționale, odată cu intrarea sa în UE), contravine atât convențiilor internaționale și europene, la care Republica Moldova este parte, cât și legislației naționale, unde nimerește sub definiția de segregare rasială; 
 
-**CEREM** că funcționarii de la Ministerul Educației, Culturii și Cercetării al Republicii Moldova, gândind dincolo de opiniile sale personale, să recunoască și să respecte dreptul tuturor naționalităților la o atitudine egală, non-discriminatorie, și drept dovada acestui fapt să elimine factorul specific unei singure etnii din denumirea cursului școlar de istorie națională;
+**CEREM** că Ministerul Educației, Culturii și Cercetării al Republicii Moldova, gândind dincolo de opiniile individuale ale unor funcționari ai Ministerului, să recunoască și să respecte dreptul tuturor naționalităților la o atitudine egală, non-discriminatorie, și, ca dovadă a acestui fapt, să elimine factorul specific unei singure etnii din denumirea cursului școlar de istorie națională;
 
 **PROPUNEM** că obiectul școlar sa fie redenumit în "Istoria Moldovei" sau orice altă denumire ce nu ar include elementul etnic.
 

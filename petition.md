@@ -11,8 +11,8 @@ recunoscând egalitatea tuturor etniilor din țara noastră, dreptul egal la o e
 
 **CREDEM** că:
 * fiecare etnie constituentă și-a adus aportul ei în făurirea statului nostru modern - Republica Moldova, 
-* este învechit conceptul conform căruia anumite grupuri de cetățeni sunt public și în mod obligatoriu scoase în evidenta pe bază de origine etnică; 
-* elevii din Republică, aparținând altor etnii decât cea română (de ex. bulgari, evrei, găgăuzi, germani, moldoveni ce nu se considera și români, ruși, romi/țigani, ucraineni etc.) s-ar putea simți uitați de denumirea actuală a obiectului de istorie națională;
+* este învechit conceptul conform căruia anumite grupuri de cetățeni sunt public și în mod obligatoriu scoase în evidență în baza originii etnice, 
+* elevii din Republică, aparținând altor etnii decât cea română (de ex. bulgari, evrei, găgăuzi, germani, moldoveni ce nu se considera și români, ruși, romi/țigani, ucraineni etc.) s-ar putea simți 'uitați' de denumirea actuală a obiectului de istorie națională;
 
 **AMINTIM** că așa o denumire de obiect școlar rămâne unică în lume (după ce România vecină a modernizat acest aspect al educației naționale, odată cu intrarea sa în UE), contravine atât convențiilor internaționale și europene, la care Republica Moldova este parte, cât și legislației naționale, unde nimerește sub definiția de segregare rasială; 
 

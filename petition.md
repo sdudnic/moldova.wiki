@@ -7,14 +7,17 @@ petiție
 
 Noi, cetățeni ai Republicii Moldova,
  
-Recunoscând egalitatea tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee,
+recunoscând egalitatea tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee, și totodată constatând prezența în denumirea disciplinei obligatorii școlare de istorie națională a etnonimului "românilor", obiect școlar predat în toate școlile, gimnaziile și liceele din Republică;
 
-**CREDEM** că fiecare etnie constituentă și-a adus aportul ei în făurirea statului nostru modern - Republica Moldova, și că NU este corect că denumirea obiectului de istorie națională să pună în evidență caracteristici etnice în denumirea obiectului școlar și obligatoriu în școlile, gimnaziile și liceele din Republică,
+**CREDEM** că:
+* fiecare etnie constituentă și-a adus aportul ei în făurirea statului nostru modern - Republica Moldova, 
+* este învechit conceptul conform căruia anumite grupuri de cetățeni sunt public și în mod obligatoriu scoase în evidenta pe bază de origine etnică; 
+* elevii din Republică, aparținând altor etnii decât cea română (de ex. bulgari, evrei, găgăuzi, germani, moldoveni ce nu se considera și români, ruși, romi/țigani, ucraineni etc.) s-ar putea simți uitați de denumirea actuală a obiectului de istorie națională;
 
-**AMINTIM** că așa o denumire de obiect școlar rămâne unică în lume, după ce România vecină a modernizat acest aspect al educației naționale, odată cu intrarea în UE, 
+**AMINTIM** că așa o denumire de obiect școlar rămâne unică în lume (după ce România vecină a modernizat acest aspect al educației naționale, odată cu intrarea sa în UE), contravine atât convențiilor internaționale și europene, la care Republica Moldova este parte, cât și legislației naționale, unde nimerește sub definiția de segregare rasială; 
 
-**CEREM** ca funcționarii de la Ministerul Educației, Culturii și Cercetării al Republicii Moldova, gândind dincolo de opiniile sale personale, să recunoască și să respecte dreptul tuturor naționalităților la o atitudine egală, non-discriminatorie, și drept dovada acestui fapt să elimine factorul specific unei singure etnii din denumirea cursului școlar de istorie națională,
+**CEREM** că funcționarii de la Ministerul Educației, Culturii și Cercetării al Republicii Moldova, gândind dincolo de opiniile sale personale, să recunoască și să respecte dreptul tuturor naționalităților la o atitudine egală, non-discriminatorie, și drept dovada acestui fapt să elimine factorul specific unei singure etnii din denumirea cursului școlar de istorie națională;
 
-**PROPUNEM** ca obiectul școlar sa fie redenumit în "Istoria Moldovei" sau orice alta denumire ce nu ar include elementul etnic.
+**PROPUNEM** că obiectul școlar sa fie redenumit în "Istoria Moldovei" sau orice altă denumire ce nu ar include elementul etnic.
 
 ***

@@ -1,7 +1,7 @@
 (în [Română](#pentru-nediscriminare-în-denumirea-istoriei-naționale-în-Republica-Moldova), на [Русском](#За-недискриминацию-в-названии-национальной-истории-в-Республике-Молдова), in [English](#For-non-discrimination-in-the-name-of-the-national-history-in-the-Republic-of-Moldova), en [Français](#Pour-la-non-discrimination-dans-la-dénomination-de-lhistoire-nationale-de-la-République-de-Moldova), auf [Deutsch](#Für-die-Nichtdiskriminierung-bei-der-Bezeichnung-der-nationalen-Geschichte-der-Republik-Moldau))
 
 ## Pentru nediscriminare în denumirea istoriei naționale în Republica Moldova
-petiție ([**semnează aici**](http://chng.it/RFLBj7GypC) si transmite prietenilor!)
+petiție ([**semnează aici**](https://secure.avaaz.org/ro/community_petitions/Ministerul_Educa_Pentru_Istoria_Moldovei_sau_nediscriminare_in_denumirea_istoriei_nationale_in_R_Moldova/) si transmite prietenilor!)
 
 ***
 
@@ -24,7 +24,7 @@ Noi, cetățeni ai Republicii Moldova,
 ***
 
 ## За недискриминацию в названии национальной истории в Республике Молдова
-петиция ([**подписываем тут**](http://chng.it/RFLBj7GypC) и передаем друзьям!)
+петиция ([**подписываем тут**](https://secure.avaaz.org/ro/community_petitions/Ministerul_Educa_Pentru_Istoria_Moldovei_sau_nediscriminare_in_denumirea_istoriei_nationale_in_R_Moldova/) и передаем друзьям!)
 ***
 
 Мы, граждане Республики Молдова,
@@ -32,7 +32,7 @@ Noi, cetățeni ai Republicii Moldova,
 * _признавая равенство_ всех этнических групп в нашей стране, право на объективное, равное и беспристрастное образование, без навязанных стереотипов, 
 * _отмечая наличие_ в названии школьного предмета национальной истории  одиночного этнонима - «румын»;
 
-**ВЕРИМ**, что:
+**ПОЛОГАЕМ**, что:
 * каждая этническая группа молдавского народа внесла свой неотъемлемый вклад в создание нашего общего государства - Республика Молдова,
 * концепция, согласно которой публично выделяются - по признаку этнического происхождения - определенные группы граждан, устарела,
 * молдавские школьники, принадлежащие к этническим группам, отличным от румынской (например, болгары, евреи, гагаузы, немцы, молдаване, которые не считают себя румынами, русские, цыгане, украинцами и т. д.), могут почувствовать себя «отстраненными» от истории своей страны, судя по названию предмета;
@@ -45,7 +45,7 @@ Noi, cetățeni ai Republicii Moldova,
 
 ***
 ## For non-discrimination in the name of the national history in the Republic of Moldova
-petition ([**sign here**](http://chng.it/RFLBj7GypC) and share to friends!)
+petition ([**sign here**](https://secure.avaaz.org/ro/community_petitions/Ministerul_Educa_Pentru_Istoria_Moldovei_sau_nediscriminare_in_denumirea_istoriei_nationale_in_R_Moldova/) and share to friends!)
 ***
 We, the citizens of the Republic of Moldova,
 
@@ -65,7 +65,7 @@ We, the citizens of the Republic of Moldova,
 
 ***
 ## Pour la non-discrimination dans la dénomination de l'histoire nationale de la République de Moldova
-pétition ([**signez ici**](http://chng.it/RFLBj7GypC) et partagés à vos amis !)
+pétition ([**signez ici**](https://secure.avaaz.org/ro/community_petitions/Ministerul_Educa_Pentru_Istoria_Moldovei_sau_nediscriminare_in_denumirea_istoriei_nationale_in_R_Moldova/) et partagés à vos amis !)
 ***
 
 Nous, les citoyens de la République de Moldova,  
@@ -86,7 +86,7 @@ Nous, les citoyens de la République de Moldova,
 
 ***
 ## Für die Nichtdiskriminierung bei der Bezeichnung der nationalen Geschichte der Republik Moldau
-Petition ([**hier unterschreiben**](http://chng.it/RFLBj7GypC) und mit deinen Freunden teilen!)
+Petition ([**hier unterschreiben**](https://secure.avaaz.org/ro/community_petitions/Ministerul_Educa_Pentru_Istoria_Moldovei_sau_nediscriminare_in_denumirea_istoriei_nationale_in_R_Moldova/) und mit deinen Freunden teilen!)
 ***
 
 Wir, die Bürger der Republik Moldau,

@@ -1,4 +1,4 @@
-(în română, на русском, in English)
+(în Română, на Русском, in English, en Français)
 ## Pentru nediscriminare în denumirea istoriei naționale în Republica Moldova
 petiție ([semnează aici](http://chng.it/RFLBj7GypC) si transmite prietenilor!)
 
@@ -6,8 +6,8 @@ petiție ([semnează aici](http://chng.it/RFLBj7GypC) si transmite prietenilor!)
 
 Noi, cetățeni ai Republicii Moldova,
  
-_recunoscând egalitatea_ tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee, și totodată  
-_constatând prezența_ în denumirea disciplinei școlare de istorie națională - obiect de studiu predat în mod obligatoriu în toate școlile, gimnaziile și liceele din Republică (aflate sub controlul Guvernului central) - a singuraticului etnonim - "românilor";
+* _recunoscând egalitatea_ tuturor etniilor din țara noastră, dreptul egal la o educație obiectivă, nepărtinitoare și fără clișee, și totodată  
+* _constatând prezența_ în denumirea disciplinei școlare de istorie națională - obiect de studiu predat în mod obligatoriu în toate școlile, gimnaziile și liceele din Republică (aflate sub controlul Guvernului central) - a singuraticului etnonim - "românilor";
 
 **CREDEM** că:
 * fiecare etnie constituentă a poporului moldovenesc și-a adus aportul său, inalienabil, în făurirea statului nostru comun - Republica Moldova, 
@@ -28,8 +28,8 @@ _constatând prezența_ în denumirea disciplinei școlare de istorie național�
 
 Мы, граждане Республики Молдова,
 
-- _признавая равенство_ всех этнических групп в нашей стране, право на объективное, равное и беспристрастное образование, без навязанных стереотипов, 
-- _отмечая наличие_ в названии школьного предмета национальной истории  одиночного этнонима - «румын»;
+* _признавая равенство_ всех этнических групп в нашей стране, право на объективное, равное и беспристрастное образование, без навязанных стереотипов, 
+* _отмечая наличие_ в названии школьного предмета национальной истории  одиночного этнонима - «румын»;
 
 **ВЕРИМ**, что:
 * каждая этническая группа молдавского народа внесла свой неотъемлемый вклад в создание нашего общего государства - Республика Молдова,
@@ -48,8 +48,8 @@ petition ([sign here](http://chng.it/RFLBj7GypC) and share to friends!)
 ***
 We, the citizens of the Republic of Moldova,
 
-- recognizing the equality of all ethnic groups in our country, the right to an objective, equal and impartial education, without the imposition of stereotypes 
-- noting the existence of a single ethnonym in the name of the school subject of national history - "romanians";
+* _recognizing the equality_ of all ethnic groups in our country, the right to an objective, equal and impartial education, without the imposition of stereotypes but, in the same time,  
+* _noting the existence_ of a single ethnonym in the name of the school subject of national history - "romanians";
 
 **BELIEVE** that:
 * Every ethnic group of the Moldovan people has made an integral contribution to the creation of our common state - the Republic of Moldova,
@@ -61,4 +61,27 @@ We, the citizens of the Republic of Moldova,
 **ASK** the Ministry of Education, Culture and Science of the Republic of Moldova to recognize and respect the right of all nationalities to equal treatment and, in this regard, to rethink the single ethnos name from the name of the general school discipline, without limiting itself to the individual opinions of certain officials of the Ministry;
 
 **SUGGEST** that the name of the school object be changed to "History of Moldova" or any other name that would exclude ethnic segregation.
+
+***
+## Pour la non-discrimination dans la dénomination de l'histoire nationale de la République de Moldova
+pétition ([signez ici](http://chng.it/RFLBj7GypC) et partagés à vos amis !)
+***
+
+Nous, les citoyens de la République de Moldova,  
+
+* _reconnaissant l'égalité_ de tous les groupes ethniques dans notre pays, le droit à une éducation objective, égale et impartiale, sans l'imposition de stéréotypes, mais en même temps,  
+* _notant la présence_ d'un seul ethnonyme dans la dénomination de la discipline scolaire de l'histoire nationale - "roumains" ;
+
+**CROYONS** que :  
+* chaque groupe ethnique du peuple moldave a apporté une contribution inaliénable à la création de notre État commun - la République de Moldova,
+* le concept selon lequel certains groupes de citoyens sont publiquement sélectionnés sur la base de leur origine ethnique est dépassé,
+* les élèves moldaves appartenant à des groupes ethniques autres que les groupe roumain (par exemple, les Bulgares, les Juifs, les Gagaouzes, les Allemands, les Moldaves qui ne se considèrent pas Roumains, Russes, Roms, Ukrainiens, etc ;) puisse se sentir "écartés" de l'histoire nationale, en jugeant sur le nom de la discipline scolaire ;
+
+**RAPPELONS** qu'un tel nom pour une discipline scolaire reste unique au monde (après que la Roumanie voisine a modernisé cet aspect de l'éducation nationale lors de son adhésion à l'UE), est contraire aux conventions internationales et européennes auxquelles la République de Moldova est signataire, ainsi qu'à la législation nationale dans laquelle ce fait suit la définition de la ségrégation raciale ;
+
+**DEMANDONS** au Ministère de l'Education, de la Culture et des Sciences de la République de Moldova, de dépasser les opinions individuelles de certains fonctionnaires du Ministère, de reconnaître et respecter le droit de toutes les nationalités à un traitement égal, à cet égard, d'éliminer la singularité d'une seule ethnie dans le nom de la discipline scolaire nationale ;
+
+**PROPOSONS** de renommer l'objet scolaire en "Histoire de la Moldavie" ou tout autre nom qui exclura la ségrégation ethnique.
+
+***
 

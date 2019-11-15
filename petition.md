@@ -1,4 +1,5 @@
-(în Română, на Русском, in English, en Français)
+(în [Română](#pentru-nediscriminare-în-denumirea-istoriei-naționale-în-Republica-Moldova), на [Русском](#за-недискриминацию-в-названии-национальной-истории-в-Республике-Молдова), in [English](#For-non-discrimination-in-the-name-of-the-national-history-in-the-Republic-of-Moldova), en [Français](#Pour-la-non-discrimination-dans-la-dénomination-de-lhistoire-nationale-de-la-République-de-Moldova))
+
 ## Pentru nediscriminare în denumirea istoriei naționale în Republica Moldova
 petiție ([semnează aici](http://chng.it/RFLBj7GypC) si transmite prietenilor!)
 

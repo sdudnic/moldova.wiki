@@ -1,4 +1,4 @@
-(în [Română](#pentru-nediscriminare-în-denumirea-istoriei-naționale-în-Republica-Moldova), на [Русском](#За-недискриминацию-в-названии-национальной-истории-в-Республике-Молдова), in [English](#For-non-discrimination-in-the-name-of-the-national-history-in-the-Republic-of-Moldova), en [Français](#Pour-la-non-discrimination-dans-la-dénomination-de-lhistoire-nationale-de-la-République-de-Moldova))
+(în [Română](#pentru-nediscriminare-în-denumirea-istoriei-naționale-în-Republica-Moldova), на [Русском](#За-недискриминацию-в-названии-национальной-истории-в-Республике-Молдова), in [English](#For-non-discrimination-in-the-name-of-the-national-history-in-the-Republic-of-Moldova), en [Français](#Pour-la-non-discrimination-dans-la-dénomination-de-lhistoire-nationale-de-la-République-de-Moldova), auf [Deutsch](#Für-die-Nichtdiskriminierung-bei-der-Bezeichnung-der-nationalen-Geschichte-der-Republik-Moldau))
 
 ## Pentru nediscriminare în denumirea istoriei naționale în Republica Moldova
 petiție ([**semnează aici**](http://chng.it/RFLBj7GypC) si transmite prietenilor!)
@@ -85,4 +85,22 @@ Nous, les citoyens de la République de Moldova,
 **PROPOSONS** de renommer l'objet scolaire en "Histoire de la Moldavie" ou tout autre nom qui exclura la ségrégation ethnique.
 
 ***
+## Für die Nichtdiskriminierung bei der Bezeichnung der nationalen Geschichte der Republik Moldau
+Petition ([**hier unterschreiben**](http://chng.it/RFLBj7GypC) und mit deinen Freunden teilen!)
+***
 
+Wir, die Bürger der Republik Moldau,
+
+- die Gleichheit aller ethnischen Gruppen in unserem Land, das Recht auf eine objektive, gleichberechtigte und unparteiische Bildung ohne die Auferlegung von Stereotypen anzuerkennen und gleichzeitig
+- In Anbetracht der Anwesenheit eines einzigen Ethnonyms in der Bezeichnung der Schuldisziplin der nationalen Geschichte - "Rumänisch";
+
+**GLAUBEN SIE** daran:
+- Jede ethnische Gruppe des moldawischen Volkes hat einen unveräußerlichen Beitrag zur Schaffung unseres gemeinsamen Staates - der Republik Moldau - geleistet,
+- Das Konzept, dass bestimmte Gruppen von Bürgern aufgrund ihrer ethnischen Herkunft öffentlich ausgewählt werden, ist veraltet,
+- Moldawische Schüler, die anderen ethnischen Gruppen als den rumänischen angehören (z.B. Bulgaren, Juden, Gagauzen, Deutsche, Moldawier, die sich nicht als Rumänen, Russen, Roma, Ukrainer usw. betrachten), können sich nach dem Namen der Schuldisziplin von der Nationalgeschichte "ausgeschlossen" fühlen;
+
+**ERINNERN SIE** daran, dass ein solcher Name für eine Schuldisziplin weltweit einzigartig bleibt (nachdem das benachbarte Rumänien diesen Aspekt der nationalen Bildung nach dem Beitritt zur EU modernisiert hat), im Widerspruch zu internationalen und europäischen Übereinkommen steht, denen die Republik Moldau beigetreten ist, sowie zu nationalen Rechtsvorschriften, in denen diese Tatsache der Definition der Rassentrennung folgt;
+
+**ERSUCHEN** das Ministerium für Bildung, Kultur und Wissenschaft der Republik Moldau, über die individuellen Meinungen bestimmter Beamter des Ministeriums hinauszugehen, das Recht aller Nationalitäten auf Gleichbehandlung anzuerkennen und zu respektieren, um in diesem Zusammenhang die Singularität einer einzelnen ethnischen Gruppe im Namen der nationalen Schuldisziplin zu beseitigen;
+
+**VORSCHLAG**, das Schulobjekt "History of Moldova" oder einen anderen Namen umzubenennen, der ethnische Segregation ausschließt.

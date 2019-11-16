@@ -76,7 +76,7 @@ Nous, les citoyens de la République de Moldova,
 **CROYONS** que :  
 * chaque groupe ethnique du peuple moldave a apporté une contribution inaliénable à la création de notre État commun - la République de Moldova,
 * le concept selon lequel certains groupes de citoyens sont publiquement sélectionnés sur la base de leur origine ethnique est dépassé,
-* les élèves moldaves, appartenant à des groupes ethniques autres que les groupe roumain (par exemple, les Bulgares, les Juifs, les Gagaouzes, les Allemands, les Moldaves qui ne se considèrent pas Roumains, Russes, Roms, Ukrainiens, etc ;), puissent se sentir "écartés" de l'histoire nationale, en jugeant sur le nom de la discipline scolaire ;
+* les élèves moldaves, appartenant à des groupes ethniques autres que les groupe roumain (par exemple, les Bulgares, les Juifs, les Gagaouzes, les Allemands, les Moldaves qui ne se considèrent pas Roumains, Russes, Roms, Ukrainiens etc.), puissent se sentir "écartés" de l'histoire nationale, en jugeant sur le nom de la discipline scolaire ;
 
 **RAPPELONS** qu'un tel nom pour une discipline scolaire reste unique au monde (après que la Roumanie voisine a modernisé cet aspect de l'éducation nationale lors de son adhésion à l'UE), est contraire aux conventions internationales et européennes auxquelles la République de Moldova est signataire, ainsi qu'à la législation nationale dans laquelle ce fait suit la définition de la ségrégation raciale ;
 

@@ -91,8 +91,8 @@ Petition ([**hier unterschreiben**](https://secure.avaaz.org/ro/community_petiti
 
 Wir, die Bürger der Republik Moldau,
 
-* die Anerkennung der Gleichheit aller ethnischen Gruppen unseres Landes, das Recht auf eine objektive, gleichberechtigte und unparteiische Bildung ohne die Auferlegung von Stereotypen anerkennen, und gleichzeitig
-* die Feststellung des Vorhandenseins von dass nur ein einziger Ethnonym in der Bezeichnung des Schulfachs der Nationalgeschichte - "Rumänen";
+* _die Anerkennung der Gleichheit_ aller ethnischen Gruppen unseres Landes, das Recht auf eine objektive, gleichberechtigte und unparteiische Bildung ohne die Auferlegung von Stereotypen anerkennen, und gleichzeitig
+* _die Feststellung des Vorhandenseins von_ dass nur ein einziger Ethnonym in der Bezeichnung des Schulfachs der Nationalgeschichte - "Rumänen";
 
 **GLAUBEN**, dass 
 * Alle ethnischen Gruppen des moldawischen Volkes einen unantastbaren Beitrag zur Erschaffung unseres gemeinsamen Staates – der Republik Moldau- geleistet haben,

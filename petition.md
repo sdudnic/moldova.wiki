@@ -45,7 +45,7 @@ Noi, cetățeni ai Republicii Moldova,
 
 ***
 ## For non-discrimination in the name of the national history in the Republic of Moldova
-petition ([**sign here**](https://www.petitionenligne.com/history-md) [temp. in FR, because of technical issues] and share to friends!)
+petition ([**sign here**](https://www.petitions.net/history-md) and share to friends!)
 ***
 We, the citizens of the Republic of Moldova,
 

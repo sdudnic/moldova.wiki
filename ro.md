@@ -4,7 +4,7 @@
 > Documentul, original în limba română, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
-Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Învățământului). Ministerul impune, în curriculum-ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamata de 7% din populația tării.
+Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Educației). Ministerul impune, în curriculum-ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamata de 7% din populația tării.
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
 Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit sa aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidenta fapte obiective, și nu atitudini personale ale autorilor. Ne propunem sa ne focalizam deci exclusiv asupra denumirii obiectului.
 
@@ -28,9 +28,13 @@ In prezent, porțiuni ale Principatului Moldovei medievale fac parte din teritor
 
 
 ### 1.2 Ce s-a făcut pentru a remedia situația?
-Acțiunile făcute de organizații guvernamentale și non-guvernamentale și rezultatele lor. 
+In anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat in baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene.  Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
 
-Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - “Istorie -  curs integrat”. Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis “Istoria - curs integrat”. 
+Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin care a introdus, începând cu 1 septembrie 2006, cursul de "istorie integrată", în curriculumul școlar în locul "Istoria romanilor" și "Istoria universală".
+
+Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manualelor "Georg Eckert", prezentând cea de-a doua evaluare a manualelor de istorie integrată, a atras atenția că doar autorii manualului pentru clasa a VI-a au ținut cont de observațiile și sugestiile din primul raport și doar acest manual întrunește calitățile unei lucrări didactice realizate după principiile integrării și multiperspectivităţii.
+
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie -  curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis "Istoria - curs integrat". 
 
 In 2010 Ministerul Educatei din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
 
@@ -69,14 +73,16 @@ Acest articol, era utilizat de CEDO în cazul procesului profesorilor din Transn
 Deci întrebarea este dacă acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
 ## 5. Precedente internaționale
+> "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură fată de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
+[Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
 
 Istoria se studiază în toate statele europene. Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu optional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
 
 
-In Romania vecina, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Romanilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academica din țara [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
+In România vecina, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Romanilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academica din țara [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
 
 ## 6. Cadrul legal
-### 6.1 Legislația internațională / europeana 
+### 6.1 Legislația internațională / europeană 
 * **Declarația Universala a Drepturilor Omului** si **Conventia Natiunilor Unite** – stipulează eliminarea tuturor
 formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale;
 * **Convenția Europeana a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);

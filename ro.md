@@ -128,8 +128,9 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
   - Comisia Europeană împotriva Rasismului și Intoleranței;
   - Comisarul pentru Drepturile Omului al Consiliului Europei;
 - Organizația pentru Cooperare și Dezvoltare Economică / Organisation de coopération et de développement économiques;
-- Curtea Europeană pentru Drepturile Omului;
-- OSCE (a preciza departamentul concret);
+- Curtea Europeană pentru Drepturile Omului (CEDO);
+- OSCE
+  - The OSCE Office for Democratic Institutions and Human Rights (ODIHR);
 - Grupul de asociații ce lupta pentru egalitate în Europa "European Directory of Equality Bodies";
 - Child Rights International Network (CRIN, Londra)
 - Suedia

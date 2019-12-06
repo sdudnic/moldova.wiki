@@ -64,7 +64,7 @@ La composition ethnique de la population de la République de Moldova, selon les
 ![Tableau représentant les différentes nationalités / ethnies de la République de Moldavie](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 
 
-_Fig. 1 - Tableau représentant les différentes nationalités / ethnies de la République de Moldova (source: Bureau national des statistiques de Moldova, statistics.md, Résultats du recensement de la population de 2014) _
+_Fig. 1 - Tableau représentant les différentes nationalités / ethnies de la République de Moldova (source: Bureau national des statistiques de Moldova, statistics.md, Résultats du recensement de la population de 2014)_
 
 
 Le tableau montre que lors du dernier recensement, à partir de 2014, les Moldaves ont déclaré 73,5% des citoyens, les Roumains - 6,9%, les Ukrainiens - 6,5%, les Gagaouzes - 4,5%, les Russes - 4%, etc. Nous soulignons qu'il s'agit de l'opinion directe, brute et déclarée des citoyens. Aucun filtre subjectif des «experts» individuels ou des groupes «scientifiques», politiques ou autres n'est appliqué.
@@ -126,20 +126,20 @@ tous les moyens appropriés pour lutter contre la discrimination fondée sur l'a
 
 * Loi no. 121 du 25.05.2012 sur la garantie de l'égalité ([source](http://lex.justice.md/md/343361/)), définit les termes suivants:
 > * _discrimination_ - toute différence, exclusion, restriction ou préférence dans les droits et libertés de la personne ou d'un groupe de personnes, ainsi que le soutien du comportement discriminatoire basé sur les critères réels, stipulés par la présente loi ou sur des critères supposés;
-> * _ discrimination directe_ - traiter une personne sur la base de l'un des critères prohibitifs d'une manière moins favorable que de traiter une autre personne dans une situation comparable;
-> * _ discrimination indirecte_ - toute disposition, action, critère ou pratique apparemment neutre qui a pour effet de désavantager une personne à une autre sur la base des critères stipulés par la présente loi, à moins que cette disposition, action, critère ou pratique ne soit justifie objectivement, dans un but légitime et si les moyens d'y parvenir sont proportionnés, appropriés et nécessaires;
-> * _ discrimination par association_ - tout acte de discrimination commis à l'encontre d'une personne qui, bien qu'elle ne fasse pas partie d'une catégorie de personnes identifiée selon les critères prévus par la présente loi, est associée à une ou plusieurs personnes appartenant à cette catégorie de personnes;
-> * _ ségrégation raciale_ - toute action ou inaction qui conduit directement ou indirectement à la séparation ou à la différenciation des personnes en fonction des critères de race, de couleur, d'origine nationale ou ethnique;
-> * harcèlement - tout comportement indésirable qui conduit à la création d'un environnement intimidant, hostile, dégradant, humiliant ou offensant, dont le but ou l'effet est de nuire à la dignité d'une personne sur la base des critères prévus par la présente loi;
+> * _discrimination directe_ - traiter une personne sur la base de l'un des critères prohibitifs d'une manière moins favorable que de traiter une autre personne dans une situation comparable;
+> * _discrimination indirecte_ - toute disposition, action, critère ou pratique apparemment neutre qui a pour effet de désavantager une personne à une autre sur la base des critères stipulés par la présente loi, à moins que cette disposition, action, critère ou pratique ne soit justifie objectivement, dans un but légitime et si les moyens d'y parvenir sont proportionnés, appropriés et nécessaires;
+> * _discrimination par association_ - tout acte de discrimination commis à l'encontre d'une personne qui, bien qu'elle ne fasse pas partie d'une catégorie de personnes identifiée selon les critères prévus par la présente loi, est associée à une ou plusieurs personnes appartenant à cette catégorie de personnes;
+> * _ségrégation raciale_ - toute action ou inaction qui conduit directement ou indirectement à la séparation ou à la différenciation des personnes en fonction des critères de race, de couleur, d'origine nationale ou ethnique;
+> * _harcèlement_ - tout comportement indésirable qui conduit à la création d'un environnement intimidant, hostile, dégradant, humiliant ou offensant, dont le but ou l'effet est de nuire à la dignité d'une personne sur la base des critères prévus par la présente loi;
 
 
-## 7. Mécanismes de récupération
+## 7. Qu'est-ce qu'on peut faire ?
 
 
-### 7.1 Qui peut influencer la situation
+### 7.1 Qui peut influencer la situation ?
 
 
-Bien entendu, la situation peut être rectifiée par le ministère de l'Éducation, de la Culture et de la Recherche de la République de Moldova, avec le ministre en charge respectivement, en cas d'analyse, de compréhension du problème et de volonté de contribuer à une amélioration. Nous adresserons enfin une variante de cette lettre au ministère, car nous pensons que le ministère ne restera pas sourd aux arguments du groupe d'initiative, mais tentera d'intimider sa démarche.
+Bien entendu, la situation peut être rectifiée par le ministère de l'Éducation, de la Culture et de la Recherche de la République de Moldova, avec le ministre en charge respectif, en cas d'analyse, de compréhension du problème et de volonté de contribuer à une amélioration. Nous adresserons enfin une variante de cette lettre au ministère, car nous pensons que le ministère ne restera pas sourd aux arguments du groupe d'initiative, mais tentera d'intimider sa démarche.
 Conformément à la loi sur l'éducation et dans les limites de la réglementation actuelle du projet gouvernemental
 A Modova / Banque mondiale, les problèmes curriculaires (procédures et politiques de mise en œuvre) sont liés
 compétence du ministère de l’éducation et sont résolus au niveau de ses structures autorisées. ministère

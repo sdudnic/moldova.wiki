@@ -1,4 +1,4 @@
-# Nom de l'école objet de l'histoire nationale en République de Moldova
+# Dénomination de l'objet scolaire de l'histoire nationale en Moldavie (République de)
 dans le contexte de la diversité et de l'égalité ethnique des étudiants
 
 

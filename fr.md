@@ -13,16 +13,12 @@ Nous analyserons comme source de discrimination exclusivement le nom de l'objet 
 
 ## 1. Historique des questions
 Afin de comprendre comment la situation est arrivée au point qu'en République de Moldova, certains dignitaires du ministère de l'Éducation ont eu l'idée de nommer un tel objet historique, une brève récapitulation de l'histoire de la Moldavie suit.
+
 ### 1.1 Bref historique
-Dans ce court paragraphe, il n'y a aucune tentative de convaincre le lecteur de l'appartenance ou de la non-appartenance des Moldaves à la nation / ethnie roumaine. Elle ne s'explique que d'où la notion d '«histoire des Roumains» apparaît en Moldavie. L'utilisation des attributs de qualification comme "false / a", "true / a" sera omise. Le lecteur n'a pas à tirer de conclusions, seulement à comprendre la cause du nom de l'objet par des fonctionnaires du ministère de l'Éducation.
-
-
 La République de Moldavie a ses origines dans la principauté médiévale de la Moldavie (Pays de Moldavie). La Principauté de Moldavie était un État qui existait en Europe depuis plus de cinq siècles (1346 - 1859), qui, pendant la période de floraison, se situait entre les Carpates, la mer Noire et le Danube et le Dniestr. La principauté s'était formée sur le territoire des différentes tribus geto-daces. Dans le sud-ouest du pays de Moldavie se trouve la Valachie, et dans son nord-ouest - la Transylvanie. Les Valachiens appellent leur pays et leur langue "roumains", car la Transylvanie en 106 a été conquise pendant 160 ans par les armées de l'empire romain. Selon l'historiographie officielle de la Roumanie, cette période est suffisante pour remplacer complètement la langue tribale dans les territoires de Transylvanie et les transformer en "roumains". Après le retrait des troupes roumaines de Transylvanie, la langue et les coutumes des nouveaux "Roumains" seront bientôt transférées sur les territoires de la Valachie et de la Moldavie. Ainsi, suivant l'idée de l'historiographie officielle à Bucarest, non seulement les Daces de Transylvanie, mais aussi les tribus de Valachie et diverses tribus geto-daces de Moldavie deviennent roumains. Valahia devient le pays roumain. Les Moldaves sont assez conservateurs, gardant en grande partie leur nom et identité de langue comme "Moldaves", et il y a aussi des références qu'ils appellent des Roumains.
-
 
 En 1812, l'Empire russe a annexé la partie de la Moldavie entre le Dniestr et Prut, formant ce que nous appelons aujourd'hui la "Bessarabie".
 C'est le carrefour de la notion de Moldavie, puisque dès cette année deux entités moldaves apparaissent. L'un, à l'ouest de Prut, est uni à Tara Romanesca en 1859, pour former l'État moderne de la Roumanie. Un autre, à l'est de Prut, sous l'administration de l'Empire russe. Le paradoxe apparaît que les Moldaves de Bessarabie, puis la République de Moldavie, continuent traditionnellement d'être appelés Moldaves, ainsi que leur langue, et ceux de West Prut s'identifieront comme Roumains, correspondant à l'état dans lequel ils vivent, et bientôt ils ne le seront plus. il a également utilisé le gloton "moldave" pour la langue. Par conséquent, la langue commune utilisée par les Moldaves restera avec deux noms, l'un, traditionnel, moldave, et un autre, significatif, ainsi que traditionnel, roumain.
-
 
 En 1918, après la Première Guerre mondiale, la Transylvanie est passée sous l'administration de Bucarest, et les révolutions qui ont secoué l'Empire russe, la Bessarabie déclarera son indépendance, sous la forme de la République démocratique de Moldavie, pour une courte période de temps, après quoi elle passera, également, pendant 22 ans sous l'administration à Bucarest. Un point important a de nouveau été observé: pendant 25 ans, au total, le territoire de la République de Moldova fait partie de la Roumanie.
 Après 1944, la Bessarabie est revenue sous l'administration de Moscou, cette fois en tant que République socialiste soviétique de l'URSS. Après le démantèlement de l'Union soviétique, en 1991, l'ancienne République socialiste soviétique de Moldavie s'est déclarée indépendante le 27 août 1991 sous le nom de République de Moldavie, et le 2 mars 1992, elle a été reconnue par l'ONU.
@@ -110,19 +106,19 @@ L'histoire est étudiée dans tous les États européens. Pour les élèves âg�
 
 
 
-Dans la Roumanie voisine, avec l'adhésion du pays à l'UE (2007), l'objet scolaire de "l'histoire romaine" a été "européanisé", déclenchant des vagues de mécontentement dans le monde académique du pays [source](https://www.ziaruldeiasi.ro/ Iasi / laquo-histoire-romanilorraquo à disparaître, comme discipline scolaire à l'école ni3un1).
+Dans la Roumanie voisine, avec l'adhésion du pays à l'UE (2007), l'objet scolaire de "l'histoire romaine" a été "européanisé", déclenchant des vagues de mécontentement dans le monde académique du pays [source](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
 
 
 ## 6. Le cadre juridique
 ### 6.1 Législation internationale / européenne
-* ** Déclaration universelle des droits de l'homme ** et ** Convention des Nations Unies ** - stipule l'élimination de tous
+* **Déclaration universelle des droits de l'homme** et **Convention des Nations Unies** - stipule l'élimination de tous
 formes de discrimination. Je reconnais le droit à l'égalité devant la loi et à la protection contre la discrimination comme des droits universels;
-* ** La Convention européenne des droits de l'homme ** interdit la discrimination fondée sur l'origine nationale ou sociale ou l'appartenance à une minorité nationale (1950, art. 14);
-* ** Convention de l'UNESCO sur la lutte contre la discrimination dans le domaine de l'éducation ** (1960, art. 3);
-* ** La Convention relative aux droits de l'enfant ** (1989, art. 2, [source](http://www.avp.ro/d Rights% 20omului / tratate% 20onu / 6_copii.pdf)) s'engage à respecter et à garantir les droits de tous les enfants dans leur juridiction, sans distinction de race, de langue, d'opinion, de nationalité, d'appartenance ethnique, de naissance ou de statut acquis;
-* ** Traité d'Amsterdam ** (1997) - permet l'adoption par tous les États membres de la Communauté européenne d'un
+* **La Convention européenne des droits de l'homme** interdit la discrimination fondée sur l'origine nationale ou sociale ou l'appartenance à une minorité nationale (1950, art. 14);
+* **Convention de l'UNESCO sur la lutte contre la discrimination dans le domaine de l'éducation** (1960, art. 3);
+* **La Convention relative aux droits de l'enfant** (1989, art. 2, [source](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) s'engage à respecter et à garantir les droits de tous les enfants dans leur juridiction, sans distinction de race, de langue, d'opinion, de nationalité, d'appartenance ethnique, de naissance ou de statut acquis;
+* **Traité d'Amsterdam** (1997) - permet l'adoption par tous les États membres de la Communauté européenne d'un
 tous les moyens appropriés pour lutter contre la discrimination fondée sur l'appartenance ethnique ou les convictions;
-* ** Convention internationale sur l'élimination de toutes les formes de discrimination raciale ** (article 7, [source](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMOROR%20DE % 20DISCRIMINARE% 20RASIALA.pdf)) engage les États signataires "à prendre des mesures immédiates et efficaces dans les domaines de l'éducation, de l'éducation, de la culture et de l'information, à lutter contre les préjugés qui conduisent à la discrimination raciale et à promouvoir la compréhension, la tolérance et l'amitié entre les nations et groupes raciaux ou ethniques ".
+* **Convention internationale sur l'élimination de toutes les formes de discrimination raciale** (article 7, [source](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) engage les États signataires "à prendre des mesures immédiates et efficaces dans les domaines de l'éducation, de l'éducation, de la culture et de l'information, à lutter contre les préjugés qui conduisent à la discrimination raciale et à promouvoir la compréhension, la tolérance et l'amitié entre les nations et groupes raciaux ou ethniques".
 
 
 ### 6.2 Législation nationale de la République de Moldova

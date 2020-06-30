@@ -71,7 +71,7 @@ Acest articol, era utilizat de CEDO în cazul procesului profesorilor din Transn
 
 Deci întrebarea este dacă acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
-La fel, putem aduce o eventuala încălcare a Declarației Universale a Drepturilor Omului, art.26(2):
+La fel, putem presupune o eventuală încălcare a Declarației Universale a Drepturilor Omului, art.26(2):
 > Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile
 > fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 

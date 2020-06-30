@@ -89,7 +89,7 @@ In România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de 
 ## 6. Cadrul legal
 ### 6.1 Legislația internațională / europeană 
 * **Declarația Universala a Drepturilor Omului** și **Convenția Națiunilor Unite** – stipulează eliminarea tuturor
-formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale;
+formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale. Stipulează promovarea înțelegerii, toleranței și prieteniei între toate popoare și grupele rasiale sau religioase, dau prioritate părinților în a alege felul de învățământ pentru copii lor minori (art.26);
 * **Convenția Europeana a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
 * **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului** (1960, art. 3);
 * **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile  tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;

@@ -64,13 +64,16 @@ Descrierea mai detaliată a următoarelor:
 Este un moment de profundă confuzie pentru părinții și elevii ce se considera Evrei, Moldoveni, Ucraineni, Ruși, Găgăuzi, sa explice copiilor la o vârstă fragedă, de ce trebuie sa învețe anume despre "români".
 In opinia noastră situația nu ar fi cu nimic mai avantajoasa dacă acest obiect s-ar numi "Istoria Moldovenilor", "Istoria Ucrainenilor" sau "Istoria Romilor" - în oricare din cazuri ar fi lezate sentimentele etnice ale celorlalte etnii, ce s-ar simți etnii "aparte", istoria cărora nu se merita de a fi inclusă în denumire a unui obiect școlar din unele sau altele motive.
 
-Aducem un extras din "Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960":
-> ARTICOLUL 3    
+Aducem un extras din "Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960", art.3:
 > În scopul de a elimina sau preveni orice discriminare în sensul prezenței Convenții, statele participante își iau angajamentul:  
 > a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
 Acest articol, era utilizat de CEDO în cazul procesului profesorilor din Transnistria împotriva Moldovei și Rusiei pentru cauza școlilor cu predare în grafia latină).
 
 Deci întrebarea este dacă acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
+
+La fel, putem aduce o eventuala încălcare a Declarației Universale a Drepturilor Omului, art.26(2):
+> Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile
+> fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 
 ## 5. Precedente internaționale
 > "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură fată de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  

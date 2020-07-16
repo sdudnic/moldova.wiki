@@ -6,25 +6,10 @@
 ### Preambul
 Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Educației). Ministerul impune, în curriculum-ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamata de 7% din populația tării.
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
-Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit sa aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidenta fapte obiective, și nu atitudini personale ale autorilor. Ne propunem sa ne focalizam deci exclusiv asupra denumirii obiectului.
-
-## 1. Istoricul întrebării
-Pentru a înțelege cum s-a ajuns la situația ca în Republica Moldova unor demnitari de la Ministerul Educației le-a venit idea de a denumi asa obiectul de istorie, urmează o scurta recapitulare a istoriei Moldovei.
-### 1.1 Scurt istoric
-În acest SCURT paragraf se explica doar de unde apare în Moldova noțiunea de "istoria românilor". Se va omite utilizarea atributelor calificative ca "fals/ă", "adevarat/ă". Cititorul nu trebuie să facă concluzii, doar să înțeleagă cauza denumirii obiectului de către funcționari de la Ministerul Educației.
-
-Republica Moldova își are originile în principatul medieval al Moldovei (Țara Moldovei). Principatul Moldovei a fost un stat ce a existat în Europa timp de peste cinci veacuri (1346 – 1859), care, în perioada de înflorire, se afla intre munții Carpați, Marea Neagra și râurile Dunărea și Nistru. Principatul se formase pe teritoriul diverselor triburi Geto-Dacice. La Sud-Vestul Tarii Moldovei se afla Valahia, iar la Nord-Vestul ei - Transilvania. Valahii își vor numi țara si limba "Românească", daca e sa simplificam, deoarece o parte din teritorul Daciei de Sud-Vest, în anul 106 a fost colonizat timp de 160 ani de către oștirile imperiului Roman. După retragerea trupelor romane, limba și obiceiurile noilor "români" s-ar fi transferat și teritoriilor Moldovei. Cu toate ca Moldovenii sunt destul de conservativi, își păstrează denumirea limbii și identitatea ca "moldoveni", exista și numerioase referințe istorice de (auto)identificare a Moldovenilor drept "români", la fel cum exista si cele, care ar spune că Moldovenii nu se identifică drept români.
-
-În 1812, Imperiul Rus, anexează partea Moldovei dintre Nistru și Prut, formând "Basarabia". Începând din acest an apar doua entități Moldovenești: una, la vest de Prut, este unita cu Valahia în 1859, pentru a forma statul modern România; alta, la est de Prut, sub administrația Imperiului Rus. Moldovenii din Basarabia, ulterior Republica Moldova, continuă tradițional a se numi "moldoveni", la fel și limba lor, iar cei de la Vest de Prut se vor identifica drept Români, corespunzător statului format în care trăiesc.
-
-În 1918 după primul război mondial, Transilvania intra sub administrația de la București, Basarabia își va declara independenta de Imperiul Rus, ca "Republică Democratică Moldovenească", pentru o scurta perioada de timp după care, va trece pana in 1940 de ani sub administrația de la București, apoi ulterior intre 1941 si 1944, deci timp de 25 de ani, cumulat, teritoriul Republicii Moldova este parte a României.
-
-După 1944, Basarabia revine sub administrația sovietica, de aceasta data ca Republica Sovietica Socialista Moldovenească. După dezmembrarea Uniunii Sovietice, în 1991, fosta RSSM se declară independentă la 27 august 1991 sub numele actual de Republica Moldova, iar la 2 martie 1992 este recunoscută de ONU. 
- 
-In prezent, porțiuni ale Principatului Moldovei medievale fac parte din teritoriile României, Republicii Moldova și Ucrainei.
+Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit să aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidență fapte obiective, și nu atitudini personale ale autorilor. Ne propunem să ne focalizăm deci **exclusiv asupra denumirii** obiectului.
 
 ### 1.2 Ce s-a făcut pentru a remedia situația?
-In anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat in baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
+În anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat în baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
 
 Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin care a introdus, începând cu 1 septembrie 2006, cursul de "istorie integrată", în curriculumul școlar în locul "Istoria romanilor" și "Istoria universală".
 
@@ -44,7 +29,7 @@ Componența etnică a populației Republicii Moldova, conform rezultatelor recen
 
 ![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 
-_Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul National de Statistica al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_
+_Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul Național de Statistica al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_
 
 Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-au declarat 73.5% din cetățeni, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Subliniem ca este opinia directă, brută, declarată a cetățenilor. Nu este aplicat niciun filtru subiectiv a unor "experți" individuali, sau grupuri "științifice", politice, sau de altă natură.
 
@@ -75,9 +60,9 @@ La fel, putem presupune o eventuală încălcare a Declarației Universale a Dre
 > "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură fată de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
 [Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
 
-Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel putin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
+Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
 
-Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu optional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
 
 
 In România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
@@ -93,52 +78,52 @@ formelor de discriminare. Recunosc dreptul la egalitate în fata legii și prote
 * **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
 tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
-* **Conventia-cadru pentru protectia minoritatilor nationale** [traducerea in română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
-> ART. 5(2) [...] partile se vor abtine de la orice politica ori practica avind drept scop asimilarea persoanelor apartinind minoritatilor nationale impotriva vointei acestora si vor proteja aceste persoane impotriva oricarei actiuni vizind o astfel de asimilare. (! a se tine cont ca acesta nu interzice asimilarea voluntara, trebuie de adus dovezi ca oamenii sunt impotriva unei astfel de practici, dovada este si petitia "petnru istoria moldovei" semnata de mii de oameni)
-> ART. 6(1) Partile vor incuraja [...] toleranta si dialogul [...] dintre toate persoanele ce traiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _indeosebi in domeniile educatiei_...
-> ART. 7 Partile vor asigura respectarea drepturilor [...] la _libertatea de gindire_...
+* **Convenția-cadru pentru protecția minorităților naționale** [traducerea în română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
+> ART. 5(2) [...] parțile se vor abține de la orice politica ori practica având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare. (! a se tine cont ca acesta nu interzice asimilarea voluntara, trebuie de adus dovezi ca oamenii sunt împotriva unei astfel de practici, dovada este și petiția "pentru istoria Moldovei" semnata de mii de oameni)
+> ART. 6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _indeosebi în domeniile educatiei_...
+> ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gindire_...
 
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
 
 > Anexa 1. [...]
-> - să facă posibilă la elevi dezvoltarca capacitătii intelectuale de a analiza si a interpreta
-informatia istorică în mod critic si responsabil, pe calea dialogului, prin aflarea dovezilor istorice si prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce priveste aspectele controversate si sensibile;
-> - să permită cetătenilor Europei să îsi formeze si să îsi afirme propria identitate individuală si colectivă[];
+> - să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
+informația istorică în mod critic și responsabil, pe calea dialogului, prin aflarea dovezilor istorice și prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce privește aspectele controversate și sensibile;
+> - să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă[];
 
-pe tern putem constata urmatoarele: 
-- un subiect contraversat si sensibil este _identitatea nationala_. Ideea ca identitatea este "româna" se impune elevului direct din titlul manualului. Depre care analiza critica sau dialog este atunci vorba?
-- "cetatenii Europei" in Republica Moldova sunt denumiti, conform titului manualului "români". Aces cliseu apare in fata copilului chiar si atunci cand manualul este inchis, direct de pe coperta. Depre care identitate "proprie" poate sa viseze un elev-cetatean ce se considera moldovean, nu si român? Acest cliseul este impus de unele cercuri academice nationaliste, la minister este considerat unicul corect si promovat oficial in manuelele scolare.
+pe tern putem constata următoarele: 
+- un subiect controversat și sensibil este _identitatea nationala_. Ideea ca identitatea este "româna" se impune elevului direct din titlul manualului. Despre care analiza critica sau dialog este atunci vorba?
+- "cetățenii Europei" în Republica Moldova sunt denumiți, conform titlului manualului "români". Acest clișeu apare în fata copilului chiar și atunci când manualul este închis, direct de pe coperta. Despre care identitate "proprie" poate sa viseze un elev-cetățean ce se considera moldovean, nu și român? Acest clișeul este impus de unele cercuri academice naționaliste, la minister este considerat unicul corect și promovat oficial în manelele școlare.
 
 > 2. Manipularea istoriei
-> Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranationaliste, xenofobe sau a antisemitismului.
+> Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranaționaliste, xenofobe sau a antisemitismului.
 
-pe tern putem constata urmatoarele: 
-- ideologie etniei "române", promovate de cercurile ultra-nationaliste academice si politice, se sugereaza tanarului elev direct si fara ocolisuri, de pe insisi coperta manualului, promovand idea ca unica istorie ce se merita de invatat la nivel national este cel al etniei române, dovada faptului este ca titlul manualului include unicul si singurul etnonim: "românilor" excluzand alte elemente etnice din contextul istoriei nationale a poporului multietnic al Republicii Moldova, inclusiv elevii ce si-ar dori afirma identitatea majoritara - "moldoveneasca", distinca de cea "româna". Se promoveaza din denumire idea ca "national" este "român", si deci, se ignora explicit opiniile moldovenilor, exprimate in recensamintele nationale, privitor la identitatea lor nationala - "moldoveneasca", si nu "româna". Aceast contrast intre opinia nationalista acamdemica si realitatea factuala de pe teren creaza teren propice pentru sentimente de neintelegere, ura, intoleranta catre persoanele ce nu impartasesc teoria "româna" a identitaii populatiei majoritare din Republica Moldova, invinuiri reciproce, marsuri si manifestatii etno-centriste, radicalizarea opiniilor exprimate in public si pe retelele de socializare.
+pe tern putem constata următoarele: 
+- ideologie etniei "române", promovate de cercurile ultra-naționaliste academice și politice, se sugerează tânărului elev direct și fără ocolișuri, de pe înșiși coperta manualului, promovând idea ca unica istorie ce se merita de învățat la nivel național este cel al etniei române, dovada faptului este ca titlul manualului include unicul și singurul etnonim: "românilor" excluzând alte elemente etnice din contextul istoriei naționale a poporului multietnic al Republicii Moldova, inclusiv elevii ce și-ar dori afirma identitatea majoritara - "moldoveneasca", distincta de cea "româna". Se promovează din denumire idea ca "național" este "român", și deci, se ignora explicit opiniile moldovenilor, exprimate în recensămintele naționale, privitor la identitatea lor națională - "moldoveneasca", și nu "româna". Acest contrast intre opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ura, intoleranta către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
 
 ### 6.2 Legislația națională din Republica Moldova
 
 * Legea cu privire la asigurarea egalității (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
 > * _discriminare directă_ – tratarea unei persoane în baza oricăruia dintre criteriile prohibitive în manieră mai puțin favorabilă decât tratarea altei persoane într-o situație comparabilă;  
-> * _discriminare indirectă_ – orice prevedere, acțiune, criteriu sau practică aparent neutră care are drept efect dezavantajarea unei persoane faţă de o altă persoană în baza criteriilor stipulate de prezenta lege, în afară de cazul în care acea prevedere, acțiune, criteriu sau practică se justifică în mod obiectiv, printr-un scop legitim și dacă mijloacele de atingere a acelui scop sunt proporționale, adecvate și necesare;  
+> * _discriminare indirectă_ – orice prevedere, acțiune, criteriu sau practică aparent neutră care are drept efect dezavantajarea unei persoane față de o altă persoană în baza criteriilor stipulate de prezenta lege, în afară de cazul în care acea prevedere, acțiune, criteriu sau practică se justifică în mod obiectiv, printr-un scop legitim și dacă mijloacele de atingere a acelui scop sunt proporționale, adecvate și necesare;  
 > * _discriminare prin asociere_ – orice faptă de discriminare săvârșita împotriva unei persoane care, deși nu face parte dintr-o categorie de persoane identificată potrivit criteriilor stipulate de prezenta lege, este asociată cu una sau mai multe persoane aparținând unei astfel de categorii de persoane;  
 > * _segregare rasială_ – orice acțiune sau inacțiune care conduce direct sau indirect la separarea ori diferențierea persoanelor pe baza criteriilor de rasă, culoare, origine națională sau etnică;  
 > * _hărţuire_ – orice comportament nedorit care conduce la crearea unui mediu intimidant, ostil, degradant, umilitor sau ofensator, având drept scop sau efect lezarea demnității unei persoane pe baza criteriilor stipulate de prezenta lege;
 
 * Legea privind drepturile copilului (nr. 338 din 15.12.1994 - [sursa](https://www.legis.md/cautare/getResults?doc_id=94939&lang=ro)):
-> * Art.3 Toţi copiii sînt _egali_ în drepturi _fără deosebire de naţionalitate, origine etnică_, sex, limbă, [...] convingeri...
-> * Art.6 Statul ocroteşte inviolabilitatea persoanei copilului, protejîndu-l de orice formă de [...] discriminare...
-> * Art.8(1) Dreptul copilului la libertatea gîndirii, la opinie[...] nu pot fi încălcate sub nici o formă... 
-> (2) Statul garantează copilului[...], dreptul de a-şi _exprima liber aceste opinii_ asupra oricărei probleme care îl priveşte. De opinia copilului care a atins vîrsta de 10 ani se va ţine cont...
-> (4) Nici un copil nu poate fi _constrîns să împărtăşească o opinie_ sau alta, [...] contrar convingerilor sale. _Libertatea conştiinţei copilului este garantată_ de către stat...
-> (5) Părinţii sau persoanele subrogatorii legale au _dreptul să educe copilul conform propriilor convingeri_.
-> * Art. 9. Statul asigură tuturor copiilor posibilităţi şi _condiţii egale pentru însuşirea valorilor_ culturale...
-> * Art. 31(2) Dacă acordul internaţional la care Republica Moldova este parte stabileşte alte reguli decît cele care se conţin în prezenta lege, se aplică regulile acordului internaţional.
+> * Art.3 Toți copiii sunt _egali_ în drepturi _fără deosebire de naționalitate, origine etnică_, sex, limbă, [...] convingeri...
+> * Art.6 Statul ocrotește inviolabilitatea persoanei copilului, protejându-l de orice formă de [...] discriminare...
+> * Art.8(1) Dreptul copilului la libertatea gândirii, la opinie[...] nu pot fi încălcate sub nici o formă... 
+> (2) Statul garantează copilului[...], dreptul de a-și _exprima liber aceste opinii_ asupra oricărei probleme care îl privește. De opinia copilului care a atins vârsta de 10 ani se va ține cont...
+> (4) Nici un copil nu poate fi _constrîns să împărtășească o opinie_ sau alta, [...] contrar convingerilor sale. _Libertatea conștiinței copilului este garantată_ de către stat...
+> (5) Părinții sau persoanele subrogatorii legale au _dreptul să educe copilul conform propriilor convingeri_.
+> * Art. 9. Statul asigură tuturor copiilor posibilități și _condiţii egale pentru însușirea valorilor_ culturale...
+> * Art. 31(2) Dacă acordul internațional la care Republica Moldova este parte stabilește alte reguli decât cele care se conțin în prezenta lege, se aplică regulile acordului internațional.
 
-* Legea cu privire la drepturile persoanelor aparţinînd minorităţilor naţionale şi la statutul juridic al organizaţiilor (nr. 382 din 19.07.2001 - [sursa](http://lex.justice.md/index.php?action=view&view=doc&lang=1&id=312817))
-> Demonstrînd devotament faţă de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecţia minorităţilor naţionale_; [...] ţinînd cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaţionale conform cărora protecţia minorităţilor naţionale, a drepturilor şi libertăţilor persoanelor aparţinînd acestor minorităţi este parte inseparabilă a protecţiei drepturilor omului; Parlamentul adoptă prezenta lege organică.
-> Art.1 În sensul prezentei legi, prin persoane aparţinînd minorităţilor naţionale se înţeleg persoanele care [...] se deosebesc de majoritatea populaţiei - moldoveni - şi se consideră de altă origine etnică.
-> Art.2 Orice persoană aparţinînd unei minorităţi naţionale are dreptul să aleagă liber dacă aparţine minorităţii respective sau nu...
+* Legea cu privire la drepturile persoanelor aparținând minorităților naționale și la statutul juridic al organizațiilor (nr. 382 din 19.07.2001 - [sursa](http://lex.justice.md/index.php?action=view&view=doc&lang=1&id=312817))
+> Demonstrând devotament față de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecția minorităților naţionale_; [...] ținând cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaționale conform cărora protecția minorităților naționale, a drepturilor și libertăților persoanelor aparținând acestor minorități este parte inseparabilă a protecției drepturilor omului; Parlamentul adoptă prezenta lege organică.
+> Art.1 În sensul prezentei legi, prin persoane aparținând minorităților naționale se înțeleg persoanele care [...] se deosebesc de majoritatea populației - moldoveni - și se consideră de altă origine etnică.
+> Art.2 Orice persoană aparținând unei minorități naționale are dreptul să aleagă liber dacă aparține minorității respective sau nu...
 
 ## 7. Mecanisme de redresare
 
@@ -201,14 +186,28 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 * Parlamentul Republicii Moldova;
 * Președinția Republicii Moldova;
 
-### 6.2 Cum se poate redresa situația
+### 7.2 Cum se poate redresa situația
 
 Se propune redenumirea obiectului școlar de istorie în una din variantele "Istoria națională", "Istoria Moldovei", sau "Istoria Republicii Moldova".
 Toate aceste denumiri nu pun în evidenta vreo etnie, și evidențiază specificul obiectului, fata de obiectul paralel "Istoria Universală", menit sa descrie istoria civilizației umane în context general.
 
-## 8 Bibliografie
+## 8. Context istoric
+Pentru a înțelege cum s-a ajuns la situația ca în Republica Moldova unor demnitari de la Ministerul Educației le-a venit idea de a denumi asa obiectul de istorie, urmează o scurta recapitulare a istoriei Moldovei.
 
-### 8.1 Istorie
+### 8.1 Scurt istoric
+În acest scurt paragraf se explica doar de unde apare în Moldova noțiunea de "istoria românilor". Se va omite utilizarea atributelor calificative ca "fals/ă", "adevărat/ă". Cititorul nu trebuie să facă concluzii, doar să înțeleagă cauza denumirii obiectului de către funcționari de la Ministerul Educației.
 
-### 8.2 Educație
+Republica Moldova își are originile în principatul medieval al Moldovei (Țara Moldovei). Principatul Moldovei a fost un stat ce a existat în Europa timp de peste cinci veacuri (1346 – 1859), care, în perioada de înflorire, se afla intre munții Carpați, Marea Neagra și râurile Dunărea și Nistru. Principatul se formase pe teritoriul diverselor triburi Geto-Dacice. În prezent, porțiuni ale Principatului Moldovei medievale fac parte din teritoriile României, Republicii Moldova și Ucrainei. La Sud-Vestul Tarii Moldovei se afla Valahia, iar la Nord-Vestul ei - Transilvania. Valahii își vor numi țara și limba "Românească", dacă e sa simplificam, deoarece o parte din teritoriul Daciei de Sud-Vest, în anul 106 a fost colonizat timp de 160 ani de către oștirile imperiului Roman. După retragerea trupelor romane, limba și obiceiurile noilor "români" s-ar fi transferat și teritoriilor Moldovei. Cu toate ca Moldovenii sunt destul de conservativi, își păstrează denumirea limbii și identitatea ca "moldoveni", exista și numeroase referințe istorice de (auto)identificare a Moldovenilor drept "români", la fel cum exista și cele, care ar spune că Moldovenii nu se identifică drept români.
+
+În 1812, Imperiul Rus, anexează partea Moldovei dintre Nistru și Prut, formând "Basarabia". Începând din acest an apar doua entități Moldovenești: una, la vest de Prut, este unita cu Valahia în 1859, pentru a forma statul modern România; alta, la est de Prut, sub administrația Imperiului Rus. Moldovenii din Basarabia, ulterior Republica Moldova, continuă tradițional a se numi "moldoveni", la fel și limba lor, iar cei de la Vest de Prut se vor identifica drept Români, corespunzător statului format în care trăiesc.
+
+În 1918 după primul război mondial, Transilvania intra sub administrația de la București, Basarabia își va declara independenta de Imperiul Rus, ca "Republică Democratică Moldovenească", pentru o scurta perioada de timp după care, va trece pana în 1940 de ani sub administrația de la București, apoi ulterior intre 1941 și 1944, deci timp de 25 de ani, cumulat, teritoriul Republicii Moldova este parte a României.
+
+După 1944, Basarabia revine sub administrația sovietica, de aceasta data ca Republica Sovietica Socialista Moldovenească. După dezmembrarea Uniunii Sovietice, în 1991, fosta RSSM se declară independentă la 27 august 1991 sub numele actual de Republica Moldova, iar la 2 martie 1992 este recunoscută de ONU. 
+
+## 9 Bibliografie
+
+### 9.1 Istorie
+
+### 9.2 Educație
 * Thematic review of national policies for education - Moldova, 2002 

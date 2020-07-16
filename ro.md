@@ -70,9 +70,9 @@ ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gin
 
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21**
 > Anexa 1. [...]
-- să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
+>- să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
 informația istorică în mod critic și responsabil, pe calea dialogului, prin aflarea dovezilor istorice și prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce privește aspectele controversate și sensibile;
-- să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă[];
+>- să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă[];
 
 pe tern putem constata următoarele: 
 - un subiect controversat și sensibil este _identitatea nationala_. Ideea ca identitatea este "româna" se impune elevului direct din titlul manualului. Despre care analiza critica sau dialog este atunci vorba?

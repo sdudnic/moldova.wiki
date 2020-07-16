@@ -69,7 +69,7 @@ _NB! Convenția nu interzice asimilarea ***voluntară***, de aceea există dovez
 ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gindire_...
 
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21**
-> Anexa 1. [...]
+> Anexa 1. [...]  
 >- să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
 informația istorică în mod critic și responsabil, pe calea dialogului, prin aflarea dovezilor istorice și prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce privește aspectele controversate și sensibile;
 >- să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă[];
@@ -134,8 +134,8 @@ tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive 
 > * Art. 31(2) Dacă acordul internațional la care Republica Moldova este parte stabilește alte reguli decât cele care se conțin în prezenta lege, se aplică regulile acordului internațional.
 
 * Legea cu privire la drepturile persoanelor aparținând minorităților naționale și la statutul juridic al organizațiilor (nr. 382 din 19.07.2001 - [sursa](http://lex.justice.md/index.php?action=view&view=doc&lang=1&id=312817))
-> Demonstrând devotament față de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecția minorităților naţionale_; [...] ținând cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaționale conform cărora protecția minorităților naționale, a drepturilor și libertăților persoanelor aparținând acestor minorități este parte inseparabilă a protecției drepturilor omului; Parlamentul adoptă prezenta lege organică.
-> Art.1 În sensul prezentei legi, prin persoane aparținând minorităților naționale se înțeleg persoanele care [...] se deosebesc de majoritatea populației - moldoveni - și se consideră de altă origine etnică.
+> Demonstrând devotament față de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecția minorităților naţionale_; [...] ținând cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaționale conform cărora protecția minorităților naționale, a drepturilor și libertăților persoanelor aparținând acestor minorități este parte inseparabilă a protecției drepturilor omului; Parlamentul adoptă prezenta lege organică.  
+> Art.1 În sensul prezentei legi, prin persoane aparținând minorităților naționale se înțeleg persoanele care [...] se deosebesc de majoritatea populației - moldoveni - și se consideră de altă origine etnică.  
 > Art.2 Orice persoană aparținând unei minorități naționale are dreptul să aleagă liber dacă aparține minorității respective sau nu...
 
 ## 7. Mecanisme de redresare

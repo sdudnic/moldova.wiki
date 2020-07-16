@@ -10,7 +10,7 @@ Acest document prezintă un studiu la obiectul discriminării etnice a elevilor 
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
 Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit să aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidență fapte obiective, și nu atitudini personale ale autorilor. Ne propunem să ne focalizăm deci **exclusiv asupra denumirii** obiectului.
 
-## 1. Ce s-a făcut până acum pentru a remedia situația (background)?
+## 1. Ce s-a făcut până acum pentru a remedia situația (background)
 În anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat în baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
 
 Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin care a introdus, începând cu 1 septembrie 2006, cursul de "istorie integrată", în curriculumul școlar în locul "Istoria romanilor" și "Istoria universală".
@@ -47,40 +47,20 @@ Descrierea mai detaliată a următoarelor:
 Este un moment de profundă confuzie pentru părinții și elevii ce se considera Evrei, Moldoveni, Ucraineni, Ruși, Găgăuzi, sa explice copiilor la o vârstă fragedă, de ce trebuie sa învețe anume despre "români".
 În opinia noastră situația nu ar fi cu nimic mai avantajoasa dacă acest obiect s-ar numi "Istoria Moldovenilor", "Istoria Ucrainenilor" sau "Istoria Romilor" - în oricare din cazuri ar fi lezate sentimentele etnice ale celorlalte etnii, ce s-ar simți etnii "aparte", istoria cărora nu se merita de a fi inclusă în denumire a unui obiect școlar din unele sau altele motive.
 
-Aducem un extras din "Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960", art.3:
-> În scopul de a elimina sau preveni orice discriminare în sensul prezenței Convenții, statele participante își iau angajamentul:  
+Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
+
+* **"Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960"
+> Art.3 În scopul de a elimina sau preveni orice discriminare [...], statele participante își iau angajamentul:  
 > a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
-Acest articol, era utilizat de CEDO în cazul procesului profesorilor din Transnistria împotriva Moldovei și Rusiei pentru cauza școlilor cu predare în grafia latină).
 
-Deci întrebarea este dacă acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
+Acest articol, utilizat de CEDO în cazul procesului profesorilor din Transnistria împotriva Moldovei și Rusiei pentru cauza școlilor cu predare în grafia latină, probabil se pot aplica și în cazul dat, dacă se confirmă că denumirea dată manualului de Ministerul Educației discriminează etnicii ne-români prin excluderea lor, și-i favorizează pe cei români oferindu-le exclusivitate apariției pe copertă. 
 
-La fel, putem presupune o eventuală încălcare a Declarației Universale a Drepturilor Omului, art.26(2):
-> Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile
-> fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
+Acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
-## 5. Precedente internaționale
-> "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură fată de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
-[Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
+* **Declarația Universala a Drepturilor Omului, 
+> Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 
-Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
-
-Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
-
-
-In România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
-
-## 6. Cadrul legal
-### 6.1 Legislația internațională / europeană 
-
-* **Declarația Universala a Drepturilor Omului** și **Convenția Națiunilor Unite** – stipulează eliminarea tuturor
-formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale. Stipulează promovarea înțelegerii, toleranței și prieteniei între toate popoare și grupele rasiale sau religioase, dau prioritate părinților în a alege felul de învățământ pentru copii lor minori (art.26);
-* **Convenția Europeana a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
-* **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului** (1960, art. 3);
-* **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
-* **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
-tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
-* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
-* **Convenția-cadru pentru protecția minorităților naționale** [traducerea în română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
+* **Convenția-cadru pentru protecția minorităților naționale** 
 > ART. 5(2) [...] parțile se vor abține de la orice politica ori practica având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.
 
 _NB! Convenția nu interzice asimilarea ***voluntară***, de aceea există dovezi că oamenii sunt împotriva unei astfel de practici, cum este de exemplu petiția ["Pentru Istoria Moldovei"](https://www.petitieonline.com/history-md) semnata de mii de oameni, revoltați de asa practici ale funcționarilor de la ministerul Educației, atitudini ce se pot vedea în comentariile la petiția în cauza unde semnatarii își exprima opiniile la aceasta tema._ 
@@ -88,8 +68,7 @@ _NB! Convenția nu interzice asimilarea ***voluntară***, de aceea există dovez
 > ART. 6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _indeosebi în domeniile educatiei_...
 ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gindire_...
 
-* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
-
+* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21**
 > Anexa 1. [...]
 - să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
 informația istorică în mod critic și responsabil, pe calea dialogului, prin aflarea dovezilor istorice și prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce privește aspectele controversate și sensibile;
@@ -103,11 +82,36 @@ pe tern putem constata următoarele:
 Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranaționaliste, xenofobe sau a antisemitismului.
 
 pe tern putem constata următoarele: 
-- ideologia etniei "române" (promovate de cercurile ultra-naționaliste academice și politice), se sugerează tânărului elev direct și fără ocolișuri, de pe însăși coperta manualului, promovând idea că unica istorie ce se merita de învățat la nivel național este cel al etniei române, dovada faptului este că titlul manualului include unicul și singurul etnonim: "românilor" excluzând alte elemente etnice din contextul istoriei naționale a poporului multietnic al Republicii Moldova, inclusiv și poate și în special pentru elevii ce și-ar dori a afirma identitatea majoritară - "moldovenească", distinctă de cea "română". Asa idei "incorecte" sunt eradicate din start și încurajate de a fi privite cu ironie și dispreț.
+- ideologia etniei "române" (promovate de cercurile ultra-naționaliste academice și politice), se sugerează tânărului elev direct și fără ocolișuri, de pe însăși coperta manualului, promovând idea că unica istorie ce se merita de învățat la nivel național este cel al etniei române, dovada faptului este că titlul manualului include unicul și singurul etnonim: "românilor" excluzând alte elemente etnice din contextul istoriei naționale a poporului multietnic al Republicii Moldova, inclusiv, și poate, în special, pentru elevii ce și-ar dori să afirme identitatea majoritară - "moldovenească", indiferent dacă o considera distinctă sau nu de cea "română". Asa idei "incorecte" sunt eradicate din start și încurajate de a fi privite cu ironie și dispreț, manifestând discriminarea lor, de unde și vine acest demers către autorități.
 
 Se promovează prin denumirea manualului de istorie idea că "național" - "istoria națională" - este echivalent cu "român" - "istoria românilor". Așadar, se ignora explicit opiniile moldovenilor, exprimate în recensămintele naționale, privitor la identitatea lor națională - "moldovenească". 
 
 Acest contrast intre opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ura, intoleranta către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
+
+## 5. Precedente internaționale
+> "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură fată de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
+[Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
+
+Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
+
+Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+
+
+În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
+
+## 6. Cadrul legal
+### 6.1 Legislația internațională / europeană 
+
+* **Declarația Universala a Drepturilor Omului** și **Convenția Națiunilor Unite** – stipulează eliminarea tuturor
+formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale. Stipulează promovarea înțelegerii, toleranței și prieteniei între toate popoare și grupele rasiale sau religioase, dau prioritate părinților în a alege felul de învățământ pentru copii lor minori (art.26);
+* **Convenția Europeana a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
+* **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului** (1960, art. 3);
+* **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
+* **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
+tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
+* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
+* **Convenția-cadru pentru protecția minorităților naționale** [traducerea în română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
+* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
 
 ### 6.2 Legislația națională din Republica Moldova
 

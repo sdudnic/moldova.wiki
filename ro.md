@@ -84,6 +84,7 @@ In România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de 
 
 ## 6. Cadrul legal
 ### 6.1 Legislația internațională / europeană 
+
 * **Declarația Universala a Drepturilor Omului** și **Convenția Națiunilor Unite** – stipulează eliminarea tuturor
 formelor de discriminare. Recunosc dreptul la egalitate în fata legii și protecția împotriva discriminării ca fiind drepturi universale. Stipulează promovarea înțelegerii, toleranței și prieteniei între toate popoare și grupele rasiale sau religioase, dau prioritate părinților în a alege felul de învățământ pentru copii lor minori (art.26);
 * **Convenția Europeana a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
@@ -92,6 +93,27 @@ formelor de discriminare. Recunosc dreptul la egalitate în fata legii și prote
 * **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
 tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
+* **Conventia-cadru pentru protectia minoritatilor nationale** [traducerea in română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
+> ART. 5(2) [...] partile se vor abtine de la orice politica ori practica avind drept scop asimilarea persoanelor apartinind minoritatilor nationale impotriva vointei acestora si vor proteja aceste persoane impotriva oricarei actiuni vizind o astfel de asimilare. (! a se tine cont ca acesta nu interzice asimilarea voluntara, trebuie de adus dovezi ca oamenii sunt impotriva unei astfel de practici, dovada este si petitia "petnru istoria moldovei" semnata de mii de oameni)
+> ART. 6(1) Partile vor incuraja [...] toleranta si dialogul [...] dintre toate persoanele ce traiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _indeosebi in domeniile educatiei_...
+> ART. 7 Partile vor asigura respectarea drepturilor [...] la _libertatea de gindire_...
+
+* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
+
+> Anexa 1. [...]
+> - să facă posibilă la elevi dezvoltarca capacitătii intelectuale de a analiza si a interpreta
+informatia istorică în mod critic si responsabil, pe calea dialogului, prin aflarea dovezilor istorice si prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce priveste aspectele controversate si sensibile;
+> - să permită cetătenilor Europei să îsi formeze si să îsi afirme propria identitate individuală si colectivă[];
+
+pe tern putem constata urmatoarele: 
+- un subiect contraversat si sensibil este _identitatea nationala_. Ideea ca identitatea este "româna" se impune elevului direct din titlul manualului. Depre care analiza critica sau dialog este atunci vorba?
+- "cetatenii Europei" in Republica Moldova sunt denumiti, conform titului manualului "români". Aces cliseu apare in fata copilului chiar si atunci cand manualul este inchis, direct de pe coperta. Depre care identitate "proprie" poate sa viseze un elev-cetatean ce se considera moldovean, nu si român? Acest cliseul este impus de unele cercuri academice nationaliste, la minister este considerat unicul corect si promovat oficial in manuelele scolare.
+
+> 2. Manipularea istoriei
+> Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranationaliste, xenofobe sau a antisemitismului.
+
+pe tern putem constata urmatoarele: 
+- ideologie etniei "române", promovate de cercurile ultra-nationaliste academice si politice, se sugereaza tanarului elev direct si fara ocolisuri, de pe insisi coperta manualului, promovand idea ca unica istorie ce se merita de invatat la nivel national este cel al etniei române, dovada faptului este ca titlul manualului include unicul si singurul etnonim: "românilor" excluzand alte elemente etnice din contextul istoriei nationale a poporului multietnic al Republicii Moldova, inclusiv elevii ce si-ar dori afirma identitatea majoritara - "moldoveneasca", distinca de cea "româna". Se promoveaza din denumire idea ca "national" este "român", si deci, se ignora explicit opiniile moldovenilor, exprimate in recensamintele nationale, privitor la identitatea lor nationala - "moldoveneasca", si nu "româna". Aceast contrast intre opinia nationalista acamdemica si realitatea factuala de pe teren creaza teren propice pentru sentimente de neintelegere, ura, intoleranta catre persoanele ce nu impartasesc teoria "româna" a identitaii populatiei majoritare din Republica Moldova, invinuiri reciproce, marsuri si manifestatii etno-centriste, radicalizarea opiniilor exprimate in public si pe retelele de socializare.
 
 ### 6.2 Legislația națională din Republica Moldova
 
@@ -104,14 +126,19 @@ tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive 
 > * _hărţuire_ – orice comportament nedorit care conduce la crearea unui mediu intimidant, ostil, degradant, umilitor sau ofensator, având drept scop sau efect lezarea demnității unei persoane pe baza criteriilor stipulate de prezenta lege;
 
 * Legea privind drepturile copilului (nr. 338 din 15.12.1994 - [sursa](https://www.legis.md/cautare/getResults?doc_id=94939&lang=ro)):
-> * Art. 3 Toţi copiii sînt _egali_ în drepturi _fără deosebire de naţionalitate, origine etnică_, sex, limbă, [...] convingeri...
-> * Art. 6 Statul ocroteşte inviolabilitatea persoanei copilului, protejîndu-l de orice formă de [...] discriminare...
-> * Art. 8 (1) Dreptul copilului la libertatea gîndirii, la opinie[...] nu pot fi încălcate sub nici o formă... 
+> * Art.3 Toţi copiii sînt _egali_ în drepturi _fără deosebire de naţionalitate, origine etnică_, sex, limbă, [...] convingeri...
+> * Art.6 Statul ocroteşte inviolabilitatea persoanei copilului, protejîndu-l de orice formă de [...] discriminare...
+> * Art.8(1) Dreptul copilului la libertatea gîndirii, la opinie[...] nu pot fi încălcate sub nici o formă... 
 > (2) Statul garantează copilului[...], dreptul de a-şi _exprima liber aceste opinii_ asupra oricărei probleme care îl priveşte. De opinia copilului care a atins vîrsta de 10 ani se va ţine cont...
 > (4) Nici un copil nu poate fi _constrîns să împărtăşească o opinie_ sau alta, [...] contrar convingerilor sale. _Libertatea conştiinţei copilului este garantată_ de către stat...
 > (5) Părinţii sau persoanele subrogatorii legale au _dreptul să educe copilul conform propriilor convingeri_.
 > * Art. 9. Statul asigură tuturor copiilor posibilităţi şi _condiţii egale pentru însuşirea valorilor_ culturale...
 > * Art. 31(2) Dacă acordul internaţional la care Republica Moldova este parte stabileşte alte reguli decît cele care se conţin în prezenta lege, se aplică regulile acordului internaţional.
+
+* Legea cu privire la drepturile persoanelor aparţinînd minorităţilor naţionale şi la statutul juridic al organizaţiilor (nr. 382 din 19.07.2001 - [sursa](http://lex.justice.md/index.php?action=view&view=doc&lang=1&id=312817))
+> Demonstrînd devotament faţă de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecţia minorităţilor naţionale_; [...] ţinînd cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaţionale conform cărora protecţia minorităţilor naţionale, a drepturilor şi libertăţilor persoanelor aparţinînd acestor minorităţi este parte inseparabilă a protecţiei drepturilor omului; Parlamentul adoptă prezenta lege organică.
+> Art.1 În sensul prezentei legi, prin persoane aparţinînd minorităţilor naţionale se înţeleg persoanele care [...] se deosebesc de majoritatea populaţiei - moldoveni - şi se consideră de altă origine etnică.
+> Art.2 Orice persoană aparţinînd unei minorităţi naţionale are dreptul să aleagă liber dacă aparţine minorităţii respective sau nu...
 
 ## 7. Mecanisme de redresare
 

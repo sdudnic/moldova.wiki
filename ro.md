@@ -1,6 +1,8 @@
 # Denumirea obiectului școlar de istorie națională în Republica Moldova
 în contextul diversității și egalității etnice a elevilor
 
+<small>pus la zi în iulie, 2020</small>
+
 > Documentul, original în limba română, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
@@ -79,27 +81,33 @@ formelor de discriminare. Recunosc dreptul la egalitate în fata legii și prote
 tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
 * **Convenția-cadru pentru protecția minorităților naționale** [traducerea în română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
-> ART. 5(2) [...] parțile se vor abține de la orice politica ori practica având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.  
+> ART. 5(2) [...] parțile se vor abține de la orice politica ori practica având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.
+
 _NB! Convenția nu interzice asimilarea ***voluntară***, de aceea există dovezi că oamenii sunt împotriva unei astfel de practici, cum este de exemplu petiția ["Pentru Istoria Moldovei"](https://www.petitieonline.com/history-md) semnata de mii de oameni, revoltați de asa practici ale funcționarilor de la ministerul Educației, atitudini ce se pot vedea în comentariile la petiția în cauza unde semnatarii își exprima opiniile la aceasta tema._ 
+
 > ART. 6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _indeosebi în domeniile educatiei_...
-> ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gindire_...
+ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gindire_...
 
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
 
 > Anexa 1. [...]
-> - să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
+- să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
 informația istorică în mod critic și responsabil, pe calea dialogului, prin aflarea dovezilor istorice și prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce privește aspectele controversate și sensibile;
-> - să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă[];
+- să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă[];
 
 pe tern putem constata următoarele: 
 - un subiect controversat și sensibil este _identitatea nationala_. Ideea ca identitatea este "româna" se impune elevului direct din titlul manualului. Despre care analiza critica sau dialog este atunci vorba?
 - "cetățenii Europei" în Republica Moldova sunt denumiți, conform titlului manualului "români". Acest clișeu apare în fata copilului chiar și atunci când manualul este închis, direct de pe coperta. Despre care identitate "proprie" poate sa viseze un elev-cetățean ce se considera moldovean, nu și român? Acest clișeul este impus de unele cercuri academice naționaliste, la minister este considerat unicul corect și promovat oficial în manelele școlare.
 
-> 2. Manipularea istoriei
-> Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranaționaliste, xenofobe sau a antisemitismului.
+> 2. Manipularea istoriei  
+Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranaționaliste, xenofobe sau a antisemitismului.
 
 pe tern putem constata următoarele: 
-- ideologie etniei "române", promovate de cercurile ultra-naționaliste academice și politice, se sugerează tânărului elev direct și fără ocolișuri, de pe înșiși coperta manualului, promovând idea ca unica istorie ce se merita de învățat la nivel național este cel al etniei române, dovada faptului este ca titlul manualului include unicul și singurul etnonim: "românilor" excluzând alte elemente etnice din contextul istoriei naționale a poporului multietnic al Republicii Moldova, inclusiv elevii ce și-ar dori afirma identitatea majoritara - "moldoveneasca", distincta de cea "româna". Se promovează din denumire idea ca "național" este "român", și deci, se ignora explicit opiniile moldovenilor, exprimate în recensămintele naționale, privitor la identitatea lor națională - "moldoveneasca", și nu "româna". Acest contrast intre opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ura, intoleranta către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
+- ideologia etniei "române" (promovate de cercurile ultra-naționaliste academice și politice), se sugerează tânărului elev direct și fără ocolișuri, de pe însăși coperta manualului, promovând idea că unica istorie ce se merita de învățat la nivel național este cel al etniei române, dovada faptului este că titlul manualului include unicul și singurul etnonim: "românilor" excluzând alte elemente etnice din contextul istoriei naționale a poporului multietnic al Republicii Moldova, inclusiv și poate și în special pentru elevii ce și-ar dori a afirma identitatea majoritară - "moldovenească", distinctă de cea "română". Asa idei "incorecte" sunt eradicate din start și încurajate de a fi privite cu ironie și dispreț.
+
+Se promovează prin denumirea manualului de istorie idea că "național" - "istoria națională" - este echivalent cu "român" - "istoria românilor". Așadar, se ignora explicit opiniile moldovenilor, exprimate în recensămintele naționale, privitor la identitatea lor națională - "moldovenească". 
+
+Acest contrast intre opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ura, intoleranta către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
 
 ### 6.2 Legislația națională din Republica Moldova
 

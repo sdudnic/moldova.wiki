@@ -7,7 +7,7 @@ Intre timp Grupul a lucrat la textul adresării pentru a include informație sup
 
 Pe 12 iulie 2020, în absenta cărorva progrese vizibile, Grupul a decis dezghețarea dosarului, sa marga măcar cum este el, decât sa stea la infinit înghețat.
 
-Consiliul a dezghețat dosarul, dând și niște informații despre răspunsurile din 2019 de către minister, care pesemne mai înainte nu le dăduse, și anume
+Consiliul a dezghețat dosarul, dând și niște informații despre răspunsurile din 2019 de către minister, care pesemne mai înainte nu le dăduse, și anume 
 <a href="https://drive.google.com/file/d/1uahrFhkkckaT-yEFmkWx1SVTfbvpgeay/preview" target="_blank">acesta</a>.
 
 Afara de asta, s-a mai cerut Grupului sa i se dea informații pentru dosar, despre grup în forma scrisa, cu prezentarea acordului grupului de inițiativă în forma scrisa. 

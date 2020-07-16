@@ -9,6 +9,6 @@ Pe 12 iulie 2020, în absenta cărorva progrese vizibile, Grupul a decis dezghe�
 
 Consiliul a dezghețat dosarul, dând și niște informații despre răspunsurile din 2019 de către minister, care pesemne mai înainte nu le dăduse, și anume acesta: 
 
-<iframe src="https://drive.google.com/file/d/1uahrFhkkckaT-yEFmkWx1SVTfbvpgeay/preview" width="640" height="480"></iframe>
+<a href="https://drive.google.com/file/d/1uahrFhkkckaT-yEFmkWx1SVTfbvpgeay/preview" target="_new"></a>
 
 Afara de asta, s-a mai cerut Grupului sa i se dea informații pentru dosar, despre grup în forma scrisa, cu prezentarea acordului grupului de inițiativă în forma scrisa. 

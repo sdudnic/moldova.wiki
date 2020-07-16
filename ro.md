@@ -49,7 +49,7 @@ Este un moment de profundă confuzie pentru părinții și elevii ce se consider
 
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
 
-* **"Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960"
+* **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960**
 > Art.3 În scopul de a elimina sau preveni orice discriminare [...], statele participante își iau angajamentul:  
 > a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
 
@@ -57,7 +57,7 @@ Acest articol, utilizat de CEDO în cazul procesului profesorilor din Transnistr
 
 Acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
-* **Declarația Universala a Drepturilor Omului, 
+* **Declarația Universala a Drepturilor Omului**
 > Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 
 * **Convenția-cadru pentru protecția minorităților naționale** 

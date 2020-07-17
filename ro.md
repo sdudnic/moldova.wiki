@@ -25,7 +25,7 @@ Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manuale
 
 ## 2. Starea actuală de lucruri
 
-Pe când în Republica Moldova există o limba oficială - moldovenească (cunoscută și sub denumirea de "română"), consfințită în Constituția Republicii, nu se constată nicio etnie oficială.
+Pe când în Republica Moldova există o limba oficială consfințită în Constituția Republicii, în legislație nu se constată nicio etnie oficială.
 
 Componența etnică a populației Republicii Moldova, conform rezultatelor recensământului național, este prezentată în următorul tabel, în care aflăm cifrele oficiale ale recensământului populației din 2004 și 2014. Recensământul înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
 
@@ -34,6 +34,8 @@ Componența etnică a populației Republicii Moldova, conform rezultatelor recen
 _Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul Național de Statistica al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_
 
 Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-au declarat 73.5% din cetățeni, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Subliniem ca este opinia directă, brută, declarată a cetățenilor. Nu este aplicat niciun filtru subiectiv a unor "experți" individuali, sau grupuri "științifice", politice, sau de altă natură.
+
+Să ne uităm spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a manualului, se poate constata cu stupoare, că cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparente (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori! 
 
 ## 3. De ce e important de făcut ceva acum?
 

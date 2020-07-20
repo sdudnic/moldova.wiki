@@ -25,7 +25,7 @@ Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manuale
 
 ## 2. Starea actuală de lucruri
 
-Pe când în Republica Moldova există o limba oficială consfințită în Constituția Republicii, în legislație nu se constată nicio etnie oficială.
+Pe când în Republica Moldova există o *limbă oficială* consfințită în Constituția Republicii, în legislație nu se constată nicio *etnie oficială*.
 
 Componența etnică a populației Republicii Moldova, conform rezultatelor recensământului național, este prezentată în următorul tabel, în care aflăm cifrele oficiale ale recensământului populației din 2004 și 2014. Recensământul înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
 
@@ -34,15 +34,6 @@ Componența etnică a populației Republicii Moldova, conform rezultatelor recen
 _Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul Național de Statistica al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_
 
 Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-au declarat 73.5% din cetățeni, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Subliniem ca este opinia directă, brută, declarată a cetățenilor. Nu este aplicat niciun filtru subiectiv a unor "experți" individuali, sau grupuri "științifice", politice, sau de altă natură.
-
-Să ne uităm spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a manualului, se poate constata cu stupoare, că cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparente (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori! 
-
-## 3. De ce e important de făcut ceva acum?
-
-Descrierea mai detaliată a următoarelor:
-* Elevii din R. Moldova de etnie ne-română sunt puși în situație de inferioritate de mult (cât?) timp deja;
-* Impunere a unui punct de vedere subiectiv la nivel de stat: Etnia română practic se impune de stat, implicit și explicit; etnicilor ce se considera actualmente moldoveni, nu li se lasă nicio alegere;
-* Suveranitatea Moldovei sub semnul întrebării: În caz dacă elevii moldoveni se vor asocia cu etnia română din ce în ce mai mult, existența statului Republica Moldova se va pune din ce în ce mai mult sub semnul întrebării: la ce trebuie două state vecine cu aceeași etnie?
 
 ## 4. De ce am putea constata o discriminare?
 
@@ -90,6 +81,23 @@ Se promovează prin denumirea manualului de istorie idea că "național" - "isto
 
 Acest contrast intre opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ura, intoleranta către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
 
+* **Recomandarea 111/1989 cu privire la dimensiunea europeană a educației** (sursa mai jos), ne vorbește că "dimensiunea europeană a educației, Europa se extinde pe întregul continent" (p.5) și ca educația trebuie sa contribuie la "cunoașterea 'altora'" [popoare, națiuni, n.r.] (punct 2)
+* **Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice (R(98)5)** menționează ca "una dintre misiunile educației este formarea tinerilor să respecte culturile în diversitatea lor, cetățenia și democrația"
+
+Pe teren: Să ne uităm spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a manualului, se poate constata cu stupoare, că **cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparente (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori** ! 
+Despre care "cunoaștere a altuia" se poate vorbi în acest caz, pe când practic totul se rezumă la "români"? Despre care respect al culturii altora, când aceștia nici nu se pomenesc în manual? Cum vedem, noțiunea de cetățean al Republicii Moldova este pe larg înlocuită cu noțiunea de etnic român, și aceasta direct de pe coperta manualului, din titlul său.
+Dacă este vorba de moștenirea comună, cât din conținutul manualului, atât și mai ales din titlu, nu trebuie sa fie exclusă moștenirea lăsată de alte grupuri etnice, fapt constatat cu tristețe la momentul actual răsfoind manualele apărute sub egida ministerului național al educației.
+
+*Recomandarea R95/5* privind "păstrarea moștenirii istorice" stipulează (p.III din Anexa), că difuzarea materialelor în ce privește patrimoniul trebuie sa fie *multilaterală*. Actualmente multilateralitatea nu este încurajată, ci se dă preferință unui singur punct de vedere asupra istoriei - toată informația - începând cu titlul manualului - se focalizează pe **etnocentrismul național român**. 
+
+* Putem aminti și **Rezoluția 60/7 a Adunării Generale a ONU**, despre Memoria Holocaustului, care incita (punct 2) țările membre sa elaboreze programe educative în acest sens. Nici cuvântul "holocaust", nici cuvântul "evre/u/i" nu se regăsește în conținutul manualului de istorie de care am amintit mai sus. În asa fel, se trece sub tăcere memoria unei din cele mai odioase crime comise în istoria omenirii.
+
+* **Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa** susține "necesitatea realizării unei înțelegeri reciproce și a unei încrederi mai profunde între popoare, în special prin realizarea unui curriculum de istorie care să elimine prejudecățile și stereotipurile și să sublinieze rolul influentei reciproce pozitive între diferite țări, religii și idei în cadrul dezvoltării istorice a Europei"
+- pe teren vedem afișat direct pe copertă manualului de istorie *stereotipul* pe care îl promovează unii academicieni și politicieni din extrema dreapta, despre idea ca moldovenii sunt români? Nu avem nimic despre informarea ca asa o teorie exista, însă de ce aceasta idee se impune asa direct? Suntem la fel în căutarea unei influenta reciproce pozitive ale altor tari, în afara de românia, asupra poporului Moldovenesc. Oare nu este acea influenta deportările și foametea din perioada sovietica, care se atribuie exclusiv unui popor vecin? Despre întemeierea Tarilor Moldovei și a Valahiei se spune (același manual de mai sus, pag 26) ca ar fi "române", pe când în acei ani nu se cunosc încă surse istorice ce ar atesta aceste afirmații. Deci, este vorba de impunere a unui stereotip de gândire elevilor, capacitatea de analiza și de depistare a propagandei a cărora încă se formează?! 
+Cum sa luptam cu stereotipurile și falsul, când sărbătoarea oficiala națională cu denumirea "Limba Noastră" (vezi hot. 433 a Sovietului Suprem al RSSM din 26-12-1990), sărbătorită pe 31 august, este descrisă (în pagina 47 a aceluiași manual) că ar fi având denumirea de "Limba Noastră cea Română"?!
+
+* **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) ca indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Si, clar lucru, este completamente ignorat în titlul manualului, unde diversitatea etnică se rezuma la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
+
 ## 5. Precedente internaționale
 > "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură fată de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
 [Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
@@ -97,7 +105,6 @@ Acest contrast intre opinia naționalistă academică și realitatea factuală d
 Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
 
 Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
-
 
 În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
 
@@ -113,7 +120,12 @@ formelor de discriminare. Recunosc dreptul la egalitate în fata legii și prote
 tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
 * **Convenția-cadru pentru protecția minorităților naționale** [traducerea în română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
-* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
+Recomandările Adunării Parlamentare a Consiliul Europei:
+* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul XXI** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
+* cu privire la dimensiunea europeană a educației [Recomandarea 111/1989, în EN/FR](http://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=15145&lang=en), 
+* Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa [sursa](http://www.istorie-bucuresti.ro/download.php?view.23), 
+* Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice (R(98)5)
+* Memorandumul pentru educația permanentă, elaborat de Uniunea Europeană [sursa](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf)
 
 ### 6.2 Legislația națională din Republica Moldova
 

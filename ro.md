@@ -1,8 +1,6 @@
 # Denumirea obiectului școlar de istorie națională în Republica Moldova
 în contextul diversității și egalității etnice a elevilor
 
-<small>pus la zi în iulie, 2020</small>
-
 > Documentul, original în limba română, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
@@ -147,7 +145,11 @@ Recomandările Adunării Parlamentare a Consiliul Europei:
 * Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice [(R(98)5)](http://geapolis.eu/Doc21.pdf)
 * Memorandumul pentru educația permanentă, elaborat de Uniunea Europeană [sursa](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf)
 
-### 6.2 Legislația națională din Republica Moldova
+### 6.2 Rapoarte și relații R. Moldova - organisme internaționale
+Consiliul Europei
+* Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)
+
+### 6.3 Legislația națională din Republica Moldova
 
 * Legea cu privire la asigurarea egalității (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  

@@ -112,9 +112,9 @@ Istoria se studiază în toate statele europene. În majoritatea obiectul se num
 
 Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
 
-* Cazul **României**
+* **România**
 
-În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [sursa](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1).
+În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1)
 
 Finalităţile disciplinei *Istorie* în gimnaziile din România se subsumează modelului educațional, așa cum este el definit în Legea 1/2011. În ciclul gimnazial istoria își asumă:
 - dezvoltarea unor elemente legate de dezvoltarea gândirii critice;
@@ -233,8 +233,13 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 
 ### 7.2 Cum se poate redresa situația
 
-Se propune redenumirea obiectului școlar de istorie în una din variantele "Istoria națională", "Istoria Moldovei", sau "Istoria Republicii Moldova".
-Toate aceste denumiri nu pun în evidenta vreo etnie, și evidențiază specificul obiectului, fata de obiectul paralel "Istoria Universală", menit sa descrie istoria civilizației umane în context general.
+Ținând cont de cele expuse mai sus, 
+în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
+în numele poporului Republicii Moldova, reunit sub numele general de Moldoveni,
+cerem Ministerului Educației:
+a) de-etnizarea denumirii obiectului școlar de istorie, luând ca exemplu oricare altă tară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" (cu, sau fără sufixul "și Universală").
+b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care să elimine tratamentul politic și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale.
+
 
 ## 8. Context istoric
 Pentru a înțelege cum s-a ajuns la situația ca în Republica Moldova unor demnitari de la Ministerul Educației le-a venit ideea de a denumi așa obiectul de istorie, urmează o scurta recapitulare a istoriei Moldovei.

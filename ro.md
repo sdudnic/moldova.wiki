@@ -4,7 +4,7 @@
 > Documentul, original în limba română, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
-Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Educației). Ministerul impune, în curriculum-ul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamată de 7% din populația țării.
+Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Educației). Ministerul impune, în curriculumul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamată de 7% din populația țării.
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
 Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit să aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidență fapte obiective, și nu atitudini personale ale autorilor. Ne propunem să ne focalizăm deci **exclusiv asupra denumirii** obiectului.
 
@@ -15,7 +15,7 @@ Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin ca
 
 Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manualelor "Georg Eckert", prezentând cea de-a doua evaluare a manualelor de istorie integrată, a atras atenția că doar autorii manualului pentru clasa a VI-a au ținut cont de observațiile și sugestiile din primul raport și doar acest manual întrunește calitățile unei lucrări didactice realizate după principiile integrării și multiperspectivităţii.
 
-Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fata Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis "Istoria - curs integrat". 
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fața Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis "Istoria - curs integrat". 
 
 În 2010 Ministerul Educației din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
 
@@ -94,11 +94,11 @@ Dacă este vorba de "moștenirea comună", pai cât din conținutul manualului, 
 
 * **Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa** susține "necesitatea realizării unei înțelegeri reciproce și a unei încrederi mai profunde între popoare, în special prin realizarea unui curriculum de istorie care să elimine prejudecățile și stereotipurile și să sublinieze rolul influenței reciproce pozitive între diferite țări, religii și idei în cadrul dezvoltării istorice a Europei"
 
-*pe teren* vedem afișat direct pe copertă manualului de istorie stereotipul (promovat de unii academicieni și politicieni din extremă dreapta), despre idea ca moldovenii sunt români. Nu avem nimic împotriva informării elevului că așa o teorie există, și este susținută de multă lume, însă suntem împotriva unicității acestei idei și lipsa din manual a opiniilor alternative ce la fel exista în societate și sunt ignorate de manuale.
+*pe teren* vedem afișat direct pe copertă manualului de istorie stereotipul (promovat de unii academicieni și politicieni din extremă dreapta), despre idea ca moldovenii sunt români. Nu avem nimic împotriva informării elevului că așa o teorie există, și este susținută de multă lume, însă suntem împotriva unicității acestei idei și lipsa din manual a opiniilor alternative ce la fel exista în societate și sunt ignorate de manuale.
 
-Sa căutăm în manual urme de *influențe reciproce pozitive* ale altor țări, popoare, în afara de România, asupra poporului Moldovenesc! Din păcate influențele externe deseori se limitează la deportările și foametea din perioada sovietică, care se atribuie exclusiv unui popor vecin. Despre influențele pozitive ale altor popoare sau națiuni informația este fie foarte puțin prezentă, fie lipsește cu desăvârșire.
+Sa căutăm în manual urme de *influențe reciproce pozitive* ale altor țări, popoare, în afara de România, asupra poporului Moldovenesc! Din păcate influențele externe deseori se limitează la deportările și foametea din perioada sovietică, care se atribuie exclusiv unui popor vecin. Despre influențele pozitive ale altor popoare sau națiuni informația este fie foarte puțin prezentă, fie lipsește cu desăvârșire.
 
-Despre *întemeierea* Țărilor Moldovei și a Valahiei se spune (același manual de mai sus, pag 26) că ar fi țări "române", pe când în acei ani nu se cunosc încă surse istorice ce ar atesta aceste afirmații, sau dacă așa surse și există, ele nu se aduc în manual elevilor. Elevul este impus sa creadă "pe cuvânt" autorii manualelor. În așa fel se impune un stereotip de gândire la copii, capacitatea de analiză și de depistare a propagandei a cărora încă se formează.
+Despre *întemeierea* Țărilor Moldovei și a Valahiei se spune (același manual de mai sus, pag 26) că ar fi țări "române", pe când în acei ani nu se cunosc încă surse istorice ce ar atesta aceste afirmații, sau dacă așa surse și există, ele nu se aduc în manual elevilor. Elevul este impus sa creadă "pe cuvânt" autorii manualelor. În așa fel se impune un stereotip de gândire la copii, capacitatea de analiză și de depistare a propagandei a cărora încă se formează.
 
 Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială națională cu denumirea "Limba Noastră" (vezi hot. 433 a Sovietului Suprem al RSSM din 26-12-1990), sărbătorită pe 31 august, este descrisă (în pagina 47 a aceluiași manual) că ar fi având denumirea de "Limba Noastră cea Română"?!
 
@@ -155,7 +155,7 @@ Consiliul Europei
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
 > * _discriminare directă_ – tratarea unei persoane în baza oricăruia dintre criteriile prohibitive în manieră mai puțin favorabilă decât tratarea altei persoane într-o situație comparabilă;  
 > * _discriminare indirectă_ – orice prevedere, acțiune, criteriu sau practică aparent neutră care are drept efect dezavantajarea unei persoane față de o altă persoană în baza criteriilor stipulate de prezenta lege, în afară de cazul în care acea prevedere, acțiune, criteriu sau practică se justifică în mod obiectiv, printr-un scop legitim și dacă mijloacele de atingere a acelui scop sunt proporționale, adecvate și necesare;  
-> * _discriminare prin asociere_ – orice faptă de discriminare săvârșita împotriva unei persoane care, deși nu face parte dintr-o categorie de persoane identificată potrivit criteriilor stipulate de prezenta lege, este asociată cu una sau mai multe persoane aparținând unei astfel de categorii de persoane;  
+> * _discriminare prin asociere_ – orice faptă de discriminare săvârșită împotriva unei persoane care, deși nu face parte dintr-o categorie de persoane identificată potrivit criteriilor stipulate de prezenta lege, este asociată cu una sau mai multe persoane aparținând unei astfel de categorii de persoane;  
 > * _segregare rasială_ – orice acțiune sau inacțiune care conduce direct sau indirect la separarea ori diferențierea persoanelor pe baza criteriilor de rasă, culoare, origine națională sau etnică;  
 > * _hărţuire_ – orice comportament nedorit care conduce la crearea unui mediu intimidant, ostil, degradant, umilitor sau ofensator, având drept scop sau efect lezarea demnității unei persoane pe baza criteriilor stipulate de prezenta lege;
 
@@ -181,7 +181,7 @@ Consiliul Europei
 Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
 Conform Legii Învățământului și în limitele regulamentelor curente ale proiectului Guvernului
 Moldovei/Băncii Mondiale, problemele curriculare (procedurile de implementare și politici) țin de competența Ministerului Învățământului și sunt soluționate la nivelul structurilor sale abilitate. Ministerul Învățământului – prin intermediul Colegiului său „Consiliul de Conducere” – are un rol primordial în implementarea politicii educaționale, determinând și promovând noul concept în domeniul învățământului, precum și direcțiile principale de învățământ național.
-O adresare către Președintele Republicii Moldova a fost deja făcută în acest sens, fără nici un răspuns la aceasta zi, însă după redactarea acestei scrisori îi vom re-adresa apelul, pentru a-i da mai multe texte de referință și mecanisme de influență asupra Ministerului, pe care, înțelegem bine, nu-l poate influența direct.
+O adresare către Președintele Republicii Moldova a fost deja făcută în acest sens, fără nici un răspuns la aceasta zi, însă după redactarea acestei scrisori îi vom readresa apelul, pentru a-i da mai multe texte de referință și mecanisme de influență asupra Ministerului, pe care, înțelegem bine, nu-l poate influența direct.
 În cazul, foarte probabil, în care ministerul nu va considera aceasta întrebare drept prioritară, sau problematică, se va face o adresare la grupul de asociații ce lupta pentru egalitate în Europa "European Directory of Equality Bodies", agenția specializata a UE "European Union Agency for Fundamental Rights/Agence des droits fondamentaux de l'Union européenne", agențiile și departamentele specializate ale Consiliului Europei, Curții Europene pentru Drepturile Omului, OSCE, ONU, în paralel, pentru a influența Guvernul, și respectiv, Ministerul pentru a face pași în acest domeniu.
 Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom remarca că pentru a preveni orice încercări de presiuni din partea organismelor naționale asupra grupului de inițiativă, se va face apel inițial către organismele internaționale, și doar apoi la cele naționale:
 
@@ -237,7 +237,7 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
 în numele poporului Republicii Moldova, reunit sub numele general de Moldoveni,
 cerem Ministerului Educației:
-a) de-etnizarea denumirii obiectului școlar de istorie, luând ca exemplu oricare altă tară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" (cu, sau fără sufixul "și Universală").
+a) de-etnizarea denumirii obiectului școlar de istorie, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" (cu, sau fără sufixul "și Universală").
 b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care să elimine tratamentul politic și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale.
 
 
@@ -261,5 +261,6 @@ După 1944, Basarabia revine sub administrația sovietică, de aceasta data ca R
 
 ### 9.2 Educație
 * Thematic review of national policies for education - Moldova, 2002 
+
 
 

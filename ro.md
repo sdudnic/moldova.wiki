@@ -1,7 +1,7 @@
 # Denumirea obiectului școlar de istorie națională în Republica Moldova
 în contextul diversității și egalității etnice a elevilor
 
-> Documentul, original în limba română, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
+> Documentul, original în limba moldovenească, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
 Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Educației). Ministerul impune, în curriculumul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamată de 7% din populația țării.
@@ -114,7 +114,7 @@ Consiliul Europei
 
 * **Constituția Republicii Moldova** Art.5(2) Nici o ideologie nu poate fi instituită ca ideologie oficială a statului.
 
-*pe teren* se observă ca ideologia "identității românești" a poporului și a limbii moldovenilor este predată oficial și fără nicio alternativă în școlile din Republica Moldova, atât ca conținut al manualelor, cât chiar și după denumirea lor. Copiii moldoveni nu au altă alternativă decât a denumi limba "română", literatura - "română", și istoria - "română". Aceasta idee și labelizare discutabilă este unica versiune ce se impune copiilor moldoveni. Minoritățile naționale sunt practic excluse din aceste obiecte. Majoritatea moldoveneasca nu are decât a accepta această ideologie de stat.
+*pe teren* se observă că ideologia "identității românești" a poporului și a limbii moldovenilor este predată oficial și fără nicio alternativă în școlile din Republica Moldova, atât ca conținut al manualelor, cât chiar și după denumirea lor. Copiii moldoveni nu au altă alternativă decât a denumi limba "română", literatura - "română", și istoria - "română". Aceasta idee și labelizare discutabilă este unica versiune ce se impune copiilor moldoveni. Minoritățile naționale sunt practic excluse din aceste obiecte. Majoritatea moldoveneasca nu are decât a accepta această ideologie de stat.
 
 * **Legea cu privire la asigurarea egalității** (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
@@ -243,6 +243,3 @@ b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care s
 
 ## 6 Bibliografie
 * Thematic review of national policies for education - Moldova, 2002 
-
-
-

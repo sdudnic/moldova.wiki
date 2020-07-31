@@ -116,7 +116,7 @@ Consiliul Europei
 
 *pe teren* se observă ca ideologia "identității românești" a poporului și a limbii moldovenilor este predată oficial și fără nicio alternativă în școlile din Republica Moldova, atât ca conținut al manualelor, cât chiar și după denumirea lor. Copiii moldoveni nu au altă alternativă decât a denumi limba "română", literatura - "română", și istoria - "română". Aceasta idee și labelizare discutabilă este unica versiune ce se impune copiilor moldoveni. Minoritățile naționale sunt practic excluse din aceste obiecte. Majoritatea moldoveneasca nu are decât a accepta această ideologie de stat.
 
-* Legea cu privire la asigurarea egalității (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
+* **Legea cu privire la asigurarea egalității** (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
 > * _discriminare directă_ – tratarea unei persoane în baza oricăruia dintre criteriile prohibitive în manieră mai puțin favorabilă decât tratarea altei persoane într-o situație comparabilă;  
 > * _discriminare indirectă_ – orice prevedere, acțiune, criteriu sau practică aparent neutră care are drept efect dezavantajarea unei persoane față de o altă persoană în baza criteriilor stipulate de prezenta lege, în afară de cazul în care acea prevedere, acțiune, criteriu sau practică se justifică în mod obiectiv, printr-un scop legitim și dacă mijloacele de atingere a acelui scop sunt proporționale, adecvate și necesare;  
@@ -124,7 +124,7 @@ Consiliul Europei
 > * _segregare rasială_ – orice acțiune sau inacțiune care conduce direct sau indirect la separarea ori diferențierea persoanelor pe baza criteriilor de rasă, culoare, origine națională sau etnică;  
 > * _hărţuire_ – orice comportament nedorit care conduce la crearea unui mediu intimidant, ostil, degradant, umilitor sau ofensator, având drept scop sau efect lezarea demnității unei persoane pe baza criteriilor stipulate de prezenta lege;
 
-* Legea privind drepturile copilului (nr. 338 din 15.12.1994 - [sursa](https://www.legis.md/cautare/getResults?doc_id=94939&lang=ro)):
+* **Legea privind drepturile copilului** (nr. 338 din 15.12.1994 - [sursa](https://www.legis.md/cautare/getResults?doc_id=94939&lang=ro)):
 > * Art.3 Toți copiii sunt _egali_ în drepturi _fără deosebire de naționalitate, origine etnică_, sex, limbă, [...] convingeri...
 > * Art.6 Statul ocrotește inviolabilitatea persoanei copilului, protejându-l de orice formă de [...] discriminare...
 > * Art.8(1) Dreptul copilului la libertatea gândirii, la opinie[...] nu pot fi încălcate sub nici o formă... 
@@ -134,7 +134,7 @@ Consiliul Europei
 > * Art. 9. Statul asigură tuturor copiilor posibilități și _condiţii egale pentru însușirea valorilor_ culturale...
 > * Art. 31(2) Dacă acordul internațional la care Republica Moldova este parte stabilește alte reguli decât cele care se conțin în prezenta lege, se aplică regulile acordului internațional.
 
-* Legea cu privire la drepturile persoanelor aparținând minorităților naționale și la statutul juridic al organizațiilor (nr. 382 din 19.07.2001 - [sursa](http://lex.justice.md/index.php?action=view&view=doc&lang=1&id=312817))
+* **Legea cu privire la drepturile persoanelor aparținând minorităților naționale și la statutul juridic al organizațiilor** (nr. 382 din 19.07.2001 - [sursa](http://lex.justice.md/index.php?action=view&view=doc&lang=1&id=312817))
 > Demonstrând devotament față de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecția minorităților naţionale_; [...] ținând cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaționale conform cărora protecția minorităților naționale, a drepturilor și libertăților persoanelor aparținând acestor minorități este parte inseparabilă a protecției drepturilor omului; Parlamentul adoptă prezenta lege organică.  
 > Art.1 În sensul prezentei legi, prin persoane aparținând minorităților naționale se înțeleg persoanele care [...] se deosebesc de majoritatea populației - moldoveni - și se consideră de altă origine etnică.  
 > Art.2 Orice persoană aparținând unei minorități naționale are dreptul să aleagă liber dacă aparține minorității respective sau nu...

@@ -1,4 +1,4 @@
-# Denumirea obiectului școlar de istorie națională în Republica Moldova
+# Studiu: Discriminare în denumirea obiectului școlar de istorie națională în R. Moldova 
 în contextul diversității și egalității etnice a elevilor
 
 > Documentul, original în limba moldovenească, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 

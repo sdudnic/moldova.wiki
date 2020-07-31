@@ -104,6 +104,12 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 
 * **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) că indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Și, clar lucru, este completamente ignorat în titlul manualului, unde diversitatea etnică se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
 
+### Legislația națională: 
+
+* **Constituția Republicii Moldova** Art.5(2) Nici o ideologie nu poate fi instituită ca ideologie oficială a statului.
+
+*pe teren* se observa ca ideologia "identității românești" a poporului și a limbii moldovenilor este predata oficial și fără nicio alternativa în școlile din Republica Moldova, atât ca conținut al manualelor, cât și chiar după denumirea formala a lor. Copiii moldoveni nu au alta alternativa decât a denumi limba "româna", literatura - "româna", și istoria - "româna". Aceasta idee și labelizare discutabila este unica versiune ce se impune copiilor moldoveni, și a minorităților naționale.
+
 ## 5. Precedente internaționale
 > "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură față de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
 [Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)

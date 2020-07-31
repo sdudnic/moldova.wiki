@@ -8,20 +8,9 @@ Acest document prezintă un studiu la obiectul discriminării etnice a elevilor 
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
 Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit să aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidență fapte obiective, și nu atitudini personale ale autorilor. Ne propunem să ne focalizăm deci **exclusiv asupra denumirii** obiectului.
 
-## 1. Ce s-a făcut până acum pentru a remedia situația (background)
-În anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat în baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
-
-Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin care a introdus, începând cu 1 septembrie 2006, cursul de "istorie integrată", în curriculumul școlar în locul "Istoria românilor" și "Istoria universală".
-
-Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manualelor "Georg Eckert", prezentând cea de-a doua evaluare a manualelor de istorie integrată, a atras atenția că doar autorii manualului pentru clasa a VI-a au ținut cont de observațiile și sugestiile din primul raport și doar acest manual întrunește calitățile unei lucrări didactice realizate după principiile integrării și multiperspectivităţii.
-
-Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fața Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis "Istoria - curs integrat". 
-
-În 2010 Ministerul Educației din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
-
-În 2012, Asociația Istoricilor și Politologilor PRO-Moldova, în frunte cu directorul executiv al acesteia, istoricul Sergiu Nazaria, se adresează cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educației privind introducerea în programele școlare a obiectului "Istoria Românilor". Curtea examinează cererea pe 7 septembrie și respinge acțiunea, considerând-o nefondată și care nu ține de competența ei. Asociația depune atunci un recurs la Curtea Supremă de Justiție acțiunile continua până în 2014, fără niciun rezultat. 
-
-## 2. Starea actuală de lucruri
+## 1. Problematica generală
+Este un moment de profundă confuzie pentru părinții și elevii ce se considera Evrei, Moldoveni, Ucraineni, Ruși, Găgăuzi, sa explice copiilor la o vârstă fragedă, de ce trebuie sa învețe anume despre "români".
+În opinia noastră situația nu ar fi cu nimic mai avantajoasa dacă acest obiect s-ar numi "Istoria Moldovenilor", "Istoria Ucrainenilor" sau "Istoria Romilor" - în oricare din cazuri ar fi lezate sentimentele etnice ale celorlalte etnii, ce s-ar simți etnii "aparte", istoria cărora nu se merita de a fi inclusă în denumire a unui obiect școlar din unele sau altele motive.
 
 Pe când în Republica Moldova există o *limbă oficială* consfințită în Constituția Republicii, în legislație nu se constată nicio *etnie oficială*.
 
@@ -33,13 +22,10 @@ _Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Mo
 
 Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-au declarat 73.5% din cetățeni, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Subliniem ca este opinia directă, brută, declarată a cetățenilor. Nu este aplicat niciun filtru subiectiv a unor "experți" individuali, sau grupuri "științifice", politice, sau de altă natură.
 
-## 4. De ce am putea constata o discriminare?
-
-Este un moment de profundă confuzie pentru părinții și elevii ce se considera Evrei, Moldoveni, Ucraineni, Ruși, Găgăuzi, sa explice copiilor la o vârstă fragedă, de ce trebuie sa învețe anume despre "români".
-În opinia noastră situația nu ar fi cu nimic mai avantajoasa dacă acest obiect s-ar numi "Istoria Moldovenilor", "Istoria Ucrainenilor" sau "Istoria Romilor" - în oricare din cazuri ar fi lezate sentimentele etnice ale celorlalte etnii, ce s-ar simți etnii "aparte", istoria cărora nu se merita de a fi inclusă în denumire a unui obiect școlar din unele sau altele motive.
-
+## 2. Cadrul legal
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
 
+### 2.1 Legislația internațională
 * **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960**
 > Art.3 În scopul de a elimina sau preveni orice discriminare [...], statele participante își iau angajamentul:  
 > a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
@@ -104,37 +90,6 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 
 * **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) că indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Și, clar lucru, este completamente ignorat în titlul manualului, unde diversitatea etnică se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
 
-### Legislația națională: 
-
-* **Constituția Republicii Moldova** Art.5(2) Nici o ideologie nu poate fi instituită ca ideologie oficială a statului.
-
-*pe teren* se observă ca ideologia "identității românești" a poporului și a limbii moldovenilor este predată oficial și fără nicio alternativă în școlile din Republica Moldova, atât ca conținut al manualelor, cât chiar și după denumirea lor. Copiii moldoveni nu au altă alternativă decât a denumi limba "română", literatura - "română", și istoria - "română". Aceasta idee și labelizare discutabilă este unica versiune ce se impune copiilor moldoveni. Minoritățile naționale sunt practic excluse din aceste obiecte. Majoritatea moldoveneasca nu are decât a accepta această ideologie de stat.
-
-## 5. Precedente internaționale
-> "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură față de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
-[Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
-
-Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
-
-Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
-
-* **România**
-
-În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1)
-
-Finalităţile disciplinei *Istorie* în gimnaziile din România se subsumează modelului educațional, așa cum este el definit în Legea 1/2011. În ciclul gimnazial istoria își asumă:
-- dezvoltarea unor elemente legate de dezvoltarea gândirii critice;
-- dezvoltarea competențelor de lucru cu surse istorice și de informare și plasarea lor în context;
-- capacitatea de analiză și evaluare a motivațiilor acțiunii umane, de decelare a relației dintre acțiunea umană și valorile unei societăți democratice;
-- formarea unor mecanisme intelectuale care să prevină orice forme de naționalism, de formarea de stereotipii și xenofobie;
-- să stimuleze asumarea multiculturalităţii şi multiperspectivităţii;
-- să fie suport factologic celorlalte discipline din aria curriculară [...], de problematica mai largă a cetățeniei democratice.
-
-Cu toate aceste puncte Educația Națională din Republica Moldova, cât în domeniul predării istoriei, atât și a altor obiecte, are multe carențe, luând în considerare cele expuse mai sus. 
-
-## 6. Cadrul legal
-### 6.1 Legislația internațională / europeană 
-
 * **Declarația Universală a Drepturilor Omului** și **Convenția Națiunilor Unite** – stipulează eliminarea tuturor
 formelor de discriminare. Recunosc dreptul la egalitate în fața legii și protecția împotriva discriminării ca fiind drepturi universale. Stipulează promovarea înțelegerii, toleranței și prieteniei între toate popoare și grupele rasiale sau religioase, dau prioritate părinților în a alege felul de învățământ pentru copii lor minori (art.26);
 * **Convenția Europeană a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
@@ -151,11 +106,15 @@ Recomandările Adunării Parlamentare a Consiliul Europei:
 * Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice [(R(98)5)](http://geapolis.eu/Doc21.pdf)
 * Memorandumul pentru educația permanentă, elaborat de Uniunea Europeană [sursa](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf)
 
-### 6.2 Rapoarte și relații R. Moldova - organisme internaționale
+### 2.2 Rapoarte și relații R. Moldova - organisme internaționale
 Consiliul Europei
 * Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)
 
-### 6.3 Legislația națională din Republica Moldova
+### 2.3 Legislația națională
+
+* **Constituția Republicii Moldova** Art.5(2) Nici o ideologie nu poate fi instituită ca ideologie oficială a statului.
+
+*pe teren* se observă ca ideologia "identității românești" a poporului și a limbii moldovenilor este predată oficial și fără nicio alternativă în școlile din Republica Moldova, atât ca conținut al manualelor, cât chiar și după denumirea lor. Copiii moldoveni nu au altă alternativă decât a denumi limba "română", literatura - "română", și istoria - "română". Aceasta idee și labelizare discutabilă este unica versiune ce se impune copiilor moldoveni. Minoritățile naționale sunt practic excluse din aceste obiecte. Majoritatea moldoveneasca nu are decât a accepta această ideologie de stat.
 
 * Legea cu privire la asigurarea egalității (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
@@ -180,9 +139,44 @@ Consiliul Europei
 > Art.1 În sensul prezentei legi, prin persoane aparținând minorităților naționale se înțeleg persoanele care [...] se deosebesc de majoritatea populației - moldoveni - și se consideră de altă origine etnică.  
 > Art.2 Orice persoană aparținând unei minorități naționale are dreptul să aleagă liber dacă aparține minorității respective sau nu...
 
-## 7. Mecanisme de redresare
+## 3. Ce s-a făcut până acum pentru a remedia situația (background)
+În anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat în baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
 
-### 7.1 Cine poate influența situația
+Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin care a introdus, începând cu 1 septembrie 2006, cursul de "istorie integrată", în curriculumul școlar în locul "Istoria românilor" și "Istoria universală".
+
+Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manualelor "Georg Eckert", prezentând cea de-a doua evaluare a manualelor de istorie integrată, a atras atenția că doar autorii manualului pentru clasa a VI-a au ținut cont de observațiile și sugestiile din primul raport și doar acest manual întrunește calitățile unei lucrări didactice realizate după principiile integrării și multiperspectivităţii.
+
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fața Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis "Istoria - curs integrat". 
+
+În 2010 Ministerul Educației din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
+
+În 2012, Asociația Istoricilor și Politologilor PRO-Moldova, în frunte cu directorul executiv al acesteia, istoricul Sergiu Nazaria, se adresează cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educației privind introducerea în programele școlare a obiectului "Istoria Românilor". Curtea examinează cererea pe 7 septembrie și respinge acțiunea, considerând-o nefondată și care nu ține de competența ei. Asociația depune atunci un recurs la Curtea Supremă de Justiție acțiunile continua până în 2014, fără niciun rezultat. 
+
+## 4. Precedente internaționale
+> "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură față de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
+[Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
+
+Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
+
+Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+
+* **România**
+
+În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1)
+
+Finalităţile disciplinei *Istorie* în gimnaziile din România se subsumează modelului educațional, așa cum este el definit în Legea 1/2011. În ciclul gimnazial istoria își asumă:
+- dezvoltarea unor elemente legate de dezvoltarea gândirii critice;
+- dezvoltarea competențelor de lucru cu surse istorice și de informare și plasarea lor în context;
+- capacitatea de analiză și evaluare a motivațiilor acțiunii umane, de decelare a relației dintre acțiunea umană și valorile unei societăți democratice;
+- formarea unor mecanisme intelectuale care să prevină orice forme de naționalism, de formarea de stereotipii și xenofobie;
+- să stimuleze asumarea multiculturalităţii şi multiperspectivităţii;
+- să fie suport factologic celorlalte discipline din aria curriculară [...], de problematica mai largă a cetățeniei democratice.
+
+Cu toate aceste puncte Educația Națională din Republica Moldova, cât în domeniul predării istoriei, atât și a altor obiecte, are multe carențe, luând în considerare cele expuse mai sus. 
+
+## 5. Mecanisme de redresare
+
+### 5.1 Cine poate influența situația
 
 Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
 Conform Legii Învățământului și în limitele regulamentelor curente ale proiectului Guvernului
@@ -237,7 +231,7 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 * Parlamentul Republicii Moldova;
 * Președinția Republicii Moldova;
 
-### 7.2 Cum se poate redresa situația
+### 5.2 Cum se poate redresa situația
 
 Ținând cont de cele expuse mai sus, 
 în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
@@ -247,25 +241,7 @@ a) de-etnizarea denumirii obiectului școlar de istorie, luând ca exemplu orica
 b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care să elimine tratamentul politic și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale.
 
 
-## 8. Context istoric
-Pentru a înțelege cum s-a ajuns la situația ca în Republica Moldova unor demnitari de la Ministerul Educației le-a venit ideea de a denumi așa obiectul de istorie, urmează o scurta recapitulare a istoriei Moldovei.
-
-### 8.1 Scurt istoric
-În acest scurt paragraf se explica doar de unde apare în Moldova noțiunea de "istoria românilor". Se va omite utilizarea atributelor calificative ca "fals/ă", "adevărat/ă". Cititorul nu trebuie să facă concluzii, doar să înțeleagă cauza denumirii obiectului de către funcționari de la Ministerul Educației.
-
-Republica Moldova își are originile în principatul medieval al Moldovei (Țara Moldovei). Principatul Moldovei a fost un stat ce a existat în Europa timp de peste cinci veacuri (1346 – 1859), care, în perioada de înflorire, se afla între munții Carpați, Marea Neagră și râurile Dunărea și Nistru. Principatul se formase pe teritoriul diverselor triburi Geto-Dacice. În prezent, porțiuni ale Principatului Moldovei medievale fac parte din teritoriile României, Republicii Moldova și Ucrainei. La Sud-Vestul Țării Moldovei se afla Valahia, iar la Nord-Vestul ei - Transilvania. Valahii își vor numi țara și limba "Românească", dacă e sa simplificam, deoarece o parte din teritoriul Daciei de Sud-Vest, în anul 106 a fost colonizat timp de 160 ani de către oștile imperiului Roman. După retragerea trupelor romane, limba și obiceiurile noilor "români" s-ar fi transferat și teritoriilor Moldovei. Cu toate că Moldovenii sunt destul de conservativi, își păstrează denumirea limbii și identitatea ca "moldoveni", există și numeroase referințe istorice de (auto)identificare a Moldovenilor drept "români", la fel cum exista și cele, care ar spune că Moldovenii nu se identifică drept români.
-
-În 1812, Imperiul Rus, anexează partea Moldovei dintre Nistru și Prut, formând "Basarabia". Începând din acest an apar doua entități Moldovenești: una, la vest de Prut, este unită cu Valahia în 1859, pentru a forma statul modern România; alta, la est de Prut, sub administrația Imperiului Rus. Moldovenii din Basarabia, ulterior Republica Moldova, continuă tradițional a se numi "moldoveni", la fel și limba lor, iar cei de la Vest de Prut se vor identifica drept Români, corespunzător statului format în care trăiesc.
-
-În 1918 după primul război mondial, Transilvania intra sub administrația de la București, Basarabia își va declara independența de Imperiul Rus, ca "Republică Democratică Moldovenească", pentru o scurta perioada de timp după care, va trece până în 1940 de ani sub administrația de la București, apoi ulterior între 1941 și 1944, deci timp de 25 de ani, cumulat, teritoriul Republicii Moldova este parte a României.
-
-După 1944, Basarabia revine sub administrația sovietică, de aceasta data ca Republica Sovietica Socialista Moldovenească. După dezmembrarea Uniunii Sovietice, în 1991, fosta RSSM se declară independentă la 27 august 1991 sub numele actual de Republica Moldova, iar la 2 martie 1992 este recunoscută de ONU. 
-
-## 9 Bibliografie
-
-### 9.1 Istorie
-
-### 9.2 Educație
+## 6 Bibliografie
 * Thematic review of national policies for education - Moldova, 2002 
 
 

@@ -37,6 +37,15 @@ Acest subiect poate constitui o încălcare a drepturilor etnice ale populației
 * **Declarația Universală a Drepturilor Omului**
 > Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 
+* **Convenția Europeană a Drepturilor Omului**
+> Protocolul adițional (1) Art.2 *Dreptul la instruire*  
+> Nimănui nu i se poate refuza dreptul la instruire. Statul, în exercitarea funcțiilor pe care și le va asuma în domeniul educației și învățământului, va respecta dreptul părinților de a asigura această educație și acest învățământ conform convingerilor lor religioase și filozofice.
+
+> Art.14 *Interzicerea discriminării*  
+> Exercitarea drepturilor și libertăților recunoscute de prezenta Convenție trebuie să fie asigurată fără nicio deosebire bazată, în special, pe [...] limbă, [...], opinii [...], origine națională [...], apartenență la o minoritate națională [...] sau orice altă situație.
+
+*pe teren* se constată că statul ignoră convingerile unei părți semnificative a populației care se declara moldoveni, ignoră concepțiile filozofice a multor părinți semnatari ai acestei petiții, care nu sunt de acord ca copii lor sa fie instruiți drept etnici români. Se atestă o deosebire evidentă bazată pe origine națională. Minoritățile etnice sunt cu desăvârșire absente în cărțile de istorie analizate de noi, cărți acreditate de către Ministerul Educației din Moldova. 
+
 * **Convenția-cadru pentru protecția minorităților naționale** 
 > ART. 5(2) [...] părțile se vor abține de la orice politică ori practică având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.
 

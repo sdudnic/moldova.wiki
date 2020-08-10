@@ -37,7 +37,7 @@ Acest subiect poate constitui o încălcare a drepturilor etnice ale populației
 * **Declarația Universală a Drepturilor Omului**
 > Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 
-* **Convenția Europeană a Drepturilor Omului**
+* **Convenția Europeană a Drepturilor Omului** ([sursa md](https://www.echr.coe.int/documents/convention_ron.pdf))
 > * Protocolul adițional (1)  
 > Art.2 *Dreptul la instruire*  
 > Nimănui nu i se poate refuza dreptul la instruire. Statul, în exercitarea funcțiilor pe care și le va asuma în domeniul educației și învățământului, va respecta dreptul părinților de a asigura această educație și acest învățământ conform convingerilor lor religioase și filozofice.  
@@ -107,6 +107,8 @@ Recomandările Adunării Parlamentare a Consiliul Europei:
 * Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa [sursa](http://www.istorie-bucuresti.ro/download.php?view.23), 
 * Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice [(R(98)5)](http://geapolis.eu/Doc21.pdf)
 * Memorandumul pentru educația permanentă, elaborat de Uniunea Europeană [sursa](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf)
+* Carta Drepturilor Fundamentale a Uniunii Europene ([sursa](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:12012P/TXT&from=EN))
+Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminarea), 22 (diversitatea) și 24 (drepturile copilului la opinie).
 
 ### 2.2 Rapoarte și relații R. Moldova - organisme internaționale
 Consiliul Europei

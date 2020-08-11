@@ -26,7 +26,7 @@ Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
 
 ### 2.1 Legislația internațională
-* **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960**
+* **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960** ([sursa](https://lege5.ro/Gratuit/g43danrs/conventia-privind-lupta-impotriva-discriminarii-in-domeniul-invatamintului-adoptata-la-paris-la-14-decembrie-1960))
 > Art.3 În scopul de a elimina sau preveni orice discriminare [...], statele participante își iau angajamentul:  
 > a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
 
@@ -34,7 +34,7 @@ Acest articol, utilizat de CEDO în cazul procesului profesorilor din Transnistr
 
 Acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
-* **Declarația Universală a Drepturilor Omului**
+* **Declarația Universală a Drepturilor Omului** ([susa](https://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/rum.pdf))
 > Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale [...] (3) Părinții au dreptul de prioritate în alegerea felului de învățământ pentru copiii lor minori.
 
 *pe teren* toleranta și prietenia intre popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește. Totul este axat pe etnia româna, începând de la titlul și terminând cu conținutul. 
@@ -100,16 +100,17 @@ Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideolo
 *pe tern* putem constata următoarele: 
 - ideologia etniei "române" (promovate de cercurile ultranaționaliste academice și politice), se sugerează tânărului elev direct și fără ocolișuri, de pe însăși coperta manualului, promovând ideea că unica istorie ce se merita de învățat la nivel național este cel al etniei române, dovada faptului este că titlul manualului include unicul și singurul etnonim: "românilor" excluzând alte elemente etnice din contextul istoriei naționale a poporului multietnic al Republicii Moldova, inclusiv, și poate, în special, pentru elevii ce și-ar dori să afirme identitatea majoritară - "moldovenească", indiferent dacă o considera distinctă sau nu de cea "română". Așa idei "incorecte" sunt eradicate din start și încurajate de a fi privite cu ironie și dispreț, manifestând discriminarea lor, de unde și vine acest demers către autorități.
 
-Se promovează prin denumirea manualului de istorie idea că "național" - "istoria națională" - este echivalent cu "român" - "istoria românilor". Așadar, se ignora explicit opiniile moldovenilor, exprimate în recensămintele naționale, privitor la identitatea lor națională - "moldovenească". 
+Se promovează prin denumirea manualului de istorie idea că "național" - "istoria națională" - este echivalent cu "român" - "istoria românilor". Așadar, se ignora explicit opiniile majoritatii moldovenilor, exprimate în recensămintele naționale, privitor la identitatea lor națională - "moldovenească". 
 
-Acest contrast între opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ura, intoleranta către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
+Acest contrast între opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ură, intoleranță către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
 
 * **Recomandarea 111/1989 cu privire la dimensiunea europeană a educației** (sursa mai jos), ne vorbește că "dimensiunea europeană a educației, Europa se extinde pe întregul continent" (p.5) și că educația trebuie sa contribuie la "cunoașterea 'altora'" [popoare, națiuni, n.r.] (punct 2)
 
 * **Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice (R(98)5)** menționează ca "una dintre misiunile educației este formarea tinerilor să respecte culturile în diversitatea lor, cetățenia și democrația"
 
-Despre care "cunoaștere a altuia" se poate vorbi în acest caz, pe când practic totul se rezumă la "români"? Despre care respect al culturii altora, când aceștia nici nu se pomenesc în manual? Cum vedem, noțiunea de cetățean al Republicii Moldova este pe larg înlocuită cu noțiunea de etnic român, și aceasta direct de pe coperta manualului, din titlul său.
-Dacă este vorba de "moștenirea comună", pai cât din conținutul manualului, atât și mai ales din titlu, nu trebuie sa fie exclusă moștenirea lăsată de alte grupuri etnice - fapt constatat cu tristețe la momentul actual răsfoind manualele apărute sub egida ministerului național al educației.
+*pe teren* - "cunoaștere a altuia" practic se rezumă la "români". Respectul culturii altora este virtual, deoarece "alții" nici nu se pomenesc în manual. Noțiunea de cetățean al Republicii Moldova este pe larg înlocuită cu noțiunea de etnic român, și aceasta rezulta direct pe coperta manualului, din titlul manualului și a obiectului școlar impus de Ministerul Educației.
+
+Dacă este vorba de "moștenirea comună", pai cât din conținutul manualului, atât și mai ales din titlu, nu trebuie sa fie exclusă moștenirea lăsată de alte grupuri etnice - aceasta lipsa este constatata cu tristețe la momentul actual răsfoind manualele apărute sub egida ministerului național al educației.
 
 * **Recomandarea R95/5** privind "păstrarea moștenirii istorice" stipulează (p.III din Anexa), că difuzarea materialelor în ce privește patrimoniul trebuie sa fie *multilaterală* - *pe teren* - multilateralitatea nu este încurajată, ci se dă preferință unui singur punct de vedere asupra istoriei - toată informația - începând cu titlul manualului - se focalizează pe *etnocentrismul național român*. 
 
@@ -124,18 +125,26 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 * **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) că indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Și, clar lucru, este în totalitate ignorat în titlul manualului, unde diversitatea etnică se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
 
 * **Convenția Europeană a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
-* **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului** (1960, art. 3);
+
 * **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
+
 * **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a
 tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
+
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
+
 * **Convenția-cadru pentru protecția minorităților naționale** [traducerea în română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
 Recomandările Adunării Parlamentare a Consiliul Europei:
+
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul XXI** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
 * cu privire la dimensiunea europeană a educației [Recomandarea 111/1989, în EN/FR](http://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=15145&lang=en), 
+
 * **Recomandarea CE 1283** (1996) privind istoria și învățarea istoriei în Europa [sursa](http://www.istorie-bucuresti.ro/download.php?view.23), 
+
 * Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice [(R(98)5)](http://geapolis.eu/Doc21.pdf)
+
 * **Memorandumul pentru educația permanentă**, elaborat de Uniunea Europeană [sursa](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf)
+
 * **Carta Drepturilor Fundamentale** a Uniunii Europene ([sursa](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:12012P/TXT&from=EN))
 Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminarea), 22 (diversitatea) și 24 (drepturile copilului la opinie).
 
@@ -178,6 +187,18 @@ Consiliul Europei
 
 * ECHR: Case of Kjeldsen, Busk Madsen and Pedersen v. Denmark ([source, EN](https://hudoc.echr.coe.int/eng#{%22itemid%22:[%22001-57509%22]})) despre refuzul de a urma cursul de educație sexuala a copiilor în Danemarca (refuzat de CEDO).
 
+### 2.1 Legislația națională a alor state
+Definirea și interzicerea segregării etnice este prezenta în legislația mai multor tari a Europei. In [acest document, Annex 3. pag. 107](https://www.migpolgroup.com/wp-content/uploads/2020/04/Racial-discrimination-in-education-and-EU-equality-law.pdf) sunt rezumate definițiile segregării etnice în diferite state. 
+
+#### *Definition of segregation in education*
+* Bulgaria:  Article 5 and Additional Provision §1.6 Law on Protection Against Discrimination Racial segregation […] shall be deemed discrimination, [and] shall mean issuing an act, performing an
+action or omission to act, which leads to compulsory separation, differentiation or dissociation of persons based on their [...] ethnicity [...] .
+* Croatia: Article 5, (1) and (2) Anti-Discrimination Act Segregation shall […] deem to be discrimination […] meaning [...] a forced and systematic separation of persons on any of the grounds referred to in Article 1 paragraph 1 of [the Anti-discrimination Act]
+* Hungary: Article 10 (2) and 27 (3) Antidiscrimination law. Segregation is a behaviour aimed at separating individuals or a group of persons from other individuals or another group of persons in a comparable situation, based on a characteristic defined in [the anti-discrimination law].
+* România: Article 3 and 4 Ministry of Education Framework Order 6134/2016 Segregation is a serious form of discrimination […] consisting in physical separation of kindergarten children, pre-schoolers or pupils (in primary and secondary education) belonging to an ethnic group in the educational unit, group, classroom, building, last two rows, other facilities, so that the percentage of the […] children belonging to the ethnic group from the total of the pupils in the educational unit […] , is disproportionate when compared to the percentage of the children belonging to that ethnic group in the total population of that specific age in the educational cycle […]
+* UK: 
+Equality Act 2010 Section 13 (1) and (5) A person (A) discriminates against another (B) if, because of a protected characteristic, A treats B less favourably than A treats or would treat others. If the protected characteristic is race, less favourable treatment includes segregating B from others.  
+NI Race Relations Order 1997, Art. 3(2) Race Relations Order Segregating a person from other persons on racial grounds is treating him less favourably than they are treated.
 
 ## 3. Ce s-a făcut până acum pentru a remedia situația (background)
 În anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat în baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.

@@ -38,6 +38,19 @@ Acest subiect poate constitui o încălcare a drepturilor etnice ale populației
 > Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 
 * **Convenția Europeană a Drepturilor Omului** ([sursa md](https://www.echr.coe.int/documents/convention_ron.pdf))
+> Art.8 *Dreptul la respectarea vieții private și de familie*
+> (1) Orice persoană are dreptul la respectarea vieții sale private și de familie[...].
+> (2) Nu este admis amestecul unei autorități publice în exercitarea acestui drept decât în măsura în care acesta este prevăzut de lege și constituie, într-o societate democratică, o măsură necesară pentru securitatea națională, siguranța publică, bunăstarea economică a țării, apărarea ordinii și prevenirea faptelor penale, protecția sănătății, a moralei, a drepturilor și a libertăților altora.
+
+*pe teren* observam implicarea brutala a statului în afacerile familiei. In particular, dreptul părinților de a educa copilul ca etnic moldovean este compromisă de ideologia impusa în manualele școlare conform cărora etnicii moldoveni sunt, de fapt, români. Si aceasta se exprima deja din denumirea cursului școlar integrat. 
+
+> Art.9 *Libertatea de gândire, de conștiință și de religie*
+> (1) Orice persoană are dreptul la libertate de gândire, de conștiință [...]; acest drept include libertatea de a-și schimba [...] convingerile, precum și libertatea de a-și manifesta [...] convingerea în mod individual sau colectiv, în public sau în particular, prin cult, învățământ, practici [...].
+[...].
+> (2) Nu este admis amestecul unei autorități publice în exercitarea acestui drept decât în măsura în care acesta este prevăzut de lege și constituie, într-o societate democratică, o măsură necesară pentru securitatea națională, siguranța publică, bunăstarea economică a țării, apărarea ordinii și prevenirea faptelor penale, protecția sănătății, a moralei, a drepturilor și a libertăților altora.
+
+*pe teren* observam ca libertatea gândirii este limitată de denumirea obiectului școlar de istorie, prin care se marchează teoria oficiala a "românismului". Aceasta teorie impusă nu are nicio interferentă cu securitatea națională, siguranța publica sau alte elemente enumerate în punctul 2 ale acestui articol. Respectiv, acest amestec al Statului limitează libertatea opiniei și libertatea gândirii copiilor din Republica Moldova. 
+
 > * Protocolul adițional (1)  
 > Art.2 *Dreptul la instruire*  
 > Nimănui nu i se poate refuza dreptul la instruire. Statul, în exercitarea funcțiilor pe care și le va asuma în domeniul educației și învățământului, va respecta dreptul părinților de a asigura această educație și acest învățământ conform convingerilor lor religioase și filozofice.  
@@ -90,7 +103,9 @@ Dacă este vorba de "moștenirea comună", pai cât din conținutul manualului, 
 Despre *întemeierea* Țărilor Moldovei și a Valahiei se spune (același manual de mai sus, pag 26) că ar fi țări "române", pe când în acei ani nu se cunosc încă surse istorice ce ar atesta aceste afirmații, sau dacă așa surse și există, ele nu se aduc în manual elevilor. Elevul este impus sa creadă "pe cuvânt" autorii manualelor. În așa fel se impune un stereotip de gândire la copii, capacitatea de analiză și de depistare a propagandei a cărora încă se formează.
 Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială națională cu denumirea "Limba Noastră" (vezi hot. 433 a Sovietului Suprem al RSSM din 26-12-1990), sărbătorită pe 31 august, este descrisă (în pagina 47 a aceluiași manual) că ar fi având denumirea de "Limba Noastră cea Română"?!
 
-* **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) că indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Și, clar lucru, este completamente ignorat în titlul manualului, unde diversitatea etnică se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
+* **Recomandarea nr. 1353** (1998) a Adunării parlamentare a Consiliului Europei privind accesul minorităților la educație școlară ([sursa EN](https://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=16579&lang=en)), prevede că "minoritățile ar trebui să poată să își exprime identitatea și să-și dezvolte educația, cultura, limba și tradițiile și că statele ar trebui să ia toate măsurile necesare în acest scop. Mai mult, acesta este singurul mod prin care Europa va putea păstra bogata sa diversitate culturală."
+
+* **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) că indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Și, clar lucru, este în totalitate ignorat în titlul manualului, unde diversitatea etnică se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
 
 * **Declarația Universală a Drepturilor Omului** și **Convenția Națiunilor Unite** – stipulează eliminarea tuturor
 formelor de discriminare. Recunosc dreptul la egalitate în fața legii și protecția împotriva discriminării ca fiind drepturi universale. Stipulează promovarea înțelegerii, toleranței și prieteniei între toate popoare și grupele rasiale sau religioase, dau prioritate părinților în a alege felul de învățământ pentru copii lor minori (art.26);

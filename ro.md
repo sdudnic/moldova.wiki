@@ -22,7 +22,7 @@ _Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Mo
 
 Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-au declarat 73.5% din cetățeni, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Subliniem ca este opinia directă, brută, declarată a cetățenilor. Nu este aplicat niciun filtru subiectiv a unor "experți" individuali, sau grupuri "științifice", politice, sau de altă natură.
 
-Republica Moldova a rămas unica tară din Europa (probabil și din lume) cu elementul etnic în denumirea obiectului școlar de istorie. Nicio altă tară Europeană nu mai include elementul etnic în denumirea obiectului școlar de istorie [sursa](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html). Niciuna. Nici România.
+**Republica Moldova a rămas unica țară din Europa (probabil și din lume) cu elementul etnic în denumirea obiectului școlar de istorie.** *Nicio altă tară Europeană nu mai include elementul etnic în denumirea obiectului școlar de istorie ([sursa](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html)). Niciuna. Nici România.*
 
 ## 2. Cadrul legal
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):

@@ -87,7 +87,7 @@ activitățile, opiniile declarate sau convingerile părinților săi, ale repre
 > ART. 6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _îndeosebi în domeniile educației_...
 ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gândire_...
 
-* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul 21** [Recommendation Rec(2001)15](https://search.coe.int/cm/Pages/result_details.aspx?ObjectID=09000016805e2c31)
+* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul XXI** ([sursa MD](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf), [Recommendation Rec(2001)15 EN](https://search.coe.int/cm/Pages/result_details.aspx?ObjectID=09000016805e2c31))
 > Anexa 1. [...]  
 >- să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
 informația istorică în mod critic și responsabil, pe calea dialogului, prin aflarea dovezilor istorice și prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce privește aspectele controversate și sensibile;
@@ -107,7 +107,7 @@ Se promovează prin denumirea manualului de istorie idea că "național" - "isto
 
 Acest contrast între opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ură, intoleranță către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
 
-* **Recomandarea 111/1989 cu privire la dimensiunea europeană a educației** ([Recommendation 1111 (1989)](http://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=15145&lang=en)), ne vorbește că "dimensiunea europeană a educației, Europa se extinde pe întregul continent" (p.5) și că educația trebuie sa contribuie la "cunoașterea 'altora'" [popoare, națiuni, n.r.] (punct 2)
+* **Recomandarea 1111/1989 cu privire la dimensiunea europeană a educației** ([Recommendation 1111 (1989)](http://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=15145&lang=en)), ne vorbește că "dimensiunea europeană a educației, Europa se extinde pe întregul continent" (p.5) și că educația trebuie sa contribuie la "cunoașterea 'altora'" [popoare, națiuni, n.r.] (punct 2)
 
 *pe teren* - "cunoaștere a altuia" practic se rezumă la "români". Respectul culturii altora este virtual, deoarece "alții" nici nu se pomenesc în manual. Noțiunea de cetățean al Republicii Moldova este pe larg înlocuită cu noțiunea de etnic român, și aceasta rezulta direct pe coperta manualului, din titlul manualului și a obiectului școlar impus de Ministerul Educației.
 
@@ -120,7 +120,7 @@ Acest contrast între opinia naționalistă academică și realitatea factuală 
 
 *pe teren* - nici cuvântul "holocaust", nici cuvântul "evre/u/i" nu se regăsește în conținutul manualului de istorie de care am amintit mai sus. În așa fel, se trece sub tăcere memoria unei din cele mai odioase crime comise în istoria omenirii.
 
-* **Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa** susține "necesitatea realizării unei înțelegeri reciproce și a unei încrederi mai profunde între popoare, în special prin realizarea unui curriculum de istorie care să elimine prejudecățile și stereotipurile și să sublinieze rolul influenței reciproce pozitive între diferite țări, religii și idei în cadrul dezvoltării istorice a Europei" 
+* **Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa** [sursa](http://www.istorie-bucuresti.ro/download.php?view.23), susține "necesitatea realizării unei înțelegeri reciproce și a unei încrederi mai profunde între popoare, în special prin realizarea unui curriculum de istorie care să elimine prejudecățile și stereotipurile și să sublinieze rolul influenței reciproce pozitive între diferite țări, religii și idei în cadrul dezvoltării istorice a Europei" 
 
 *pe teren* - vedem afișat direct pe copertă manualului de istorie stereotipul (promovat de unii academicieni și politicieni din extremă dreapta), despre idea că moldovenii sunt români. Nu avem nimic împotriva informării elevului că așa o teorie există, și chiar este susținută de multă lume de știință, însă suntem împotriva unicității acestei idei și lipsa din manual a opiniilor alternative ce la fel exista în societate și sunt ignorate de manuale. Sa căutăm în manual urme de *influențe reciproce pozitive* ale altor țări, popoare, în afara de România, asupra poporului Moldovenesc! Din păcate influențele externe deseori se limitează la deportările și foametea din perioada sovietică, care se atribuie exclusiv unui popor vecin. Despre influențele pozitive ale altor popoare sau națiuni informația este fie foarte puțin prezentă, fie lipsește cu desăvârșire.
 Despre *întemeierea* Țărilor Moldovei și a Valahiei se spune (același manual de mai sus, pag 26) că ar fi țări "române", pe când în acei ani nu se cunosc încă surse istorice ce ar atesta aceste afirmații, sau dacă așa surse și există, ele nu se aduc în manual elevilor. Elevul este impus sa creadă "pe cuvânt" autorii manualelor. În așa fel se impune un stereotip de gândire la copii, capacitatea de analiză și de depistare a propagandei a cărora încă se formează.
@@ -128,12 +128,9 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 
 <img src="https://github.com/serge987/Moldova/blob/master/content/limba.jpg" alt="Manualul de istoria românilor" width="500"/>
 
-
 * **Recomandarea nr. 1353** (1998) a Adunării parlamentare a Consiliului Europei privind accesul minorităților la educație școlară ([sursa EN](https://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=16579&lang=en)), prevede că "minoritățile ar trebui să poată să își exprime identitatea și să-și dezvolte educația, cultura, limba și tradițiile și că statele ar trebui să ia toate măsurile necesare în acest scop. Mai mult, acesta este singurul mod prin care Europa va putea păstra bogata sa diversitate culturală."
 
-* **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) că indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Și, clar lucru, este în totalitate ignorat în titlul manualului, unde diversitatea etnică se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
-
-* **Convenția Europeană a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
+* **Memorandumul pentru educația permanentă**, elaborat de Uniunea Europeană în 2000 [sursa MD](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf), [A Memorandum on Lifelong Learning, EN](https://uil.unesco.org/i/doc/lifelong-learning/policies/european-communities-a-memorandum-on-lifelong-learning.pdf) stipulează (punct 2) ca "indivizii [...] trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest principiu nu-și găsește reflexie nici în denumirea obiectului școlar, nici în conținutul manualelor de istorie, nici în curicula de istorie adoptata de Ministerul Educației. "Diversitatea" etnică în manuale și curicula se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplele de mai sus.
 
 * **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
 
@@ -141,14 +138,7 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
 
-* **Convenția-cadru pentru protecția minorităților naționale** [traducerea în română](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf)
 Recomandările Adunării Parlamentare a Consiliul Europei:
-
-* **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul XXI** [sursa](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf)
-
-* **Recomandarea CE 1283** (1996) privind istoria și învățarea istoriei în Europa [sursa](http://www.istorie-bucuresti.ro/download.php?view.23), 
-
-* **Memorandumul pentru educația permanentă**, elaborat de Uniunea Europeană [sursa](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf)
 
 * **Carta Drepturilor Fundamentale** a Uniunii Europene ([sursa](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:12012P/TXT&from=EN))
 Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminarea), 22 (diversitatea) și 24 (drepturile copilului la opinie).

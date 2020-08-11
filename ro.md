@@ -54,8 +54,22 @@ Statistică asemănătoare o regăsim și în [curicula liceală de istorie, 201
 
 Prioritatea părinților la fel nu este luata în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc indoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
 
-ONU
-* Declarația privind drepturile popoarelor indigene ale Adunării Generale a ONU - [UN Declaration on the Rights of Indigenous Peoples, EN](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf) [RU](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_ru.pdf)
+#### ONU
+* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965)) 
+
+Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
+
+In particular, de aici putem conclude ca "discriminare rasială" poate fi definita și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
+
+*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cat și în conținutul manualelor și a curiculei școlare, analizate mai jos. 
+
+> Art.4 Statele părți [...] se angajează [...] c)să nu permită autorităților publice sau instituțiilor publice, naționale sau locale să incite la discriminare rasială sau s-o încurajeze.
+
+*pe teren*, paralel cu educația centrată pe identitatea română (și în special a obiectului de istorie națională) se observa înmulțirea asociațiilor, grupărilor, și partidelor care au ca scop segregarea etnicilor români în cadrul unui stat național român, manifestațiilor diverse rusofobe, în particular proteste la ambasadele rusești, la linia de separare cu regiunea Transnistreana, etc. Autorii cred ca educația etno-centrista încurajează apariția în societate a sentimentelor extrem de negative referitor la unele popoare sau etnii, și pozitive/de compasiune fată de altele.
+
+> Art.7 angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
+
+* **Declarația privind drepturile popoarelor indigene ale Adunării Generale a ONU** - [UN Declaration on the Rights of Indigenous Peoples, EN](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf) [RU](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_ru.pdf)
 
 > Art.14 (2) Indigenous individuals, particularly children, have the right to all levels and forms of education of the State without discrimination. (3) States shall, in conjunction with indigenous peoples, take effective measures, in order for indigenous individuals, particularly children, including those living outside their communities, to have access, when possible, to an education in their own culture and provided in their own language.
 
@@ -77,7 +91,16 @@ activitățile, opiniile declarate sau convingerile părinților săi, ale repre
 
 *pe teren* se constata ca identitatea familiilor Moldovenești ce nu se considera române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care cedează locul identității pur moldovenești a acestor familii. Copiii de etnie româneasca sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în asa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect.
 
-COE
+* **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
+
+* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
+
+
+* Putem aminti și **Rezoluția 60/7 a Adunării Generale a ONU**, despre Memoria Holocaustului, care incita (punct 2) țările membre să elaboreze programe educative în acest sens. 
+
+*pe teren* - nici cuvântul "holocaust", nici cuvântul "evre/u/i" nu se regăsește în conținutul manualului de istorie de care am amintit mai sus. În așa fel, se trece sub tăcere memoria unei din cele mai odioase crime comise în istoria omenirii.
+
+#### Consiliul Europei
 * **Convenția Europeană a Drepturilor Omului** ([sursa md](https://www.echr.coe.int/documents/convention_ron.pdf), [European Convention on Human Rights](https://www.echr.coe.int/documents/convention_ENG.pdf))
 > Art.8 *Dreptul la respectarea vieții private și de familie*  
 > (1) Orice persoană are dreptul la respectarea vieții sale private și de familie[...].  
@@ -110,6 +133,8 @@ COE
 > ART. 6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _îndeosebi în domeniile educației_...
 ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gândire_...
 
+Recomandările Adunării Parlamentare a Consiliul Europei:
+
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul XXI** ([sursa MD](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf), [Recommendation Rec(2001)15 EN](https://search.coe.int/cm/Pages/result_details.aspx?ObjectID=09000016805e2c31))
 > Anexa 1. [...]  
 >- să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
@@ -139,10 +164,6 @@ Acest contrast între opinia naționalistă academică și realitatea factuală 
 *pe teren* - dacă este vorba de "moștenirea comună", pai cât din conținutul manualului, atât și mai ales din titlu, nu trebuie sa fie exclusă moștenirea lăsată de alte grupuri etnice - aceasta lipsa este constatata cu tristețe la momentul actual răsfoind manualele apărute sub egida ministerului național al educației.
 - multilateralitatea nu este încurajată, ci se dă preferință unui singur punct de vedere asupra istoriei - toată informația - începând cu titlul manualului - se focalizează pe *etnocentrismul național român*, și toate originile sunt limitate la cultura și contribuția românilor, despre alte origini ale patrimoniului cultural al Republicii Moldova nu se pomenește fie ca se pomenește în forma reziduală. 
 
-* Putem aminti și **Rezoluția 60/7 a Adunării Generale a ONU**, despre Memoria Holocaustului, care incita (punct 2) țările membre să elaboreze programe educative în acest sens. 
-
-*pe teren* - nici cuvântul "holocaust", nici cuvântul "evre/u/i" nu se regăsește în conținutul manualului de istorie de care am amintit mai sus. În așa fel, se trece sub tăcere memoria unei din cele mai odioase crime comise în istoria omenirii.
-
 * **Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa** [sursa](http://www.istorie-bucuresti.ro/download.php?view.23), susține "necesitatea realizării unei înțelegeri reciproce și a unei încrederi mai profunde între popoare, în special prin realizarea unui curriculum de istorie care să elimine prejudecățile și stereotipurile și să sublinieze rolul influenței reciproce pozitive între diferite țări, religii și idei în cadrul dezvoltării istorice a Europei" 
 
 *pe teren* - vedem afișat direct pe copertă manualului de istorie stereotipul (promovat de unii academicieni și politicieni din extremă dreapta), despre idea că moldovenii sunt români. Nu avem nimic împotriva informării elevului că așa o teorie există, și chiar este susținută de multă lume de știință, însă suntem împotriva unicității acestei idei și lipsa din manual a opiniilor alternative ce la fel exista în societate și sunt ignorate de manuale. Sa căutăm în manual urme de *influențe reciproce pozitive* ale altor țări, popoare, în afara de România, asupra poporului Moldovenesc! Din păcate influențele externe deseori se limitează la deportările și foametea din perioada sovietică, care se atribuie exclusiv unui popor vecin. Despre influențele pozitive ale altor popoare sau națiuni informația este fie foarte puțin prezentă, fie lipsește cu desăvârșire.
@@ -153,15 +174,11 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 
 * **Recomandarea nr. 1353** (1998) a Adunării parlamentare a Consiliului Europei privind accesul minorităților la educație școlară ([sursa EN](https://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=16579&lang=en)), prevede că "minoritățile ar trebui să poată să își exprime identitatea și să-și dezvolte educația, cultura, limba și tradițiile și că statele ar trebui să ia toate măsurile necesare în acest scop. Mai mult, acesta este singurul mod prin care Europa va putea păstra bogata sa diversitate culturală."
 
+#### UE
+
 * **Memorandumul pentru educația permanentă**, elaborat de Uniunea Europeană în 2000 [sursa MD](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf), [A Memorandum on Lifelong Learning, EN](https://uil.unesco.org/i/doc/lifelong-learning/policies/european-communities-a-memorandum-on-lifelong-learning.pdf) stipulează (punct 2) ca "indivizii [...] trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest principiu nu-și găsește reflexie nici în denumirea obiectului școlar, nici în conținutul manualelor de istorie, nici în curicula de istorie adoptata de Ministerul Educației. "Diversitatea" etnică în manuale și curicula se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplele de mai sus.
 
-* **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
-
 * **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
-
-* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](http://www.hotararicedo.ro/files/files/CONVENTIA%20INTERNATIONALA%20PRIVIND%20ELIMINAREA%20TUTUROR%20FORMELOR%20DE%20DISCRIMINARE%20RASIALA.pdf)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
-
-Recomandările Adunării Parlamentare a Consiliul Europei:
 
 * **Carta Drepturilor Fundamentale** a Uniunii Europene ([sursa](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:12012P/TXT&from=EN))
 Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminarea), 22 (diversitatea) și 24 (drepturile copilului la opinie).

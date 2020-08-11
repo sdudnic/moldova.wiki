@@ -26,6 +26,11 @@ Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
 
 ### 2.1 Legislația internațională
+
+Segregarea copiilor în școli este descrisă de Consiliul Europei ca "cea mai gravă formă a
+discriminării și o violare serioasă a drepturilor copiilor în cauză"[sursa p.5](https://rm.coe.int/fighting-school-segregationin-europe-throughinclusive-education-a-posi/168073fb65). Deși toate statele membre și-au asumat responsabilitatea de a elimina segregarea pe criterii etnice în școli, informațiile din teren arată în mod îngrijorător, nu doar că segregarea persistă, dar și că la nivel european procentul școlilor și al claselor segregate a crescut. 
+
+
 * **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960** ([sursa MD](https://lege5.ro/Gratuit/g43danrs/conventia-privind-lupta-impotriva-discriminarii-in-domeniul-invatamintului-adoptata-la-paris-la-14-decembrie-1960), [Convention against Discrimination in Education 1960](http://portal.unesco.org/en/ev.php-URL_ID=12949&URL_DO=DO_TOPIC&URL_SECTION=201.html))
 > Art.3 În scopul de a elimina sau preveni orice discriminare [...], statele participante își iau angajamentul:  
 > a) să abroge orice dispoziții legislative și administrative și să pună capăt oricăror practici administrative care ar comporta o discriminare în domeniul învățământului;
@@ -46,6 +51,18 @@ Am luat spre exemplu la conținutul unui manual de istorie - "Istoria românilor
 Statistică asemănătoare o regăsim și în [curicula liceală de istorie, 2019](https://mecc.gov.md/sites/default/files/iru_liceu.pdf), unde despre minorități nu se vorbește  deloc (eg. "ucrainean", "evreu", "bulgar" nu se întâlnește niciodată), cuvântul "moldovean/eni" se întâlnește doar o singura dată, "rus" doar cu referire la Imperiu, pe când "românesc/român" de sute de ori.  
 
 Prioritatea părinților la fel nu este luata în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc indoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
+
+ONU
+* Declarația privind drepturile popoarelor indigene ale Adunării Generale a ONU - [UN Declaration on the Rights of Indigenous Peoples, EN](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf) [RU](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_ru.pdf)
+
+> Art.14 (2) Indigenous individuals, particularly children, have the right to all levels and forms of education of the State without discrimination.
+(3) States shall, in conjunction with indigenous peoples, take effective measures, in order for indigenous individuals, particularly children, including those living outside their communities, to have access, when possible, to an education in their own culture and provided in their own language.
+
+*pe teren*, necătând la rezultatele recensămintelor naționale, Ministerul impune populației indigene declarate statistic explicit ca "moldoveni", clișee naționaliste, impunând etnonimul de "român" în denumirea obiectului de istorie. Notăm ca aceleași clișee se aplică și la obiectele naționale de limbă (conform art.13 al Constituției declarate ca "moldovenească"), și literatură, însă acestea nu sunt actualmente subiecte ale prezentei petiții. 
+
+> Art. 15 (1) Indigenous peoples have the right to the dignity and diversity of their cultures, traditions, histories and aspirations which shall be appropriately reflected in education and public information. (2) States shall take effective measures, in consultation and cooperation with the indigenous peoples concerned, to combat prejudice and eliminate discrimination and to promote tolerance, understanding and good relations among indigenous peoples and all other segments of society.
+
+*pe teren* - demnitatea moldovenilor ce nu se considera români nu este respectata. prejudecățile nu doar ca nu sunt combătute, ci sunt înrădăcinate și oficializate de către curicula școlară. 
 
 * **Convenția ONU cu privire la drepturile copilului** ([din 20 noiembrie 1989](https://drepturilecopilului.md/files/publications/CDC_2005_final.pdf), [United Nations Convention on the Rights of the Child](https://en.wikisource.org/wiki/United_Nations_Convention_on_the_Rights_of_the_Child))
 > Art.2 (1) Statele părți se angajează să respecte drepturile care sunt enunțate în prezenta Convenție și să le garanteze tuturor copiilor care țin de jurisdicția lor, fără nicio discriminare,

@@ -35,10 +35,19 @@ Acest articol, utilizat de CEDO în cazul procesului profesorilor din Transnistr
 Acest subiect poate constitui o încălcare a drepturilor etnice ale populației Republicii Moldova, și posibil și o încălcare a drepturilor copiilor la o educație echitabilă.
 
 * **Declarația Universală a Drepturilor Omului**
-> Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale [...]
+> Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale [...] (3) Părinții au dreptul de prioritate în alegerea felului de învățământ pentru copiii lor minori.
 
 *pe teren* toleranta și prietenia intre popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește. Totul este axat pe etnia româna, începând de la titlul și terminând cu conținutul. 
 Am luat spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a textului din manual, se poate constata cu stupoare, că *cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparențe (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori* !
+Prioritatea părinților la fel nu este luata în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc indoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
+
+* **Convenția ONU cu privire la drepturile copilului** ([din 20 noiembrie 1989](https://drepturilecopilului.md/files/publications/CDC_2005_final.pdf))
+> Art.2 (1) Statele părți se angajează să respecte drepturile care sunt enunțate în prezenta Convenție și să le garanteze tuturor copiilor care țin de jurisdicția lor, fără nicio discriminare,
+indiferent de [...] opinia publică sau altă opinie a copilului sau a părinților sau a reprezentanților sai legali, de originea lor națională, etnică sau socială [...] de nașterea lor sau de altă situație. (2) Statele parți vor lua toate măsurile corespunzătoare astfel încât copilul să fie efectiv protejat împotriva oricărei forme de discriminare sau de sancțiuni motivate de situația juridică,
+activitățile, opiniile declarate sau convingerile părinților săi, ale reprezentanților săi legali sau ale membrilor familiei sale.
+> Art.8 (1) Statele părți se angajează să respecte dreptul copilului de a-și păstra identitatea [...]
+
+*pe teren* se constata ca identitatea familiilor Moldovenești ce nu se considera române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care cedează locul identității pur moldovenești a acestor familii. Copiii de etnie româneasca sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în asa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect. 
 
 * **Convenția Europeană a Drepturilor Omului** ([sursa md](https://www.echr.coe.int/documents/convention_ron.pdf))
 > Art.8 *Dreptul la respectarea vieții private și de familie*  
@@ -93,6 +102,7 @@ Se promovează prin denumirea manualului de istorie idea că "național" - "isto
 Acest contrast între opinia naționalistă academică și realitatea factuală de pe teren creează teren propice pentru sentimente de neînțelegere, ura, intoleranta către persoanele ce nu împărtășesc teoria "româna" a identității populației majoritare din Republica Moldova, învinuiri reciproce, marșuri și manifestații etnocentrice, radicalizarea opiniilor exprimate în public și pe rețelele de socializare.
 
 * **Recomandarea 111/1989 cu privire la dimensiunea europeană a educației** (sursa mai jos), ne vorbește că "dimensiunea europeană a educației, Europa se extinde pe întregul continent" (p.5) și că educația trebuie sa contribuie la "cunoașterea 'altora'" [popoare, națiuni, n.r.] (punct 2)
+
 * **Recomandarea Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice (R(98)5)** menționează ca "una dintre misiunile educației este formarea tinerilor să respecte culturile în diversitatea lor, cetățenia și democrația"
 
 Despre care "cunoaștere a altuia" se poate vorbi în acest caz, pe când practic totul se rezumă la "români"? Despre care respect al culturii altora, când aceștia nici nu se pomenesc în manual? Cum vedem, noțiunea de cetățean al Republicii Moldova este pe larg înlocuită cu noțiunea de etnic român, și aceasta direct de pe coperta manualului, din titlul său.
@@ -110,8 +120,6 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 
 * **Memorandumul pentru educația permanentă** (sursa mai jos), stipulează (punct 2) că indivizii "trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest deziderat este puțin (dacă în genere este!) valorificat în manualele de istorie. Și, clar lucru, este în totalitate ignorat în titlul manualului, unde diversitatea etnică se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplul de mai sus.
 
-* **Declarația Universală a Drepturilor Omului** și **Convenția Națiunilor Unite** – stipulează eliminarea tuturor
-formelor de discriminare. Recunosc dreptul la egalitate în fața legii și protecția împotriva discriminării ca fiind drepturi universale. Stipulează promovarea înțelegerii, toleranței și prieteniei între toate popoare și grupele rasiale sau religioase, dau prioritate părinților în a alege felul de învățământ pentru copii lor minori (art.26);
 * **Convenția Europeană a Drepturilor Omului** interzice discriminarea pe baza de origine națională sau socială sau apartenență la o minoritate națională (1950, art. 14);
 * **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului** (1960, art. 3);
 * **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;

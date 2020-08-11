@@ -33,6 +33,19 @@ Segregarea copiilor în școli este descrisă de Consiliul Europei ca "cea mai g
 discriminării și o violare serioasă a drepturilor copiilor în cauză"[sursa p.5](https://rm.coe.int/fighting-school-segregationin-europe-throughinclusive-education-a-posi/168073fb65). Deși toate statele membre și-au asumat responsabilitatea de a elimina segregarea pe criterii etnice în școli, informațiile din teren arată în mod îngrijorător, nu doar că segregarea persistă, dar și că la nivel european procentul școlilor și al claselor segregate a crescut. 
 
 #### ONU
+* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965)) 
+
+Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
+
+In particular, de aici putem conclude ca "discriminare rasială" poate fi definita și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
+
+*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cat și în conținutul manualelor și a curiculei școlare, analizate mai jos. 
+
+> Art.4 Statele părți [...] se angajează [...] c)să nu permită autorităților publice sau instituțiilor publice, naționale sau locale să incite la discriminare rasială sau s-o încurajeze.
+
+*pe teren*, paralel cu educația centrată pe identitatea română (și în special a obiectului de istorie națională) se observa înmulțirea asociațiilor, grupărilor, și partidelor care au ca scop segregarea etnicilor români în cadrul unui stat național român, manifestațiilor diverse rusofobe, în particular proteste la ambasadele rusești, la linia de separare cu regiunea Transnistreana, etc. Autorii cred ca educația etno-centrista încurajează apariția în societate a sentimentelor extrem de negative referitor la unele popoare sau etnii, și pozitive/de compasiune fată de altele.
+
+> Art.7 angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
 
 * **Convenția UNESCO privind lupta împotriva discriminării în domeniul învățământului 1960** ([sursa MD](https://lege5.ro/Gratuit/g43danrs/conventia-privind-lupta-impotriva-discriminarii-in-domeniul-invatamintului-adoptata-la-paris-la-14-decembrie-1960), [Convention against Discrimination in Education 1960](http://portal.unesco.org/en/ev.php-URL_ID=12949&URL_DO=DO_TOPIC&URL_SECTION=201.html))
 > Art.3 În scopul de a elimina sau preveni orice discriminare [...], statele participante își iau angajamentul:  
@@ -54,21 +67,6 @@ Am luat spre exemplu la conținutul unui manual de istorie - "Istoria românilor
 Statistică asemănătoare o regăsim și în [curicula liceală de istorie, 2019](https://mecc.gov.md/sites/default/files/iru_liceu.pdf), unde despre minorități nu se vorbește  deloc (eg. "ucrainean", "evreu", "bulgar" nu se întâlnește niciodată), cuvântul "moldovean/eni" se întâlnește doar o singura dată, "rus" doar cu referire la Imperiu, pe când "românesc/român" de sute de ori.  
 
 Prioritatea părinților la fel nu este luata în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc indoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
-
-
-* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965)) 
-
-Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
-
-In particular, de aici putem conclude ca "discriminare rasială" poate fi definita și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
-
-*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cat și în conținutul manualelor și a curiculei școlare, analizate mai jos. 
-
-> Art.4 Statele părți [...] se angajează [...] c)să nu permită autorităților publice sau instituțiilor publice, naționale sau locale să incite la discriminare rasială sau s-o încurajeze.
-
-*pe teren*, paralel cu educația centrată pe identitatea română (și în special a obiectului de istorie națională) se observa înmulțirea asociațiilor, grupărilor, și partidelor care au ca scop segregarea etnicilor români în cadrul unui stat național român, manifestațiilor diverse rusofobe, în particular proteste la ambasadele rusești, la linia de separare cu regiunea Transnistreana, etc. Autorii cred ca educația etno-centrista încurajează apariția în societate a sentimentelor extrem de negative referitor la unele popoare sau etnii, și pozitive/de compasiune fată de altele.
-
-> Art.7 angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
 
 * **Declarația privind drepturile popoarelor indigene ale Adunării Generale a ONU** - [UN Declaration on the Rights of Indigenous Peoples, EN](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf) [RU](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_ru.pdf)
 

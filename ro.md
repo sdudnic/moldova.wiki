@@ -38,15 +38,14 @@ Acest subiect poate constitui o încălcare a drepturilor etnice ale populației
 > Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale sau religioase [...]
 
 * **Convenția Europeană a Drepturilor Omului** ([sursa md](https://www.echr.coe.int/documents/convention_ron.pdf))
-> Art.8 *Dreptul la respectarea vieții private și de familie*
-> (1) Orice persoană are dreptul la respectarea vieții sale private și de familie[...].
+> Art.8 *Dreptul la respectarea vieții private și de familie*  
+> (1) Orice persoană are dreptul la respectarea vieții sale private și de familie[...].  
 > (2) Nu este admis amestecul unei autorități publice în exercitarea acestui drept decât în măsura în care acesta este prevăzut de lege și constituie, într-o societate democratică, o măsură necesară pentru securitatea națională, siguranța publică, bunăstarea economică a țării, apărarea ordinii și prevenirea faptelor penale, protecția sănătății, a moralei, a drepturilor și a libertăților altora.
 
 *pe teren* observam implicarea brutala a statului în afacerile familiei. In particular, dreptul părinților de a educa copilul ca etnic moldovean este compromisă de ideologia impusa în manualele școlare conform cărora etnicii moldoveni sunt, de fapt, români. Si aceasta se exprima deja din denumirea cursului școlar integrat. 
 
-> Art.9 *Libertatea de gândire, de conștiință și de religie*
-> (1) Orice persoană are dreptul la libertate de gândire, de conștiință [...]; acest drept include libertatea de a-și schimba [...] convingerile, precum și libertatea de a-și manifesta [...] convingerea în mod individual sau colectiv, în public sau în particular, prin cult, învățământ, practici [...].
-[...].
+> Art.9 *Libertatea de gândire, de conștiință și de religie*  
+> (1) Orice persoană are dreptul la libertate de gândire, de conștiință [...]; acest drept include libertatea de a-și schimba [...] convingerile, precum și libertatea de a-și manifesta [...] convingerea în mod individual sau colectiv, în public sau în particular, prin cult, învățământ, practici [...].  
 > (2) Nu este admis amestecul unei autorități publice în exercitarea acestui drept decât în măsura în care acesta este prevăzut de lege și constituie, într-o societate democratică, o măsură necesară pentru securitatea națională, siguranța publică, bunăstarea economică a țării, apărarea ordinii și prevenirea faptelor penale, protecția sănătății, a moralei, a drepturilor și a libertăților altora.
 
 *pe teren* observam ca libertatea gândirii este limitată de denumirea obiectului școlar de istorie, prin care se marchează teoria oficiala a "românismului". Aceasta teorie impusă nu are nicio interferentă cu securitatea națională, siguranța publica sau alte elemente enumerate în punctul 2 ale acestui articol. Respectiv, acest amestec al Statului limitează libertatea opiniei și libertatea gândirii copiilor din Republica Moldova. 

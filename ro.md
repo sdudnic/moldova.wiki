@@ -72,6 +72,7 @@ activitățile, opiniile declarate sau convingerile părinților săi, ale repre
 
 *pe teren* se constata ca identitatea familiilor Moldovenești ce nu se considera române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care cedează locul identității pur moldovenești a acestor familii. Copiii de etnie româneasca sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în asa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect.
 
+COE
 * **Convenția Europeană a Drepturilor Omului** ([sursa md](https://www.echr.coe.int/documents/convention_ron.pdf), [European Convention on Human Rights](https://www.echr.coe.int/documents/convention_ENG.pdf))
 > Art.8 *Dreptul la respectarea vieții private și de familie*  
 > (1) Orice persoană are dreptul la respectarea vieții sale private și de familie[...].  

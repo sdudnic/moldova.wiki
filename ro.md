@@ -188,10 +188,11 @@ Consiliul Europei
 
 ### 2.3 Legislația națională
 
-* **Constituția Republicii Moldova** 
+**Constituția Republicii Moldova** 
+
  * Art.5(2) "Nici o ideologie nu poate fi instituită ca ideologie oficială a statului" 
  
- *pe teren* - ideologia "identității românești" a poporului și a limbii moldovenilor este predată oficial și fără nicio alternativă în școlile din Republica Moldova, atât ca conținut al manualelor, cât chiar și după denumirea lor. Copiii moldoveni nu au altă alternativă decât a denumi limba "română", literatura - "română", și istoria - "română". Aceasta idee și labelizare discutabilă este unica versiune ce se impune copiilor moldoveni. Minoritățile naționale sunt practic excluse din aceste obiecte. Majoritatea moldoveneasca nu are decât a accepta această ideologie de stat, și a se supune îndoctrinării oficiale a Ministerului Educației.
+*pe teren* - ideologia "identității românești" a poporului și a limbii moldovenilor este predată oficial și fără nicio alternativă în școlile din Republica Moldova, atât ca conținut al manualelor, cât chiar și după denumirea lor. Copiii moldoveni nu au altă alternativă decât a denumi limba "română", literatura - "română", și istoria - "română". Aceasta idee și labelizare discutabilă este unica versiune ce se impune copiilor moldoveni. Minoritățile naționale sunt practic excluse din aceste obiecte. Majoritatea moldoveneasca nu are decât a accepta această ideologie de stat, și a se supune îndoctrinării oficiale a Ministerului Educației.
  
  * Art.10. Unitatea poporului și dreptul la identitate
 (1) Statul are ca fundament unitatea poporului R. Moldova. R. Moldova este patria comună și indivizibilă a tuturor cetățenilor săi.
@@ -199,10 +200,11 @@ Consiliul Europei
 
 *pe teren* statul impune, prin educație, la nivel național, studierea literaturii românești și istoriei românilor, cu toate ca Românii nu reprezinta nici naționalitatea majoritară, nici etnie sau naționalitate oficială de stat. Limba oficială moldovenească (art.13 din Constituția RM), urmând aceeași tendință, este renumita și predată la copii ca "română".
 
- * Art.16(2) "Toți cetățenii Republicii Moldova sînt egali în fața legii și a autorităților publice, fără deosebire de [...] naționalitate, origine etnică ..." - 
+ * Art.16(2) "Toți cetățenii Republicii Moldova sînt egali în fața legii și a autorităților publice, fără deosebire de [...] naționalitate, origine etnică ..."
+
 *pe teren* - Românii sunt unicii istoria cărora se învață oficial de către școlile naționale.
 
-Art.31(1) Libertatea conștiinței este garantată. Ea trebuie să se manifeste în spirit de toleranță și de respect reciproc.
+ * Art.31(1) "Libertatea conștiinței este garantată. Ea trebuie să se manifeste în spirit de toleranță și de respect reciproc"
 
 *pe teren* libertatea conștiinței este limitata de ideologia românismului, predata oficial în manualele școlare. Lipsa de alternativă a ideologiei de stat nu favorizează dezvoltarea libertății conștiinței. Familiile în care punctul de vedere este diferit decât cel oficial sunt defavorizate fata de cele care se conformează acestuia, deoarece copiii din aceste familii nimeresc în situații confuze, și au nevoie de eforturi mai mari pentru a asimila materialul școlar.
 

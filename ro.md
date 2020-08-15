@@ -274,17 +274,14 @@ Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu 
 
 * **România**
 
-În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1)
+În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1) 
 
-Finalităţile disciplinei *Istorie* în gimnaziile din România se subsumează modelului educațional, așa cum este el definit în Legea 1/2011. În ciclul gimnazial istoria își asumă:
-- dezvoltarea unor elemente legate de dezvoltarea gândirii critice;
-- dezvoltarea competențelor de lucru cu surse istorice și de informare și plasarea lor în context;
-- capacitatea de analiză și evaluare a motivațiilor acțiunii umane, de decelare a relației dintre acțiunea umană și valorile unei societăți democratice;
-- formarea unor mecanisme intelectuale care să prevină orice forme de naționalism, de formarea de stereotipii și xenofobie;
-- să stimuleze asumarea multiculturalităţii şi multiperspectivităţii;
-- să fie suport factologic celorlalte discipline din aria curriculară [...], de problematica mai largă a cetățeniei democratice.
+În al treilea raport despre România al ECRI (Comisia Europeană împotriva Rasismului și Intoleranței), se notează ([pag.81](https://rm.coe.int/third-report-on-romania-romanian-translation-/16808b5b92)): 
+> "ECRI notează că în ciuda măsurilor mai sus-menționate, pe care le întâmpină cu bucurie, rămân multe lucruri de făcut în domeniul educației. Organizații nonguvernamentale încă deplâng faptul că manualele școlare românești conțin stereotipuri și prejudecăți despre grupurile minoritare. Unele manuale, de exemplu, continuă să descrie sosirea în România a unor “hoarde de nomazi barbari care au venit dinspre est pentru a răspândi teroare", iar maghiarii sunt uneori descriși ca străini care au ocupat Transilvania. ECRI mai notează că numele cursului de istorie predat elevilor români este "Istoria românilor", și nu "Istoria României". S-ar părea de asemenea că deși cele mai multe referiri ofensatoare la adresa rromilor au fost șterse din manualele școlare, se acordă în continuare prea puțină atenție contribuției lor la dezvoltarea societății românești"
 
-Cu toate aceste puncte Educația Națională din Republica Moldova, cât în domeniul predării istoriei, atât și a altor obiecte, are multe carențe, luând în considerare cele expuse mai sus. 
+Iată cum răspunde Ministerul Educației și Cercetării la remarcile Consiliului Europei (ECRI) - ([sursa](https://rm.coe.int/government-comments-on-the-third-report-on-romania-romanian-translatio/16808b5b9b)):
+
+> "În ceea ce privește denumirea disciplinei „Istoria românilor”, și nu „Istoria României”, precizăm că acesta a fost stabilită imediat după anul 1989 și a ținut cont de anumite particularități ale istoriei naționale (denumirea statului –România - a apărut la jumătatea sec. al XIX-lea și, prin urmare, "Istoria României" ar include numai ultimul secol și jumătate). Ținând însă cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite „Istorie”. Odată cu introducerea noilor programe pentru clasele a VIII-a și a XII-a, în următorii ani va dispărea și sintagma "Istoria românilor". În noile programe vor fi introduse noi teme privind istoria minorităților din România și a minorității române în țările vecine."
 
 ## 5. Mecanisme de redresare
 

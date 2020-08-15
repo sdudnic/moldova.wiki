@@ -24,6 +24,8 @@ Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-
 
 **Republica Moldova a rămas unica țară din Europa (probabil și din lume) cu elementul etnic în denumirea obiectului școlar de istorie.** *Nicio altă tară Europeană nu mai include elementul etnic în denumirea obiectului școlar de istorie ([sursa](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html)). Niciuna. Nici România.*
 
+O altă sursă posibilă a discriminării sunt familiile de Moldoveni ce nu se consideră români. Familiile ce nu doresc să educe copiii în stilul Ministerului Educației sunt discriminate față de alte familii ce se conformează ideologiei de stat. Și anume, părinții Moldovenilor ne-români trebuie sa depună efort didactic suplimentar atât pentru a contra ideologia impusă de Minister, cât și pentru a explica punctul de vedere al său, care va fi în concurenta constantă cu ideile sugerate de profesori și manualul de istorie. Aceasta pune în condiții inegale familiile conformiste și nonconformiste cu ideologia de stat. Aceasta situație poate fi sursa de tensiuni potențiale suplimentare între acei elevi moldoveni și părinți, între elevi moldoveni și profesori, și între elevi moldoveni și elevii care se considera români. 
+
 ## 2. Cadrul legal
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
 

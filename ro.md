@@ -31,11 +31,11 @@ O altă sursă posibilă a discriminării sunt familiile de Moldoveni ce nu se 
 ### 1.1 Subiecții discriminați
 Enumeram care, după opinia grupului de lucru, sunt subiecții discriminați de această denumire a obiectului școlar:
 
-a) copiii, cetățeni ai Republicii Moldova, de apartenență națională/etnică minoritara, ne-români, deoarece sunt excluși din denumirea manualului, în favoarea etnicilor români;
-b) copiii, cetățeni ai Republicii Moldova, de apartenență națională/etnică majoritara(moldovenească), care nu se considera români, deoarece sunt excluși din denumirea manualului, în favoarea etnicilor români;
-c) familiile copiilor din punctul (a), deoarece sunt obligați sa aducă efort didactic suplimentar în cadrul familiei, și sa explice copiilor de ce și ei nu figurează pe coperta manualului de istorie.
+a) copiii, cetățeni ai Republicii Moldova, de apartenență națională/etnică minoritara, ne-români, deoarece sunt excluși din denumirea manualului, în favoarea etnicilor români;  
+b) copiii, cetățeni ai Republicii Moldova, de apartenență națională/etnică majoritara(moldovenească), care nu se considera români, deoarece sunt excluși din denumirea manualului, în favoarea etnicilor români;  
+c) familiile copiilor din punctul (a), deoarece sunt obligați sa aducă efort didactic suplimentar în cadrul familiei, și sa explice copiilor de ce și ei nu figurează pe coperta manualului de istorie;  
 d) familiile copiilor din punctul (b). Dacă familia de moldoveni nu se considera români, ei sunt dezavantajați fata de familiile conformiste cu ideologia de stat, deoarece sunt nevoiți sa facă fata dublei sarcini didactice și potențiala confruntare cu posibilele conflicte intre profesori, elevi și părinți referitor la aceasta ideologie. 
-Existenta unei ideologii de stat conform căreia moldovenii sunt români, și exprimarea acesteia prin denumirea obiectului școlar, favorizează un risc sporit de conflicte atât între părinți și copii, între părinți și profesori, cât și între copii ce se considera români, și cei ce nu se consideră, inducând în caz de conflicte confuzie și tensiune în clasele școlilor din Republică.
+Existenta unei ideologii de stat conform căreia moldovenii sunt români, și exprimarea acesteia prin denumirea obiectului școlar, favorizează un risc sporit de conflicte atât între părinți și copii, între părinți și profesori, cât și între copii ce se considera români, și cei ce nu se consideră, inducând în caz de conflicte confuzie și tensiune în clasele școlilor din Republică.  
 
 e) posibila discriminare analizata acoperă toată perioada de timp a existenței acestei denumiri a obiectului școlar în Republica Moldova, deci practic cu mici excepții toată perioada independenței recente a Republicii Moldova. Asta înseamnă ca se includ în cei discriminați nu doar elevii actuali, cat și toți elevii ce au învățat acest obiect din anii 90. 
 

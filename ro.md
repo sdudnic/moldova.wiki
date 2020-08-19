@@ -367,4 +367,9 @@ b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care s
 
 
 ## 6 Bibliografie
-* Thematic review of national policies for education - Moldova, 2002 
+* Thematic review of national policies for education - Moldova, 2002; 
+* Consiliul Europei, despre discriminare și intolerantă ([în rusă]( https://www.coe.int/ru/web/compass/discrimination-and-intolerance))
+* Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)
+
+## 7 Proceduri
+*  de depunere a petiției la [UNESCO, FR](http://portal.unesco.org/fr/ev.php-URL_ID=15243&URL_DO=DO_TOPIC&URL_SECTION=201.html)

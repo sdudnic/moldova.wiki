@@ -139,13 +139,19 @@ activitățile, opiniile declarate sau convingerile părinților săi, ale repre
 
 *pe teren* se constată că statul ignoră convingerile unei părți semnificative a populației care se declara moldoveni, ignoră concepțiile filozofice a multor părinți semnatari ai acestei petiții, care nu sunt de acord ca copii lor sa fie instruiți drept etnici români. Se atestă o deosebire evidentă bazată pe origine națională. Minoritățile etnice sunt cu desăvârșire absente în cărțile de istorie analizate de noi, cărți acreditate de către Ministerul Educației din Moldova. 
 
-* **Convenția-cadru pentru protecția minorităților naționale** ([md](http://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=09000016800c1314), [Framework Convention for the Protection of National Minorities](https://www.coe.int/en/web/minorities/text-of-the-convention))
-> ART. 5(2) [...] părțile se vor abține de la orice politică ori practică având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.
+* **Convenția-cadru pentru protecția minorităților naționale** ([md](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf), [Framework Convention for the Protection of National Minorities](https://www.coe.int/en/web/minorities/text-of-the-convention))
+> art.5(2) [...] părțile se vor abține de la orice politică ori practică având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.
 
 *pe teren* se poate remarca ca Convenția nu interzice asimilarea *voluntară*, există dovezi că cetățenii Republicii Moldova sunt împotriva practicii etnocentrismului: de exemplu petiția ["Pentru Istoria Moldovei"](https://www.petitieonline.com/history-md) semnata de mii de oameni, atitudinile ce se pot vedea în comentariile la petiția în cauză unde semnatarii își exprima opiniile la aceasta tema._ 
 
-> ART. 6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _îndeosebi în domeniile educației_...
-ART. 7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gândire_...
+> art.6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _îndeosebi în domeniile educației_...
+> art.7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gândire_...
+
+> art.12 Părțile [...] vor lua masuri în domeniul educației și al cercetării, pentru a încuraja cunoașterea culturii, istoriei, limbii și religiei atât ale minorităților lor naționale, cit și ale majorității"
+*pe teren* sistemul educativ național a monopolizat studiul istoriei unei singure componente etnice naționale, care nu e nici măcar majoritară. 
+
+> art.20 In exercitarea drepturilor și libertăților [...] orice persoană aparținând unei minorități naționale va respecta [...] drepturile [...] majorității sau altor minorități naționale. 
+*pe teren* se constată ca persoanele din Republica Moldova care se identifică drept "români" au impus, pesemne, un monopol asupra sistemului educativ și asupra ideilor și convingerilor expuse în literatura didactică pentru elevi, aparținând atât celorlalte minorități, cât și a majorității - Moldovenești[v. legea minorităților] - a populației. Anume din această cauză, limba de stat a fost renumită de către Ministerul Educației în "română" din oficiala "moldovenească", în loc de "Istoria Moldovei" copiii învață "Istoria Românilor", iar obiectul de Literatură se numește și el "Literatura română", fără a consulta și asculta publicul larg și opiniile populației majoritare, exprimate prin recensămintele naționale.
 
 Recomandările Adunării Parlamentare a Consiliul Europei:
 
@@ -246,6 +252,8 @@ Consiliul Europei
 > Demonstrând devotament față de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecția minorităților naţionale_; [...] ținând cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaționale conform cărora protecția minorităților naționale, a drepturilor și libertăților persoanelor aparținând acestor minorități este parte inseparabilă a protecției drepturilor omului; Parlamentul adoptă prezenta lege organică.  
 > Art.1 În sensul prezentei legi, prin persoane aparținând minorităților naționale se înțeleg persoanele care [...] se deosebesc de majoritatea populației - moldoveni - și se consideră de altă origine etnică.  
 > Art.2 Orice persoană aparținând unei minorități naționale are dreptul să aleagă liber dacă aparține minorității respective sau nu...
+
+cum se face ca legea spune ca majoritatea populației sunt moldoveni, iar ministerul educatiei ne impune "istoria românilor"?
 
 ### 2.4 Precedente juridice similare în lume
 

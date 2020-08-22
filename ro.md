@@ -48,11 +48,11 @@ Segregarea copiilor în școli este descrisă de Consiliul Europei ca "cea mai g
 discriminării și o violare serioasă a drepturilor copiilor în cauză"[sursa p.5](https://rm.coe.int/fighting-school-segregationin-europe-throughinclusive-education-a-posi/168073fb65). Deși toate statele membre și-au asumat responsabilitatea de a elimina segregarea pe criterii etnice în școli, informațiile din teren arată în mod îngrijorător, nu doar că segregarea persistă, dar și că la nivel european procentul școlilor și al claselor segregate a crescut. 
 
 #### ONU
-* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965)) 
+* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965))
 
 Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
 
-In particular, de aici putem conclude ca "discriminare rasială" poate fi definita și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
+În particular, de aici putem conclude ca "discriminare rasială" poate fi definita și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
 
 *pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cat și în conținutul manualelor și a curiculei școlare, analizate mai jos. 
 
@@ -106,9 +106,6 @@ activitățile, opiniile declarate sau convingerile părinților săi, ale repre
 *pe teren* se constata ca identitatea familiilor Moldovenești ce nu se considera române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care cedează locul identității pur moldovenești a acestor familii. Copiii de etnie româneasca sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în asa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect.
 
 * **Convenția cu privire la drepturile copilului** (1989, art. 2, [sursa](http://www.avp.ro/drepturile%20omului/tratate%20onu/6_copii.pdf)) se angajează să respecte și să garanteze drepturile tuturor copiilor din jurisdicția lor, indiferent de rasă, limbă, opinie, naționalitate, apartenență etnică, de statutul la naștere sau de statutul dobândit;
-
-* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** (art.7, [sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965)) angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
-
 
 * Putem aminti și **Rezoluția 60/7 a Adunării Generale a ONU**, despre Memoria Holocaustului, care incita (punct 2) țările membre să elaboreze programe educative în acest sens. 
 

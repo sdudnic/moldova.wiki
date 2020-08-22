@@ -251,9 +251,13 @@ Consiliul Europei
 * **Legea cu privire la drepturile persoanelor aparținând minorităților naționale și la statutul juridic al organizațiilor** (nr. 382 din 19.07.2001 - [sursa](http://lex.justice.md/index.php?action=view&view=doc&lang=1&id=312817))
 > Demonstrând devotament față de _Declaraţia Universală a Drepturilor Omului_ [...] de _Convenţia-cadru privind protecția minorităților naţionale_; [...] ținând cont de diversitatea etnică [...] a poporului R. Moldova [...]; pornind de la principiile juridice internaționale conform cărora protecția minorităților naționale, a drepturilor și libertăților persoanelor aparținând acestor minorități este parte inseparabilă a protecției drepturilor omului; Parlamentul adoptă prezenta lege organică.  
 > Art.1 În sensul prezentei legi, prin persoane aparținând minorităților naționale se înțeleg persoanele care [...] se deosebesc de majoritatea populației - moldoveni - și se consideră de altă origine etnică.
+
 *pe teren*, cu toate că legea vorbește despre majoritatea populației ca fiind moldoveni, Ministerul Educației, din considerente cel puțin neobiective, impune denumirea obiectului de istorie a *românilor*. 
+
 > Art.2 Orice persoană aparținând unei minorități naționale are dreptul să aleagă liber dacă aparține minorității respective sau nu...
+
 > Art.6(4) Studierea limbii și literaturii moldovenești, precum și a istoriei Moldovei, în toate instituțiile de învăţămînt este obligatorie.
+
 *pe teren* istoria *Moldovei*, limba și literatura *moldovenească* nu se învață în școli, au fost înlocuite cu istoria *românilor*, limba și literatura *română*. 
 
 ### 2.4 Precedente juridice similare în lume

@@ -381,4 +381,7 @@ b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care s
 * Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)
 
 ## 7 Proceduri
-*  de depunere a petiției la [UNESCO, FR](http://portal.unesco.org/fr/ev.php-URL_ID=15243&URL_DO=DO_TOPIC&URL_SECTION=201.html)
+* petiție la [Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova](http://egalitate.md/)
+* petiție la [UNESCO, FR](http://portal.unesco.org/fr/ev.php-URL_ID=15243&URL_DO=DO_TOPIC&URL_SECTION=201.html)
+* petiție la [Comitetul European al Drepturilor Sociale](https://www.coe.int/en/web/european-social-charter)
+* petiție la [CEDO](https://echr.coe.int/)

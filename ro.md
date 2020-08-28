@@ -382,6 +382,8 @@ b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care s
 
 ## 7 Proceduri
 * petiție la [Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova](http://egalitate.md/)
+* petitia la "Avocatul Poporului" [Ombudsmen in Moldova](http://ombudsman.md/)
+* petitie la Soros's ["Open Society Foundations"](https://www.opensocietyfoundations.org/contact) [ombudsperson](ombudsperson@opensocietyfoundations.org).
 * petiție la [UNESCO, FR](http://portal.unesco.org/fr/ev.php-URL_ID=15243&URL_DO=DO_TOPIC&URL_SECTION=201.html)
 * petiție la [Comitetul European al Drepturilor Sociale](https://www.coe.int/en/web/european-social-charter)
 * petiție la [CEDO](https://echr.coe.int/)

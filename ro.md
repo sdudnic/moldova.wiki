@@ -263,7 +263,7 @@ Consiliul Europei
 
 * ECHR: Case of Kjeldsen, Busk Madsen and Pedersen v. Denmark ([source, EN](https://hudoc.echr.coe.int/eng#{%22itemid%22:[%22001-57509%22]})) despre refuzul de a urma cursul de educație sexuala a copiilor în Danemarca (refuzat de CEDO).
 
-### 2.1 Legislația națională a alor state
+### 2.5 Legislația națională a alor state
 Definirea și interzicerea segregării etnice este prezenta în legislația mai multor tari a Europei. In [acest document, Annex 3. pag. 107](https://www.migpolgroup.com/wp-content/uploads/2020/04/Racial-discrimination-in-education-and-EU-equality-law.pdf) sunt rezumate definițiile segregării etnice în diferite state. 
 
 #### *Definition of segregation in education*

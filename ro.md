@@ -4,11 +4,12 @@
 > Documentul, original în limba moldovenească, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
-Acest document prezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Educației). Ministerul impune, în curriculumul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamată de 7% din populația țării.
+Acest document reprezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației, Culturii și Cercetării din Republica Moldova (în continuare, pentru simplitate - Ministerul Educației). Ministerul impune, în curriculumul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor" - numit în cinstea unei singure etnii. Aceasta etnie, Română, este reclamată de 7% din populația țării.
 Se vor descrie istoricul, situația actuala, practica altor state și eventuale metodele posibile de redresare a situației la normal în cazul dacă acest comportament al ministerului va fi putut considera ca discriminare.
+
 Vom analiza drept sursă de discriminare exclusiv denumirea obiectului de istorie, fără a ne expune opinia asupra conținutului manualelor, subiect a unui studiu eventual cu mult mai complex și subiectiv. Conținutul manualelor de istorie nu este subiect al acestui studiu și nu e menit să aducă modificări în acestea, cu toate că autorii și-ar dori, evident, și un conținut echilibrat al acestora, în care s-ar pune în evidență fapte obiective, și nu atitudini personale ale autorilor. Ne propunem să ne focalizăm deci **exclusiv asupra denumirii** obiectului.
 
-Scopul acestei petiții este încercarea de a Europeniza viziunea biurocraților asupra materialelor didactice, în vederea deschiderii lor către multiculturalism, opinii mai deschise, și eliminarea de ideologii de stat și clișee fără de alternativa.
+Scopul acestei petiții este încercarea de a Europeniza viziunea biurocraților asupra materialelor didactice, în vederea deschiderii lor către multiculturalism, opinii mai deschise, și eliminarea de ideologii de stat și clișee fără de alternativă.
 
 ## 1. Problematica generală
 Este un moment de profundă confuzie pentru părinții și elevii ce se considera Evrei, Moldoveni, Ucraineni, Ruși, Găgăuzi, sa explice copiilor la o vârstă fragedă, de ce trebuie sa învețe anume despre "români".
@@ -294,6 +295,9 @@ Iată cum răspunde Ministerul Educației și Cercetării la remarcile Consiliul
 
 > "În ceea ce privește denumirea disciplinei „Istoria românilor”, și nu „Istoria României”, precizăm că acesta a fost stabilită imediat după anul 1989 și a ținut cont de anumite particularități ale istoriei naționale (denumirea statului –România - a apărut la jumătatea sec. al XIX-lea și, prin urmare, "Istoria României" ar include numai ultimul secol și jumătate). Ținând însă cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite „Istorie”. Odată cu introducerea noilor programe pentru clasele a VIII-a și a XII-a, în următorii ani va dispărea și sintagma "Istoria românilor". În noile programe vor fi introduse noi teme privind istoria minorităților din România și a minorității române în țările vecine."
 
+In România exista mai multe legi despre promovarea egalității de șanse în educație, menționăm în special
+- *Legea educației naționale 1/2011*, care garantează educația bazată pe principiul echității, garantării identității culturale, recunoașterii și garantării drepturilor persoanelor aparținând minorităților naționale, dreptul la păstrarea, la dezvoltarea și la exprimarea identității lor etnice, culturale, lingvistice și religioase, principiul asigurării egalității de șanse, principiul libertății de gândire și al independenței față de ideologii, dogme religioase și doctrine politice, principiul incluziunii sociale, principiul organizării învățământului confesional potrivit cerințelor specifice fiecărui cult recunoscut (art.3);
+
 ## 4. Ce s-a făcut până acum pentru a remedia situația (background)
 În anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat în baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
 
@@ -374,14 +378,17 @@ cerem Ministerului Educației:
 a) de-etnizarea denumirii obiectului școlar de istorie, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" (cu, sau fără sufixul "și Universală").
 b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care să elimine tratamentul politic și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale.
 
-
-## 6 Bibliografie
-* Thematic review of national policies for education - Moldova, 2002; 
-* Consiliul Europei, despre discriminare și intolerantă ([în rusă]( https://www.coe.int/ru/web/compass/discrimination-and-intolerance))
-* Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)
-
-## 7 Proceduri
+## 6 Proceduri
 * petiție la [Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova](http://egalitate.md/)
 * petiție la [UNESCO, FR](http://portal.unesco.org/fr/ev.php-URL_ID=15243&URL_DO=DO_TOPIC&URL_SECTION=201.html)
 * petiție la [Comitetul European al Drepturilor Sociale](https://www.coe.int/en/web/european-social-charter)
 * petiție la [CEDO](https://echr.coe.int/)
+
+## 7 Bibliografie
+* Thematic review of national policies for education - Moldova, 2002; 
+* Consiliul Europei, despre discriminare și intolerantă ([în rusă]( https://www.coe.int/ru/web/compass/discrimination-and-intolerance))
+* Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)
+* Mirela-Luminita Murgescu (2002): [Rewriting school textbooks as a tool of understanding and stability, Southeast European and Black Sea Studies, 2:1, 90-104](https://doi.org/10.1080/14683850208454674)
+<img src="https://github.com/serge987/Moldova/blob/master/content/murgescu.jpg" alt="Murgescu, 2002, Rewriting school textbooks" width="300"/>
+
+

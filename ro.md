@@ -111,6 +111,15 @@ Prioritatea părinților la fel nu este luata în considerare: toți copiii indi
 *pe teren* - nici cuvântul "holocaust", nici măcar cuvântul "evre/u/i" nu se regăsește în conținutul manualului de istorie de care am amintit mai sus. În așa fel, se trece sub tăcere memoria unei din cele mai odioase crime comise în istoria omenirii. Închidem aceasta paranteza, care nu se referă nemijlocit la denumirea obiectului de istorie, ci mai mult la conținutul manualului, însă care arata că, dacă simbolic, birocrații își permit utilizarea unei asemenea denumiri unilaterale pe coperta manualului, pai conținutul nu are cum sa fie mai tolerant sau multilateral. 
 
 #### Consiliul Europei
+> "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură față de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
+[Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
+
+Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
+
+Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+
+Dăm mai jos, o listă, non-exhaustivă, a convențiilor și textelor juridice ale Consiliului Europei, ce sunt subiect al posibilei încălcări de către Ministerul Educației:
+
 * **Convenția Europeană a Drepturilor Omului** ([sursa md](https://www.echr.coe.int/documents/convention_ron.pdf), [European Convention on Human Rights](https://www.echr.coe.int/documents/convention_ENG.pdf))
 > Art.8 *Dreptul la respectarea vieții private și de familie*  
 > (1) Orice persoană are dreptul la respectarea vieții sale private și de familie[...].  
@@ -226,7 +235,6 @@ Consiliul Europei
 
 *pe teren* libertatea conștiinței este limitata de ideologia românismului, predata oficial în manualele școlare. Lipsa de alternativă a ideologiei de stat nu favorizează dezvoltarea libertății conștiinței. Familiile în care punctul de vedere este diferit decât cel oficial sunt defavorizate fata de cele care se conformează acestuia, deoarece copiii din aceste familii nimeresc în situații confuze, și au nevoie de eforturi mai mari pentru a asimila materialul școlar.
 
-
 * **Legea cu privire la asigurarea egalității** (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
 > * _discriminare directă_ – tratarea unei persoane în baza oricăruia dintre criteriile prohibitive în manieră mai puțin favorabilă decât tratarea altei persoane într-o situație comparabilă;  
@@ -271,20 +279,11 @@ Definirea și interzicerea segregării etnice este prezenta în legislația mai 
 action or omission to act, which leads to compulsory separation, differentiation or dissociation of persons based on their [...] ethnicity [...] .
 * Croatia: Article 5, (1) and (2) Anti-Discrimination Act Segregation shall […] deem to be discrimination […] meaning [...] a forced and systematic separation of persons on any of the grounds referred to in Article 1 paragraph 1 of [the Anti-discrimination Act]
 * Hungary: Article 10 (2) and 27 (3) Antidiscrimination law. Segregation is a behaviour aimed at separating individuals or a group of persons from other individuals or another group of persons in a comparable situation, based on a characteristic defined in [the anti-discrimination law].
-* România: Article 3 and 4 Ministry of Education Framework Order 6134/2016 Segregation is a serious form of discrimination […] consisting in physical separation of kindergarten children, pre-schoolers or pupils (in primary and secondary education) belonging to an ethnic group in the educational unit, group, classroom, building, last two rows, other facilities, so that the percentage of the […] children belonging to the ethnic group from the total of the pupils in the educational unit […] , is disproportionate when compared to the percentage of the children belonging to that ethnic group in the total population of that specific age in the educational cycle […]
 * UK: 
 Equality Act 2010 Section 13 (1) and (5) A person (A) discriminates against another (B) if, because of a protected characteristic, A treats B less favourably than A treats or would treat others. If the protected characteristic is race, less favourable treatment includes segregating B from others.  
 NI Race Relations Order 1997, Art. 3(2) Race Relations Order Segregating a person from other persons on racial grounds is treating him less favourably than they are treated.
 
-## 3. Precedente internaționale
-> "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură față de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
-[Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
-
-Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
-
-Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
-
-* **România**
+#### 2.5.1 **România**
 
 În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1) 
 
@@ -295,10 +294,13 @@ Iată cum răspunde Ministerul Educației și Cercetării la remarcile Consiliul
 
 > "În ceea ce privește denumirea disciplinei „Istoria românilor”, și nu „Istoria României”, precizăm că acesta a fost stabilită imediat după anul 1989 și a ținut cont de anumite particularități ale istoriei naționale (denumirea statului –România - a apărut la jumătatea sec. al XIX-lea și, prin urmare, "Istoria României" ar include numai ultimul secol și jumătate). Ținând însă cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite „Istorie”. Odată cu introducerea noilor programe pentru clasele a VIII-a și a XII-a, în următorii ani va dispărea și sintagma "Istoria românilor". În noile programe vor fi introduse noi teme privind istoria minorităților din România și a minorității române în țările vecine."
 
-In România exista mai multe legi despre promovarea egalității de șanse în educație, menționăm în special
-- *Legea educației naționale 1/2011*, care garantează educația bazată pe principiul echității, garantării identității culturale, recunoașterii și garantării drepturilor persoanelor aparținând minorităților naționale, dreptul la păstrarea, la dezvoltarea și la exprimarea identității lor etnice, culturale, lingvistice și religioase, principiul asigurării egalității de șanse, principiul libertății de gândire și al independenței față de ideologii, dogme religioase și doctrine politice, principiul incluziunii sociale, principiul organizării învățământului confesional potrivit cerințelor specifice fiecărui cult recunoscut (art.3);
+Definirea segregației în educație în România: 
 
-## 4. Ce s-a făcut până acum pentru a remedia situația (background)
+Article 3 and 4 Ministry of Education Framework Order 6134/2016 Segregation is a serious form of discrimination […] consisting in physical separation of kindergarten children, pre-schoolers or pupils (in primary and secondary education) belonging to an ethnic group in the educational unit, group, classroom, building, last two rows, other facilities, so that the percentage of the […] children belonging to the ethnic group from the total of the pupils in the educational unit […] , is disproportionate when compared to the percentage of the children belonging to that ethnic group in the total population of that specific age in the educational cycle […]  
+
+*Legea educației naționale 1/2011*, care garantează educația bazată pe principiul echității, garantării identității culturale, recunoașterii și garantării drepturilor persoanelor aparținând minorităților naționale, dreptul la păstrarea, la dezvoltarea și la exprimarea identității lor etnice, culturale, lingvistice și religioase, principiul asigurării egalității de șanse, principiul libertății de gândire și al independenței față de ideologii, dogme religioase și doctrine politice, principiul incluziunii sociale, principiul organizării învățământului confesional potrivit cerințelor specifice fiecărui cult recunoscut (art.3);
+
+## 3. Ce s-a făcut până acum pentru a remedia situația (background)
 În anul 2005, la solicitarea Guvernului R. Moldova adresată Consiliului Europei, Institutul de Analiză Internațională a Manualelor "Georg Eckert" din Braunschweig a expertizat de două ori manuscrisele manualelor de istorie integrată și a prezentat părții moldovenești două rapoarte. La finele lunii noiembrie 2005, o ședință cu membrii Guvernului și deputați ai Parlamentului, unde s-a discutat problema implementării cursului de istorie integrată realizat în baza recomandărilor Consiliului Europei. Voronin a menționat că această acțiune face parte din eforturile Moldovei de a alinia standardele educaționale naționale la cele europene. Guvernul R. Moldova a solicitat expertiza noilor manuale la mijlocul anului 2005, raportul Institutului "Georg Eckert" a parvenit abia la finele anului 2005. Pentru prima dată acest raport a fost prezentat autorilor de manuale la Seminarul din Braunschweig din decembrie 2005. A se vedea Report of Seminar on "The use of multiperspectivity in teaching history", Holercani, Moldova, Friday 14 - Saturday 15 July 2006, Report by Stefan Ihrig, Council of Europe, DGIV/EDU/HIST (2006) 04, p. 9.
 
 Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin care a introdus, începând cu 1 septembrie 2006, cursul de "istorie integrată", în curriculumul școlar în locul "Istoria românilor" și "Istoria universală".
@@ -312,9 +314,9 @@ Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manuale
 În 2012, Asociația Istoricilor și Politologilor PRO-Moldova, în frunte cu directorul executiv al acesteia, istoricul Sergiu Nazaria, se adresează cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educației privind introducerea în programele școlare a obiectului "Istoria Românilor". Curtea examinează cererea pe 7 septembrie și respinge acțiunea, considerând-o nefondată și care nu ține de competența ei. Asociația depune atunci un recurs la Curtea Supremă de Justiție acțiunile continua până în 2014, fără niciun rezultat. 
 
 
-## 5. Mecanisme de redresare
+## 4. Mecanisme de redresare
 
-### 5.1 Cine poate influența situația
+### 4.1 Cine poate influența situația
 
 Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
 Conform Legii Învățământului și în limitele regulamentelor curente ale proiectului Guvernului
@@ -369,16 +371,19 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 * Parlamentul Republicii Moldova;
 * Președinția Republicii Moldova;
 
-### 5.2 Cum se poate redresa situația
+### 4.2 Cum se poate redresa situația
 
 Ținând cont de cele expuse mai sus, 
-în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
-în numele poporului Republicii Moldova, reunit sub numele general de Moldoveni,
-cerem Ministerului Educației:
+- în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
+- în numele poporului Republicii Moldova, reunit sub numele general de Moldoveni,
+
+*cerem* Ministerului Educației:
+
 a) de-etnizarea denumirii obiectului școlar de istorie, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" (cu, sau fără sufixul "și Universală").
+
 b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care să elimine tratamentul politic și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale.
 
-## 6 Proceduri
+## 5 Proceduri
 * petiție la [Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova](http://egalitate.md/)
 * petitia la "Avocatul Poporului" [Ombudsmen in Moldova](http://ombudsman.md/)
 * petitie la Soros's ["Open Society Foundations"](https://www.opensocietyfoundations.org/contact) [ombudsperson](ombudsperson@opensocietyfoundations.org)
@@ -386,7 +391,7 @@ b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care s
 * petiție la [Comitetul European al Drepturilor Sociale](https://www.coe.int/en/web/european-social-charter)
 * petiție la [CEDO](https://echr.coe.int/)
 
-## 7 Bibliografie
+## 6 Bibliografie
 * Thematic review of national policies for education - Moldova, 2002; 
 * Consiliul Europei, despre discriminare și intolerantă ([în rusă]( https://www.coe.int/ru/web/compass/discrimination-and-intolerance))
 * Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)

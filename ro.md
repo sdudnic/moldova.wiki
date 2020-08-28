@@ -209,7 +209,7 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 * **Carta Drepturilor Fundamentale** a Uniunii Europene ([sursa](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:12012P/TXT&from=EN))
 Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminarea), 22 (diversitatea) și 24 (drepturile copilului la opinie).
 
-### 2.3 Legislația națională
+### 2.2 Legislația națională
 
 **Constituția Republicii Moldova** 
 
@@ -261,13 +261,13 @@ Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminar
 
 *pe teren* istoria *Moldovei*, limba și literatura *moldovenească* nu se învață în școli, au fost înlocuite cu istoria *românilor*, limba și literatura *română*. 
 
-### 2.4 Precedente juridice similare în lume
+### 2.3 Precedente juridice similare în lume
 
 * Brown vs. Board of Education ([EN](https://en.wikipedia.org/wiki/Brown_v._Board_of_Education), [RU](https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%83%D0%BD_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D0%B0_%D0%BF%D0%BE_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E)) - procesul juridic din SUA care a recunoscut ca anti-constituțională instruirea separată a albilor și negrilor. In aceste dezbateri a fost utilizata lucrarea psihologilor Kenneth B. Clark, Mamie Clark care demonstrau ca segregarea duce la dezvoltarea a complexelor și prejudecăților infantile. Se poate de tras paralele și cu educația din Republica Moldova, unde evidențierea etnicilor români în manualele școlare ar putea crea complexe la copii de alte etnii, inclusiv a majorității moldovene.
 
 * ECHR: Case of Kjeldsen, Busk Madsen and Pedersen v. Denmark ([source, EN](https://hudoc.echr.coe.int/eng#{%22itemid%22:[%22001-57509%22]})) despre refuzul de a urma cursul de educație sexuala a copiilor în Danemarca (refuzat de CEDO).
 
-### 2.5 Legislația națională a alor state
+### 2.4 Legislația națională a alor state
 Definirea și interzicerea segregării etnice este prezenta în legislația mai multor tari a Europei. In [acest document, Annex 3. pag. 107](https://www.migpolgroup.com/wp-content/uploads/2020/04/Racial-discrimination-in-education-and-EU-equality-law.pdf) sunt rezumate definițiile segregării etnice în diferite state. 
 
 #### *Definition of segregation in education*
@@ -279,7 +279,7 @@ action or omission to act, which leads to compulsory separation, differentiation
 Equality Act 2010 Section 13 (1) and (5) A person (A) discriminates against another (B) if, because of a protected characteristic, A treats B less favourably than A treats or would treat others. If the protected characteristic is race, less favourable treatment includes segregating B from others.  
 NI Race Relations Order 1997, Art. 3(2) Race Relations Order Segregating a person from other persons on racial grounds is treating him less favourably than they are treated.
 
-#### 2.5.1 **România**
+#### 2.4.1 **România**
 
 În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1) 
 

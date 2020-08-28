@@ -209,10 +209,6 @@ Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială nați
 * **Carta Drepturilor Fundamentale** a Uniunii Europene ([sursa](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:12012P/TXT&from=EN))
 Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminarea), 22 (diversitatea) și 24 (drepturile copilului la opinie).
 
-### 2.2 Rapoarte și relații R. Moldova - organisme internaționale
-Consiliul Europei
-* Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)
-
 ### 2.3 Legislația națională
 
 **Constituția Republicii Moldova** 
@@ -392,6 +388,7 @@ b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care s
 * petiție la [CEDO](https://echr.coe.int/)
 
 ## 6 Bibliografie
+* Council of Europe, the Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)
 * Thematic review of national policies for education - Moldova, 2002; 
 * Consiliul Europei, despre discriminare și intolerantă ([în rusă]( https://www.coe.int/ru/web/compass/discrimination-and-intolerance))
 * Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)

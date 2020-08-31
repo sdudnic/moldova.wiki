@@ -316,9 +316,29 @@ Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manuale
 
 Recent (în august 2020), grupul de inițiativă al acestei petiții, a contactat specialiști ai institutului german "Institutul Georg Eckert - Institutul Leibniz pentru Cercetarea Internațională a manualelor", menționat mai sus, care i-au confirmat, că sunt, citez "perfect de acord că denumirea de 'Istoria românilor' este exclusivă și nu contribuie la o educație fără discriminare etnică, așa cum preconizează toate recomandările europene în acest sens".
 
-## 4. Mecanisme de redresare
+## 4. Concluzie și cerințe
 
-### 4.1 Cine poate influența situația
+Ținând cont de cele expuse mai sus, 
+- în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
+- în numele poporului Republicii Moldova, reunit sub numele general de Moldoveni,
+
+*cerem* Ministerului Educației a:
+
+a) de-etniza (elimina factorul mono-etnic din) denumirea obiectului școlar de istorie națională, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" etc.
+
+b) concepe și prezenta un curriculum pentru obiectul de Istorie, care să elimine angajarea politică neobiectivă și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale din manualele școlare.
+
+## 5 Bibliografie
+* Council of Europe, the Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)
+* Thematic review of national policies for education - Moldova, 2002; 
+* Consiliul Europei, despre discriminare și intolerantă ([în rusă]( https://www.coe.int/ru/web/compass/discrimination-and-intolerance))
+* Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)
+* Mirela-Luminita Murgescu (2002): [Rewriting school textbooks as a tool of understanding and stability, Southeast European and Black Sea Studies, 2:1, 90-104](https://doi.org/10.1080/14683850208454674)
+<img src="https://github.com/serge987/Moldova/blob/master/content/murgescu.jpg" alt="Murgescu, 2002, Rewriting school textbooks" width="400"/>
+
+
+
+### PS. Cine poate influența situația
 
 Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
 Conform Legii Învățământului și în limitele regulamentelor curente ale proiectului Guvernului
@@ -373,32 +393,10 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 * Parlamentul Republicii Moldova;
 * Președinția Republicii Moldova;
 
-### 4.2 Cum se poate redresa situația
-
-Ținând cont de cele expuse mai sus, 
-- în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
-- în numele poporului Republicii Moldova, reunit sub numele general de Moldoveni,
-
-*cerem* Ministerului Educației:
-
-a) de-etnizarea denumirii obiectului școlar de istorie, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" (cu, sau fără sufixul "și Universală").
-
-b) conceperea și prezentarea unui curriculum pentru obiectul de Istorie, care să elimine tratamentul politic și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale.
-
-## 5 Proceduri
+## Proceduri
 * petiție la [Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova](http://egalitate.md/)
-* petitia la "Avocatul Poporului" [Ombudsmen in Moldova](http://ombudsman.md/)
-* petitie la Soros's ["Open Society Foundations"](https://www.opensocietyfoundations.org/contact) [ombudsperson](ombudsperson@opensocietyfoundations.org)
+* petiție la "Avocatul Poporului" [Ombudsmen in Moldova](http://ombudsman.md/)
+* petiție la Soros's ["Open Society Foundations"](https://www.opensocietyfoundations.org/contact) [ombudsperson](ombudsperson@opensocietyfoundations.org)
 * petiție la [UNESCO, FR](http://portal.unesco.org/fr/ev.php-URL_ID=15243&URL_DO=DO_TOPIC&URL_SECTION=201.html)
 * petiție la [Comitetul European al Drepturilor Sociale](https://www.coe.int/en/web/european-social-charter)
 * petiție la [CEDO](https://echr.coe.int/)
-
-## 6 Bibliografie
-* Council of Europe, the Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)
-* Thematic review of national policies for education - Moldova, 2002; 
-* Consiliul Europei, despre discriminare și intolerantă ([în rusă]( https://www.coe.int/ru/web/compass/discrimination-and-intolerance))
-* Общеполитическая рекомендация ЕКРН № 10: [Основные темы](https://rm.coe.int/-10-/16808b7670)
-* Mirela-Luminita Murgescu (2002): [Rewriting school textbooks as a tool of understanding and stability, Southeast European and Black Sea Studies, 2:1, 90-104](https://doi.org/10.1080/14683850208454674)
-<img src="https://github.com/serge987/Moldova/blob/master/content/murgescu.jpg" alt="Murgescu, 2002, Rewriting school textbooks" width="400"/>
-
-

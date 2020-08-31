@@ -312,6 +312,9 @@ Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manuale
 
 În 2012, Asociația Istoricilor și Politologilor PRO-Moldova, în frunte cu directorul executiv al acesteia, istoricul Sergiu Nazaria, se adresează cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educației privind introducerea în programele școlare a obiectului "Istoria Românilor". Curtea examinează cererea pe 7 septembrie și respinge acțiunea, considerând-o nefondată și care nu ține de competența ei. Asociația depune atunci un recurs la Curtea Supremă de Justiție acțiunile continua până în 2014, fără niciun rezultat. 
 
+În februarie 2020, la Chișinău s-a desfășurat Conferința internațională "Educația istorică în Moldova Independentă: experiența națională și internațională", organizată de Asociația Istoricilor și Politologilor "PRO-Moldova", în care s-a reiterat ca Moldova rămâne unicul stat în cu istorie monoetnică în școli.  
+
+Recent (în august 2020), grupul de inițiativă al acestei petiții, a contactat specialiști ai institutului german "Institutul Georg Eckert - Institutul Leibniz pentru Cercetarea Internațională a manualelor", menționat mai sus, care i-au confirmat, că sunt, citez "perfect de acord că denumirea de 'Istoria românilor' este exclusivă și nu contribuie la o educație fără discriminare etnică, așa cum preconizează toate recomandările europene în acest sens".
 
 ## 4. Mecanisme de redresare
 

@@ -150,15 +150,18 @@ Dăm mai jos, o listă, non-exhaustivă, a convențiilor și textelor juridice a
 *pe teren* se poate remarca ca Convenția nu interzice asimilarea *voluntară*, există dovezi că cetățenii Republicii Moldova sunt împotriva practicii etnocentrismului: de exemplu petiția ["Pentru Istoria Moldovei"](https://www.petitieonline.com/history-md) semnata de mii de oameni, atitudinile ce se pot vedea în comentariile la petiția în cauză unde semnatarii își exprima opiniile la aceasta tema._ 
 
 > art.6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _îndeosebi în domeniile educației_...
+
 > art.7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gândire_...
 
 > art.12 Părțile [...] vor lua masuri în domeniul educației și al cercetării, pentru a încuraja cunoașterea culturii, istoriei, limbii și religiei atât ale minorităților lor naționale, cit și ale majorității"
+
 *pe teren* sistemul educativ național a monopolizat studiul istoriei unei singure componente etnice naționale, care nu e nici măcar majoritară. 
 
-> art.20 In exercitarea drepturilor și libertăților [...] orice persoană aparținând unei minorități naționale va respecta [...] drepturile [...] majorității sau altor minorități naționale. 
+> art.20 In exercitarea drepturilor și libertăților [...] orice persoană aparținând unei minorități naționale va respecta [...] drepturile [...] majorității sau altor minorități naționale.
+ 
 *pe teren* se constată ca persoanele din Republica Moldova care se identifică drept "români" au impus, pesemne, un monopol asupra sistemului educativ și asupra ideilor și convingerilor expuse în literatura didactică pentru elevi, aparținând atât celorlalte minorități, cât și a majorității - Moldovenești[v. legea minorităților] - a populației. Anume din această cauză, limba de stat a fost renumită de către Ministerul Educației în "română" din oficiala "moldovenească", în loc de "Istoria Moldovei" copiii învață "Istoria Românilor", iar obiectul de Literatură se numește și el "Literatura română", fără a consulta și asculta publicul larg și opiniile populației majoritare, exprimate prin recensămintele naționale.
 
-Recomandările Adunării Parlamentare a Consiliul Europei:
+##### Recomandările Adunării Parlamentare a Consiliul Europei:
 
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul XXI** ([sursa MD](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf), [Recommendation Rec(2001)15 EN](https://search.coe.int/cm/Pages/result_details.aspx?ObjectID=09000016805e2c31))
 > Anexa 1. [...]  

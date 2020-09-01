@@ -335,13 +335,15 @@ Recent (în august 2020), grupul de inițiativă al prezentei petiții, a contac
 **CEREM**
 
 - **Consiliului pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova**:
-  -  de a recunoaște că utilizarea unicului etnonim "românilor" în denumirea obiectului republican de istorie națională este discriminatorie, prin evidențierea unui singur grup etnic dintre cele locuitoare în Republica Moldova.
+  -  de a recunoaște utilizarea unicului etnonim "românilor" în denumirea obiectului republican de istorie națională drept discriminatorie, prin evidențierea unui singur grup etnic dintre cele locuitoare în Republica Moldova.
 
-- **Ministerului Educației**:
+- **Ministerului Educației**, Guvernului și Parlamentului Republicii Moldova:
 
   - de a de-etniza (elimina factorul mono-etnic din) denumirea obiectului școlar de istorie națională, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" etc.
 
   - de a concepe și prezenta un curriculum pentru obiectul de Istorie, care să elimine angajarea politică neobiectivă și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale din manualele școlare.
+
+  - de a pune în funcție o baza normativă/juridică, care ar împiedica funcționarii publici, actuali sau viitori, de a utiliza formulări și alte metode discriminatorii, care ar pune în preferință, sau din contra, ar neglija, grupuri de cetățeni Moldovei, indiferent de apartenența lor etnică, națională, socială sau de alta natură, în cadrul educației publice de stat din Republica Moldova, pentru ca toți cetățenii acestui stat sa se simtă incluși, utili, și împliniți în statul nostru comun.
 
 ## 5 Bibliografie
 * Council of Europe, the Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)

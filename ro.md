@@ -30,18 +30,18 @@ Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-
 **Republica Moldova a rămas unica țară din Europa (probabil și din lume) cu elementul etnic în denumirea obiectului școlar de istorie.** *Nicio altă țară Europeană nu mai include elementul etnic în denumirea obiectului școlar de istorie ([sursa](https://dudnic.com/2019/11/22/denumirea-obiectului-scolar-de-istorie.html)). Niciuna. Nici România.*
 
 ### 1.1 Subiecții discriminați
-Enumeram care, după opinia grupului de lucru, sunt subiecții discriminați de această denumire a obiectului școlar:
+Enumerăm care, după opinia grupului de lucru, sunt subiecții discriminați de această denumire a obiectului școlar:
 
 a) **copiii**, cetățeni ai Republicii Moldova, de apartenență națională/etnică minoritara, ne-români, deoarece sunt excluși din denumirea manualului, în favoarea etnicilor români;  
 b) copiii, cetățeni ai Republicii Moldova, de apartenență națională/etnică majoritara(moldovenească), care nu se considera români, deoarece sunt excluși din denumirea manualului, în favoarea etnicilor români;  
-c) posibila discriminare analizata acoperă toată perioada de timp a existenței acestei denumiri a obiectului școlar în Republica Moldova, deci practic cu mici excepții toată perioada independenței recente a Republicii Moldova. Asta înseamnă ca se includ în cei discriminați nu doar elevii actuali, cât și **toți elevii ce au învățat acest obiect din anii 90**.  
+c) posibila discriminare analizată acoperă toată perioada de timp a existenței acestei denumiri a obiectului școlar în Republica Moldova, deci practic cu mici excepții toată perioada independenței recente a Republicii Moldova. Asta înseamnă ca se includ în cei discriminați nu doar elevii actuali, cât și **toți elevii ce au învățat acest obiect din anii 90**.  
 d) **familiile copiilor** din punctul (a), deoarece sunt obligați sa aducă efort didactic suplimentar în cadrul familiei, și sa explice copiilor de ce și ei nu figurează pe coperta manualului de istorie;  
-e) familiile copiilor din punctul (b). Dacă familia de moldoveni nu se considera români, ei sunt dezavantajați fata de familiile conformiste cu ideologia de stat, deoarece sunt nevoiți sa facă fata dublei sarcini didactice și potențiala confruntare cu posibilele conflicte intre profesori, elevi și părinți referitor la aceasta ideologie;  
-f) **profesorii** de istorie, care, indiferent de naționalitate, și opinia proprie asupra acestui subiect național, sunt obligați sa predea istoria cum este văzută de pe coperta manualului, și anume istoria exclusiva a etnicilor români. Cum se simte oare un profesor de istorie predând istoria românilor, care nu este, sau nu se considera, român? 
+e) familiile copiilor din punctul (b). Dacă familia de moldoveni nu se considera români, ei sunt dezavantajați față de familiile conformiste cu ideologia de stat, deoarece sunt nevoiți sa facă fata dublei sarcini didactice și potențială confruntare cu posibilele conflicte între profesori, elevi și părinți referitor la aceasta ideologie;  
+f) **profesorii** de istorie, care, indiferent de naționalitate, și opinia proprie asupra acestui subiect național, sunt obligați să predea istoria cum este văzută de pe coperta manualului, și anume istoria exclusiva a etnicilor români. Cum se simte oare un profesor de istorie predând istoria românilor, care nu este, sau nu se considera, român? 
 
 Familiile ce nu doresc să educe copiii în stilul Ministerului Educației sunt discriminate față de alte familii ce se conformează ideologiei de stat. Și anume, părinții Moldovenilor ne-români trebuie sa depună efort didactic suplimentar atât pentru a contra ideologia impusă de Minister, cât și pentru a explica punctul de vedere al său, care va fi în concurență constantă cu ideile sugerate de profesori și manualul de istorie. Aceasta pune în condiții inegale familiile conformiste și nonconformiste cu ideologia de stat. Aceasta situație poate fi sursa de tensiuni potențiale suplimentare între acei elevi moldoveni și părinți, între elevi moldoveni și profesori, și între elevi moldoveni și elevii care se considera români.  
 
-Existenta unei ideologii de stat conform căreia moldovenii sunt români, și exprimarea acesteia prin denumirea obiectului școlar, favorizează un risc sporit de conflicte atât între părinți și copii, între părinți și profesori, cât și între copii ce se considera români, și cei ce nu se consideră, inducând în caz de conflicte confuzie și tensiune în clasele școlilor din Republică.
+Existența unei ideologii de stat conform căreia moldovenii sunt români, și exprimarea acesteia prin denumirea obiectului școlar, favorizează un risc sporit de conflicte atât între părinți și copii, între părinți și profesori, cât și între copii ce se considera români, și cei ce nu se consideră, inducând în caz de conflicte confuzie și tensiune în clasele școlilor din Republică.
 
 ## 2. Cadrul legal
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
@@ -56,13 +56,13 @@ discriminării și o violare serioasă a drepturilor copiilor în cauză"[sursa 
 
 Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
 
-În particular, de aici putem conclude ca "discriminare rasială" poate fi definita și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
+În particular, de aici putem conclude ca "discriminare rasială" poate fi definită și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
 
-*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cat și în conținutul manualelor și a curiculei școlare, analizate mai jos. 
+*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cât și în conținutul manualelor și a curriculei școlare, analizate mai jos. 
 
 > Art.4 Statele părți [...] se angajează [...] c)să nu permită autorităților publice sau instituțiilor publice, naționale sau locale să incite la discriminare rasială sau s-o încurajeze.
 
-*pe teren*, paralel cu educația centrată pe identitatea română (și în special a obiectului de istorie națională) se observa înmulțirea asociațiilor, grupărilor, și partidelor care au ca scop segregarea etnicilor români în cadrul unui stat național român, manifestațiilor diverse rusofobe, în particular proteste la ambasadele rusești, la linia de separare cu regiunea Transnistreana, etc. Autorii cred ca educația etno-centrista încurajează apariția în societate a sentimentelor extrem de negative referitor la unele popoare sau etnii, și pozitive/de compasiune fată de altele.
+*pe teren*, paralel cu educația centrată pe identitatea română (și în special a obiectului de istorie națională) se observa înmulțirea asociațiilor, grupărilor, și partidelor care au ca scop segregarea etnicilor români în cadrul unui stat național român, manifestațiilor diverse rusofobe, în particular proteste la ambasadele rusești, la linia de separare cu regiunea Transnistreană, etc. Autorii cred că educația etnocentristă încurajează apariția în societate a sentimentelor extrem de negative referitor la unele popoare sau etnii, și pozitive/de compasiune față de altele.
 
 > Art.7 angajează statele semnatare "să ia măsuri imediate și eficace în domeniile învățământului, educației, culturii și informației, pentru a lupta împotriva prejudecăților ce duc la discriminare rasială și pentru a favoriza înțelegerea, toleranța și prietenia între națiuni și grupuri rasiale sau etnice".
 
@@ -78,35 +78,36 @@ Acest subiect poate constitui o încălcare a drepturilor etnice ale populației
 ](https://www.un.org/en/universal-declaration-human-rights/))
 > Art.26(2): Învățământul trebuie să urmărească dezvoltarea deplină a personalității umane și întărirea respectului față de drepturile omului și libertățile fundamentale. El trebuie să promoveze înțelegerea, toleranța, prietenia între toate popoarele și toate grupurile rasiale [...] (3) Părinții au dreptul de prioritate în alegerea felului de învățământ pentru copiii lor minori.
 
-*pe teren* - toleranța și prietenia intre popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește. Totul este axat pe etnia româna, începând de la titlul și terminând cu conținutul. 
+*pe teren* - toleranța și prietenia între popoare nu este la ordinea de zi, deoarece despre alte popoare în manualul de istorie analizat practic nici nu se pomenește. Totul este axat pe etnia româna, începând de la titlul și terminând cu conținutul. 
 Am luat spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a textului din manual, se poate constata cu stupoare, că *cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparențe (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori* !
 
 <img src="https://github.com/serge987/Moldova/blob/master/content/cerbusca.jpg" alt="Manualul de istoria românilor" width="300"/>
+Fig.2 Un exemplu din manual de "istoria românilor"
 
-Statistică asemănătoare o regăsim și în [curicula liceală de istorie, 2019](https://mecc.gov.md/sites/default/files/iru_liceu.pdf), unde despre minorități nu se vorbește  deloc (eg. "ucrainean", "evreu", "bulgar" nu se întâlnește niciodată), cuvântul "moldovean/eni" se întâlnește doar o singura dată, "rus" doar cu referire la Imperiu, pe când "românesc/român" de sute de ori.  
+Statistică asemănătoare o regăsim și în [curicula liceală de istorie, 2019](https://mecc.gov.md/sites/default/files/iru_liceu.pdf), unde despre minorități nu se vorbește  deloc (eg. "ucrainean", "evreu", "bulgar" nu se întâlnește niciodată), cuvântul "moldovean/eni" se întâlnește doar o singură dată, "rus" doar cu referire la Imperiu, pe când "românesc/român" de sute de ori.  
 
-Prioritatea părinților la fel nu este luata în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc indoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
+Prioritatea părinților la fel nu este luată în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc indoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
 
 * **Declarația privind drepturile popoarelor indigene ale Adunării Generale a ONU** - [UN Declaration on the Rights of Indigenous Peoples, EN](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf) [RU](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_ru.pdf)
 
-> Art.14 (2) Indigenous individuals, particularly children, have the right to all levels and forms of education of the State without discrimination. (3) States shall, in conjunction with indigenous peoples, take effective measures, in order for indigenous individuals, particularly children, including those living outside their communities, to have access, when possible, to an education in their own culture and provided in their own language.
+> Art.14(2) Indigenous individuals, particularly children, have the right to all levels and forms of education of the State without discrimination. (3) States shall, in conjunction with indigenous peoples, take effective measures, in order for indigenous individuals, particularly children, including those living outside their communities, to have access, when possible, to an education in their own culture and provided in their own language.
 
 *pe teren*, necătând la rezultatele recensămintelor naționale, Ministerul impune populației indigene declarate statistic explicit ca "moldoveni", clișee naționaliste, impunând etnonimul de "român" în denumirea obiectului de istorie. Notăm ca aceleași clișee se aplică și la obiectele naționale de limbă (conform art.13 al Constituției declarate ca "moldovenească"), și literatură, însă acestea nu sunt actualmente subiecte ale prezentei petiții. 
 
-> Art.15 (1) Indigenous peoples have the right to the dignity and diversity of their cultures, traditions, histories and aspirations which shall be appropriately reflected in education and public information. (2) States shall take effective measures, in consultation and cooperation with the indigenous peoples concerned, to combat prejudice and eliminate discrimination and to promote tolerance, understanding and good relations among indigenous peoples and all other segments of society.
+> Art.15(1) Indigenous peoples have the right to the dignity and diversity of their cultures, traditions, histories and aspirations which shall be appropriately reflected in education and public information. (2) States shall take effective measures, in consultation and cooperation with the indigenous peoples concerned, to combat prejudice and eliminate discrimination and to promote tolerance, understanding and good relations among indigenous peoples and all other segments of society.
 
-*pe teren* - demnitatea moldovenilor ce nu se considera români nu este respectată. Prejudecățile nu doar ca nu sunt combătute, ci sunt înrădăcinate și oficializate de către curicula școlară. Doctrina includerii Moldovenilor în români, prin limbă, istorie și literatură reflectă o tendință de indoctrinare bolnăvicioasă și consecventa a oficialilor ministerului. S-a ajuns pana la aceea ca nici copiii din România copiii nu mai învață demult istoria "românilor", însă responsabilii Ministerului Educației din Republica Moldova mențin aceasta ideologie rămânând probabil ultimii din lume, la sigur ultimii din Europa, cu asa o denumire a obiectului.  
+*pe teren* - demnitatea moldovenilor ce nu se considera români nu este respectată. Prejudecățile nu doar ca nu sunt combătute, ci sunt înrădăcinate și oficializate de către curricula școlară. Doctrina includerii Moldovenilor în români, prin limbă, istorie și literatură reflectă o tendință de îndoctrinare bolnăvicioasă și consecventă a oficialilor ministerului. S-a ajuns pana la aceea ca nici copiii din România copiii nu mai învață demult istoria "românilor", însă responsabilii Ministerului Educației din Republica Moldova mențin aceasta ideologie rămânând probabil ultimii din lume, la sigur ultimii din Europa, cu așa o denumire a obiectului.  
 
-> Art.31 (1) Indigenous peoples have the right to maintain, control, protect and develop their cultural heritage, traditional knowledge and traditional cultural expressions [...] oral traditions, literatures [...]. (2) In conjunction with indigenous peoples, States shall take effective measures to recognize and protect the exercise of these rights.
+> Art.31(1) Indigenous peoples have the right to maintain, control, protect and develop their cultural heritage, traditional knowledge and traditional cultural expressions [...] oral traditions, literatures [...]. (2) In conjunction with indigenous peoples, States shall take effective measures to recognize and protect the exercise of these rights.
 
-*pe teren* - expresiile populare și tradițiile moldovenești, utilizarea tradițională a denumirii limbii, etniei, poporului și națiunii moldovenești, asa cum s-a obișnuit și [dovezi scrise](https://dudnic.com/2020/06/08/moldovenesc.html) ale cărora le avem cel puțin din sec XVI, sunt sistematic înlocuite cu termenii de "român/esc", deoarece asa considera elita ministeriala ca ar fi, după punctul lor de vedere, mai corect. Denumirea limbii moldovenești, utilizata în decurs de cel puțin 5 secole este scoasa din uz contrar recensămintelor și opiniei majoritare publice. Denumirea etniei moldovenești este înlocuită cu etnie românească. Anume acest concept și sta la baza denumirii obiectului național de istorie, considerând aceasta ca parte a lupei contra trecutului sovietic devenit nepopular. Denumirea de etnie moldovenească și de limba moldovenească au devenit jertfe ale luptei elitelor științifice contra trecutului sovietic. Aceste clișee fără de alternativă sunt prezentate elevilor ca unicul adevăr. Astfel, nu doar minoritățile etnice din Republica Moldova sunt practic excluse din manualele de istorie, însă și majoritatea moldovenească este supusă unei indoctrinări metodice în decursul ultimilor decenii de independentă. 
+*pe teren* - expresiile populare și tradițiile moldovenești, utilizarea tradițională a denumirii limbii, etniei, poporului și națiunii moldovenești, așa cum s-a obișnuit și [dovezi scrise](https://dudnic.com/2020/06/08/moldovenesc.html) ale cărora le avem cel puțin din sec XVI, sunt sistematic înlocuite cu termenii de "român/esc", deoarece așa considera elita ministerială ca ar fi, după punctul lor de vedere, mai corect. Denumirea limbii moldovenești, utilizata în decurs de cel puțin 5 secole este scoasă din uz contrar recensămintelor și opiniei majoritare publice. Denumirea etniei moldovenești este înlocuită cu etnie românească. Anume acest concept și stă la baza denumirii obiectului național de istorie, considerând aceasta ca parte a luptei contra trecutului sovietic devenit nepopular. Denumirea de etnie moldovenească și de limba moldovenească au devenit jertfe ale luptei elitelor științifice contra trecutului sovietic. Aceste clișee fără de alternativă sunt prezentate elevilor ca unicul adevăr. Astfel, nu doar minoritățile etnice din Republica Moldova sunt practic excluse din manualele de istorie, însă și majoritatea moldovenească este supusă unei îndoctrinării metodice în decursul ultimelor decenii de independență. 
 
 * **Convenția ONU cu privire la drepturile copilului** ([din 20 noiembrie 1989](http://www.cdep.ro/pls/legis/legis_pck.htp_act_text?idt=28213), [United Nations Convention on the Rights of the Child](https://en.wikisource.org/wiki/United_Nations_Convention_on_the_Rights_of_the_Child))
-> Art.2 (1) Statele părți se angajează să respecte drepturile care sunt enunțate în prezenta Convenție și să le garanteze tuturor copiilor care țin de jurisdicția lor, fără nicio discriminare, indiferent de [...] opinia publică sau altă opinie a copilului sau a părinților sau a reprezentanților sai legali, de originea lor națională, etnică sau socială [...] de nașterea lor sau de altă situație.  
-> (2) Statele parți vor lua toate măsurile corespunzătoare astfel încât copilul să fie efectiv protejat împotriva oricărei forme de discriminare sau de sancțiuni motivate de situația juridică, activitățile, opiniile declarate sau convingerile părinților săi, ale reprezentanților săi legali sau ale membrilor familiei sale.  
-> Art.8 (1) Statele părți se angajează să respecte dreptul copilului de a-și păstra identitatea [...]
+> Art.2(1) Statele părți se angajează să respecte drepturile care sunt enunțate în prezenta Convenție și să le garanteze tuturor copiilor care țin de jurisdicția lor, fără nicio discriminare, indiferent de [...] opinia publică sau altă opinie a copilului sau a părinților sau a reprezentanților săi legali, de originea lor națională, etnică sau socială [...] de nașterea lor sau de altă situație.  
+> (2) Statele părți vor lua toate măsurile corespunzătoare astfel încât copilul să fie efectiv protejat împotriva oricărei forme de discriminare sau de sancțiuni motivate de situația juridică, activitățile, opiniile declarate sau convingerile părinților săi, ale reprezentanților săi legali sau ale membrilor familiei sale.  
+> Art.8(1) Statele părți se angajează să respecte dreptul copilului de a-și păstra identitatea [...]
 
-*pe teren* se constata că identitatea familiilor Moldovenești ce nu se considera române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care cedează locul identității pur moldovenești a acestor familii. Copiii de etnie româneasca sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în asa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect.
+*pe teren* se constata că identitatea familiilor Moldovenești ce nu se considera române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care cedează locul identității pur moldovenești a acestor familii. Copiii de etnie românească sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în așa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect.
 
 * Deschizând o paranteză, putem aminti și **Rezoluția 60/7 a Adunării Generale a ONU**, despre Memoria Holocaustului, care incita (punct 2) țările membre să elaboreze programe educative în acest sens. 
 
@@ -116,7 +117,9 @@ Prioritatea părinților la fel nu este luata în considerare: toți copiii indi
 > "În multe țări poate exista tendința din partea grupurilor de presiune, din partea unor segmente ale opiniei publice sau din partea politicienilor de a folosi istoria ca pe un mijloc de a induce un sentiment de superioritate și, în unele cazuri, de ură față de "ceilalți", fie că aceștia sunt state sau grupuri etnice minoritare"  
 [Raport CoE, "Consiliul Europei și istoria în școală", Ann Low-Beer, Strasbourg, 1997](https://rm.coe.int/1680494436)
 
-Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea tarii, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
+Istoria se studiază în toate statele europene. În majoritatea obiectul se numește "Istorie", în unele cazuri în denumire figurează și denumirea țării, însă în nicio țara (cel puțin din Europa) în afara Moldovei nu se specifica vreo denumire de etnie ([studiu](https://www.dudnic.com/2019/11/denumirea-obiectului-scolar-de-istorie.html)) ![Harta denumirii obiectului școlar de istorie în tarile Europei](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)
+Fig.3 Denumirea obiectului școlar de istorie în țările Europei
+
 
 Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
 
@@ -127,13 +130,13 @@ Dăm mai jos, o listă, non-exhaustivă, a convențiilor și textelor juridice a
 > (1) Orice persoană are dreptul la respectarea vieții sale private și de familie[...].  
 > (2) Nu este admis amestecul unei autorități publice în exercitarea acestui drept decât în măsura în care acesta este prevăzut de lege și constituie, într-o societate democratică, o măsură necesară pentru securitatea națională, siguranța publică, bunăstarea economică a țării, apărarea ordinii și prevenirea faptelor penale, protecția sănătății, a moralei, a drepturilor și a libertăților altora.
 
-*pe teren* observam implicarea brutala a statului în afacerile familiei. In particular, dreptul părinților de a educa copilul ca etnic moldovean este compromisă de ideologia impusa în manualele școlare conform cărora etnicii moldoveni sunt, de fapt, români. Si aceasta se exprima deja din denumirea cursului școlar integrat. 
+*pe teren* observam implicarea brutală a statului în afacerile familiei. În particular, dreptul părinților de a educa copilul ca etnic moldovean este compromisă de ideologia impusă în manualele școlare conform cărora etnicii moldoveni sunt, de fapt, români. Și aceasta se exprima deja din denumirea cursului școlar integrat. 
 
 > Art.9 *Libertatea de gândire, de conștiință și de religie*  
 > (1) Orice persoană are dreptul la libertate de gândire, de conștiință [...]; acest drept include libertatea de a-și schimba [...] convingerile, precum și libertatea de a-și manifesta [...] convingerea în mod individual sau colectiv, în public sau în particular, prin cult, învățământ, practici [...].  
 > (2) Nu este admis amestecul unei autorități publice în exercitarea acestui drept decât în măsura în care acesta este prevăzut de lege și constituie, într-o societate democratică, o măsură necesară pentru securitatea națională, siguranța publică, bunăstarea economică a țării, apărarea ordinii și prevenirea faptelor penale, protecția sănătății, a moralei, a drepturilor și a libertăților altora.
 
-*pe teren* observam ca libertatea gândirii este limitată de denumirea obiectului școlar de istorie, prin care se marchează teoria oficiala a "românismului". Aceasta teorie impusă nu are nicio interferentă cu securitatea națională, siguranța publica sau alte elemente enumerate în punctul 2 ale acestui articol. Respectiv, acest amestec al Statului limitează libertatea opiniei și libertatea gândirii copiilor din Republica Moldova. 
+*pe teren* observam ca libertatea gândirii este limitată de denumirea obiectului școlar de istorie, prin care se marchează teoria oficială a "românismului". Aceasta teorie impusă nu are nicio interferență cu securitatea națională, siguranța publică sau alte elemente enumerate în punctul 2 ale acestui articol. Respectiv, acest amestec al Statului limitează libertatea opiniei și libertatea gândirii copiilor din Republica Moldova. 
 
 > * Protocolul adițional (1)  
 > Art.2 *Dreptul la instruire*  
@@ -147,38 +150,38 @@ Dăm mai jos, o listă, non-exhaustivă, a convențiilor și textelor juridice a
 *pe teren* se constată că statul ignoră convingerile unei părți semnificative a populației care se declara moldoveni, ignoră concepțiile filozofice a multor părinți semnatari ai acestei petiții, care nu sunt de acord ca copii lor sa fie instruiți drept etnici români. Se atestă o deosebire evidentă bazată pe origine națională. Minoritățile etnice sunt cu desăvârșire absente în cărțile de istorie analizate de noi, cărți acreditate de către Ministerul Educației din Moldova. 
 
 * **Convenția-cadru pentru protecția minorităților naționale** ([md](http://www.anr.gov.ro/docs/legislatie/internationala/Conventia_Cadru_pentru_Protectia_Minoritatilor_Nationale.pdf), [Framework Convention for the Protection of National Minorities](https://www.coe.int/en/web/minorities/text-of-the-convention))
-> art.5(2) [...] părțile se vor abține de la orice politică ori practică având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.
+> Art.5(2) [...] părțile se vor abține de la orice politică ori practică având drept scop asimilarea persoanelor aparținând minorităților naționale împotriva voinței acestora și vor proteja aceste persoane împotriva oricărei acțiuni vizând o astfel de asimilare.
 
-*pe teren* se poate remarca ca Convenția nu interzice asimilarea *voluntară*, există dovezi că cetățenii Republicii Moldova sunt împotriva practicii etnocentrismului: de exemplu petiția ["Pentru Istoria Moldovei"](https://www.petitieonline.com/history-md) semnata de mii de oameni, atitudinile ce se pot vedea în comentariile la petiția în cauză unde semnatarii își exprima opiniile la aceasta tema._ 
+*pe teren* se poate remarca ca Convenția nu interzice asimilarea *voluntară*, există dovezi că cetățenii Republicii Moldova sunt împotriva practicii etnocentrismului: de exemplu petiția ["Pentru Istoria Moldovei"](https://www.petitieonline.com/history-md) semnată de mii de oameni, atitudinile ce se pot vedea în comentariile la petiția în cauză unde semnatarii își exprima opiniile la aceasta temă.
 
-> art.6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _îndeosebi în domeniile educației_...
+> Art.6(1) Părțile vor încuraja [...] toleranta și dialogul [...] dintre toate persoanele ce trăiesc pe teritoriul lor, indiferent de identitatea etnica, culturala, lingvistica[...], _îndeosebi în domeniile educației_...
 
-> art.7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gândire_...
+> Art.7 Părțile vor asigura respectarea drepturilor [...] la _libertatea de gândire_...
 
-> art.12 Părțile [...] vor lua masuri în domeniul educației și al cercetării, pentru a încuraja cunoașterea culturii, istoriei, limbii și religiei atât ale minorităților lor naționale, cit și ale majorității"
+> Art.12 Părțile [...] vor lua măsuri în domeniul educației și al cercetării, pentru a încuraja cunoașterea culturii, istoriei, limbii și religiei atât ale minorităților lor naționale, cit și ale majorității"
 
 *pe teren* sistemul educativ național a monopolizat studiul istoriei unei singure componente etnice naționale, care nu e nici măcar majoritară. 
 
-> art.20 In exercitarea drepturilor și libertăților [...] orice persoană aparținând unei minorități naționale va respecta [...] drepturile [...] majorității sau altor minorități naționale.
+> art.20 În exercitarea drepturilor și libertăților [...] orice persoană aparținând unei minorități naționale va respecta [...] drepturile [...] majorității sau altor minorități naționale.
  
 *pe teren* se constată ca persoanele din Republica Moldova care se identifică drept "români" au impus, pesemne, un monopol asupra sistemului educativ și asupra ideilor și convingerilor expuse în literatura didactică pentru elevi, aparținând atât celorlalte minorități, cât și a majorității - Moldovenești[v. legea minorităților] - a populației. Anume din această cauză, limba de stat a fost renumită de către Ministerul Educației în "română" din oficiala "moldovenească", în loc de "Istoria Moldovei" copiii învață "Istoria Românilor", iar obiectul de Literatură se numește și el "Literatura română", fără a consulta și asculta publicul larg și opiniile populației majoritare, exprimate prin recensămintele naționale.
 
-##### Recomandările Adunării Parlamentare a Consiliul Europei:
+##### Recomandările Adunării Parlamentare a Consiliul Europei
 
 * **Recomandarea 15 (2001) privind Predarea istoriei în Europa în secolul XXI** ([sursa MD](http://www.istorie-bucuresti.ro/e107_files/downloads/Documente%20scolare/Recomandarea%2015%20-2001%20-%20predarea%20istoriei%20in%20Europa%20in%20sec.21.pdf), [Recommendation Rec(2001)15 EN](https://search.coe.int/cm/Pages/result_details.aspx?ObjectID=09000016805e2c31))
 > Anexa 1. [...]  
 >- să facă posibilă la elevi dezvoltarea capacității intelectuale de a analiza și a interpreta
 informația istorică în mod critic și responsabil, pe calea dialogului, prin aflarea dovezilor istorice și prin dezbaterea deschisă, care să aibă la bază perspectivele multiple asupra istoriei, cu precădere în ceea ce privește aspectele controversate și sensibile;
->- să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă[];
+>- să permită cetățenilor Europei să își formeze și să își afirme propria identitate individuală și colectivă [...];
 
 *pe teren* putem constata următoarele: 
 - un subiect controversat și sensibil este _identitatea națională_. Ideea ca identitatea este "româna" se impune elevului direct din titlul manualului. Despre care analiza critică sau dialog este atunci vorba?
 - "cetățenii Europei" în Republica Moldova sunt denumiți, conform titlului manualului "români". Acest clișeu apare în fața copilului chiar și atunci când manualul este închis, direct de pe coperta. Despre care identitate "proprie" poate sa viseze un elev-cetățean ce se considera moldovean, nu și român? Acest clișeu, impus de unele cercuri academice naționaliste, la minister este considerat drept unicul corect și unicul promovat oficial în manualele școlare.
 
-> 2. Manipularea istoriei  
-Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranaționaliste, xenofobe sau a antisemitismului.
+> "2. Manipularea istoriei  
+Predarea istoriei nu trebuie să fie un instrument de manipulare în scop ideologic, de propagandă sau să fie utilizată pentru promovarea ideilor intolerantei, a celor ultranaționaliste, xenofobe sau a antisemitismului."
 
-*pe tern* putem constata următoarele: 
+*pe teren* putem constata următoarele: 
 - ideologia etniei "române" (promovate de cercurile ultranaționaliste academice și politice), se sugerează tânărului elev direct și fără ocolișuri, de pe însăși coperta manualului, promovând ideea că unica istorie ce se merita de învățat la nivel național este cel al etniei române, dovada faptului este că titlul manualului include unicul și singurul etnonim: "românilor" excluzând alte elemente etnice din contextul istoriei naționale a poporului multietnic al Republicii Moldova, inclusiv, și poate, în special, pentru elevii ce și-ar dori să afirme identitatea majoritară - "moldovenească", indiferent dacă o considera distinctă sau nu de cea "română". Așa idei "incorecte" sunt eradicate din start și încurajate de a fi privite cu ironie și dispreț, manifestând discriminarea lor, de unde și vine acest demers către autorități.
 
 Se promovează prin denumirea manualului de istorie idea că "național" - "istoria națională" - este echivalent cu "român" - "istoria românilor". Așadar, se ignora explicit opiniile majorității moldovenilor, exprimate în recensămintele naționale, privitor la identitatea lor națională - "moldovenească". 
@@ -191,8 +194,7 @@ Acest contrast între opinia naționalistă academică și realitatea factuală 
 
 * **Recomandarea 98/5 a Comitetului de Miniștri al Consiliului Europei vizând educația în ceea ce privește păstrarea moștenirii istorice** ([fr](http://geapolis.eu/Doc21.pdf), [Recommendation No. R(98)5](https://rm.coe.int/16804f1ca1)) menționează ca "una dintre misiunile educației este formarea tinerilor să respecte culturile în diversitatea lor, cetățenia și democrația", și că "moștenirea culturală este rezultatul contribuțiilor și schimburilor de la diferite origini și epoci"
 
-*pe teren* - dacă este vorba de "moștenirea comună", pai cât din conținutul manualului, atât și mai ales din titlu, nu trebuie sa fie exclusă moștenirea lăsată de alte grupuri etnice - aceasta lipsa este constatata cu tristețe la momentul actual răsfoind manualele apărute sub egida ministerului național al educației.
-
+*pe teren* - dacă este vorba de "moștenirea comună", pai cât din conținutul manualului, atât și mai ales din titlu, nu trebuie sa fie exclusă moștenirea lăsată de alte grupuri etnice - aceasta lipsa este constatată cu tristețe la momentul actual răsfoind manualele apărute sub egida ministerului național al educației.  
 Multilateralitatea nu este încurajată, ci se dă preferință unui singur punct de vedere asupra istoriei - toată informația - începând cu titlul manualului - se focalizează pe *etnocentrismul național român*, și toate originile sunt limitate la cultura și contribuția românilor, despre alte origini ale patrimoniului cultural al Republicii Moldova nu se pomenește fie ca se pomenește în forma reziduală. 
 
 * **Recomandarea CE 1283 (1996) privind istoria și învățarea istoriei în Europa** [sursa](http://www.istorie-bucuresti.ro/download.php?view.23), susține "necesitatea realizării unei înțelegeri reciproce și a unei încrederi mai profunde între popoare, în special prin realizarea unui curriculum de istorie care să elimine prejudecățile și stereotipurile și să sublinieze rolul influenței reciproce pozitive între diferite țări, religii și idei în cadrul dezvoltării istorice a Europei" 
@@ -202,12 +204,15 @@ Despre *întemeierea* Țărilor Moldovei și a Valahiei se spune (același manua
 Cum sa luptăm cu stereotipurile și falsul, când sărbătoarea oficială națională cu denumirea "Limba Noastră" (vezi hot. 433 a Sovietului Suprem al RSSM din 26-12-1990), sărbătorită pe 31 august, este descrisă (în pagina 47 a aceluiași manual) că ar fi având denumirea de "Limba Noastră cea Română"?!
 
 <img src="https://github.com/serge987/Moldova/blob/master/content/limba.jpg" alt="Manualul de istoria românilor" width="500"/>
+Fig.4 Pagină din manualul de istorie adăugând "cea Română" la denumirea oficială a sărbătorii naționale de 31 august
 
-* **Recomandarea nr. 1353** (1998) a Adunării parlamentare a Consiliului Europei privind accesul minorităților la educație școlară ([sursa EN](https://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=16579&lang=en)), prevede că "minoritățile ar trebui să poată să își exprime identitatea și să-și dezvolte educația, cultura, limba și tradițiile și că statele ar trebui să ia toate măsurile necesare în acest scop. Mai mult, acesta este singurul mod prin care Europa va putea păstra bogata sa diversitate culturală."
+* **Recomandarea nr. 1353** (1998) a Adunării parlamentare a Consiliului Europei privind accesul minorităților la educație școlară ([sursa EN](https://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=16579&lang=en)), prevede că "minoritățile ar trebui să poată să-și exprime identitatea și să-și dezvolte educația, cultura, limba și tradițiile și că statele ar trebui să ia toate măsurile necesare în acest scop. Mai mult, acesta este singurul mod prin care Europa va putea păstra bogata sa diversitate culturală."
 
 #### UE
 
-* **Memorandumul pentru educația permanentă**, elaborat de Uniunea Europeană în 2000 [sursa MD](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf), [A Memorandum on Lifelong Learning, EN](https://uil.unesco.org/i/doc/lifelong-learning/policies/european-communities-a-memorandum-on-lifelong-learning.pdf) stipulează (punct 2) ca "indivizii [...] trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". Acest principiu nu-și găsește reflexie nici în denumirea obiectului școlar, nici în conținutul manualelor de istorie, nici în curicula de istorie adoptata de Ministerul Educației. "Diversitatea" etnică în manuale și curicula se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplele de mai sus.
+* **Memorandumul pentru educația permanentă**, elaborat de Uniunea Europeană în 2000 [sursa MD](https://usarb.md/wp-content/uploads/2019/03/Memorandum-asupra-invatarii-permanente-din-30_10_2000_Bruxelles.pdf), [A Memorandum on Lifelong Learning, EN](https://uil.unesco.org/i/doc/lifelong-learning/policies/european-communities-a-memorandum-on-lifelong-learning.pdf) stipulează (punct 2) că "indivizii [...] trebuie să învețe să accepte diversitatea culturală, etnică și lingvistică". 
+
+*pe teren* - acest principiu nu-și găsește reflexie nici în denumirea obiectului școlar, nici în conținutul manualelor de istorie, nici în curricula de istorie adoptată de Ministerul Educației. "Diversitatea" etnică în manuale și curricula se rezumă la "român", iar în conținutul manualului nu prea găsim nici limba, nici cultura minorităților, și abia dacă în genere găsim pomenire de aceste minorități, cum am putut vedea în exemplele de mai sus.
 
 * **Tratatul de la Amsterdam** (1997) – permite adoptarea de către toate statele membre ale Comunității Europene a tuturor mijloacelor adecvate pentru a lupta împotriva discriminării pe motive de etnie sau convingeri;
 
@@ -226,15 +231,15 @@ Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminar
 (1) Statul are ca fundament unitatea poporului R. Moldova. R. Moldova este patria comună și indivizibilă a tuturor cetățenilor săi.
 (2) Statul recunoaște și garantează dreptul tuturor cetățenilor la păstrarea, la dezvoltarea și la exprimarea identității lor etnice[...]
 
-*pe teren* statul impune, prin educație, la nivel național, studierea literaturii românești și istoriei românilor, cu toate ca Românii nu reprezinta nici naționalitatea majoritară, nici etnie sau naționalitate oficială de stat. Limba oficială moldovenească (art.13 din Constituția RM), urmând aceeași tendință, este renumita și predată la copii ca "română".
+*pe teren* - statul impune, prin educație, la nivel național, studierea literaturii românești și istoriei românilor, cu toate ca Românii nu reprezinta nici naționalitatea majoritară, nici etnie sau naționalitate oficială de stat. Limba oficială moldovenească (art.13 din Constituția RM), urmând aceeași tendință, este renumita și predată la copii ca "română".
 
  * Art.16(2) "Toți cetățenii Republicii Moldova sînt egali în fața legii și a autorităților publice, fără deosebire de [...] naționalitate, origine etnică ..."
 
-*pe teren* - Românii sunt unicii istoria cărora se învață oficial de către școlile naționale.
+*pe teren* - românii sunt unicii istoria cărora se învață oficial de către școlile naționale.
 
  * Art.31(1) "Libertatea conștiinței este garantată. Ea trebuie să se manifeste în spirit de toleranță și de respect reciproc"
 
-*pe teren* libertatea conștiinței este limitata de ideologia românismului, predata oficial în manualele școlare. Lipsa de alternativă a ideologiei de stat nu favorizează dezvoltarea libertății conștiinței. Familiile în care punctul de vedere este diferit decât cel oficial sunt defavorizate fata de cele care se conformează acestuia, deoarece copiii din aceste familii nimeresc în situații confuze, și au nevoie de eforturi mai mari pentru a asimila materialul școlar.
+*pe teren* - libertatea conștiinței este limitata de ideologia românismului, predata oficial în manualele școlare. Lipsa de alternativă a ideologiei de stat nu favorizează dezvoltarea libertății conștiinței. Familiile în care punctul de vedere este diferit decât cel oficial sunt defavorizate fata de cele care se conformează acestuia, deoarece copiii din aceste familii nimeresc în situații confuze, și au nevoie de eforturi mai mari pentru a asimila materialul școlar.
 
 * **Legea cu privire la asigurarea egalității** (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
 > * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
@@ -264,34 +269,34 @@ Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminar
 
 > Art.6(4) Studierea limbii și literaturii moldovenești, precum și a istoriei Moldovei, în toate instituțiile de învăţămînt este obligatorie.
 
-*pe teren* istoria *Moldovei*, limba și literatura *moldovenească* nu se învață în școli, au fost înlocuite cu istoria *românilor*, limba și literatura *română*. 
+*pe teren* - istoria *Moldovei*, limba și literatura *moldovenească* nu se învață în școli, au fost înlocuite, de birocrații de la Minister, cu istoria *românilor*, limba și literatura *română*. 
 
 ### 2.3 Precedente juridice similare în lume
 
-* Brown vs. Board of Education ([EN](https://en.wikipedia.org/wiki/Brown_v._Board_of_Education), [RU](https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%83%D0%BD_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D0%B0_%D0%BF%D0%BE_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E)) - procesul juridic din SUA care a recunoscut ca anti-constituțională instruirea separată a albilor și negrilor. In aceste dezbateri a fost utilizata lucrarea psihologilor Kenneth B. Clark, Mamie Clark care demonstrau ca segregarea duce la dezvoltarea a complexelor și prejudecăților infantile. Se poate de tras paralele și cu educația din Republica Moldova, unde evidențierea etnicilor români în manualele școlare ar putea crea complexe la copii de alte etnii, inclusiv a majorității moldovene.
+* Brown vs. Board of Education ([EN](https://en.wikipedia.org/wiki/Brown_v._Board_of_Education), [RU](https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%83%D0%BD_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D0%B0_%D0%BF%D0%BE_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E)) - procesul juridic din SUA care a recunoscut ca anti-constituțională instruirea separată a albilor și negrilor. În aceste dezbateri a fost utilizată lucrarea psihologilor Kenneth B. Clark, Mamie Clark care demonstrau ca segregarea duce la dezvoltarea a complexelor și prejudecăților infantile. Se poate de tras paralele și cu educația din Republica Moldova, unde evidențierea etnicilor români în manualele școlare ar putea crea complexe la copii de alte etnii, inclusiv a majorității moldovene.
 
 * ECHR: Case of Kjeldsen, Busk Madsen and Pedersen v. Denmark ([source, EN](https://hudoc.echr.coe.int/eng#{%22itemid%22:[%22001-57509%22]})) despre refuzul de a urma cursul de educație sexuala a copiilor în Danemarca (refuzat de CEDO).
 
 ### 2.4 Legislația națională a alor state
-Definirea și interzicerea segregării etnice este prezenta în legislația mai multor tari a Europei. In [acest document, Annex 3. pag. 107](https://www.migpolgroup.com/wp-content/uploads/2020/04/Racial-discrimination-in-education-and-EU-equality-law.pdf) sunt rezumate definițiile segregării etnice în diferite state. 
+Definirea și interzicerea segregării etnice este prezentă în legislația mai multor țări a Europei. În [acest document, Annex 3. pag. 107](https://www.migpolgroup.com/wp-content/uploads/2020/04/Racial-discrimination-in-education-and-EU-equality-law.pdf) sunt rezumate definițiile segregării etnice în diferite state. 
 
-#### *Definition of segregation in education*
-* Bulgaria:  Article 5 and Additional Provision §1.6 Law on Protection Against Discrimination Racial segregation […] shall be deemed discrimination, [and] shall mean issuing an act, performing an
+#### *Definirea segregației în educație*
+* **Bulgaria**:  Article 5 and Additional Provision §1.6 Law on Protection Against Discrimination Racial segregation […] shall be deemed discrimination, [and] shall mean issuing an act, performing an
 action or omission to act, which leads to compulsory separation, differentiation or dissociation of persons based on their [...] ethnicity [...] .
-* Croatia: Article 5, (1) and (2) Anti-Discrimination Act Segregation shall […] deem to be discrimination […] meaning [...] a forced and systematic separation of persons on any of the grounds referred to in Article 1 paragraph 1 of [the Anti-discrimination Act]
-* Hungary: Article 10 (2) and 27 (3) Antidiscrimination law. Segregation is a behaviour aimed at separating individuals or a group of persons from other individuals or another group of persons in a comparable situation, based on a characteristic defined in [the anti-discrimination law].
-* UK: 
+* **Croatia**: Article 5, (1) and (2) Anti-Discrimination Act Segregation shall […] deem to be discrimination […] meaning [...] a forced and systematic separation of persons on any of the grounds referred to in Article 1 paragraph 1 of [the Anti-discrimination Act]
+* **Ungaria**: Article 10 (2) and 27 (3) Antidiscrimination law. Segregation is a behaviour aimed at separating individuals or a group of persons from other individuals or another group of persons in a comparable situation, based on a characteristic defined in [the anti-discrimination law].
+* **Marea Britanie**: 
 Equality Act 2010 Section 13 (1) and (5) A person (A) discriminates against another (B) if, because of a protected characteristic, A treats B less favourably than A treats or would treat others. If the protected characteristic is race, less favourable treatment includes segregating B from others.  
 NI Race Relations Order 1997, Art. 3(2) Race Relations Order Segregating a person from other persons on racial grounds is treating him less favourably than they are treated.
 
 #### 2.4.1 **România**
 
-În România vecină, odată cu aderarea tarii la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1) 
+În România vecină, odată cu aderarea țării la UE (2007), obiectul școlar de "Istoria Românilor" a fost "europenizat", stârnind valuri de nemulțumiri în lumea academică din țară [articol 03/02/2006](https://www.ziaruldeiasi.ro/iasi/laquo-istoria-romanilorraquo-va-disparea-ca-disciplina-scolara-la-liceu~ni3un1) 
 
 În al treilea raport despre România al ECRI (Comisia Europeană împotriva Rasismului și Intoleranței), adoptat pe 24 iunie 2005, se notează ([pag.81](https://rm.coe.int/third-report-on-romania-romanian-translation-/16808b5b92)): 
 > "ECRI notează că în ciuda măsurilor mai sus-menționate, pe care le întâmpină cu bucurie, rămân multe lucruri de făcut în domeniul educației. Organizații nonguvernamentale încă deplâng faptul că manualele școlare românești conțin stereotipuri și prejudecăți despre grupurile minoritare. Unele manuale, de exemplu, continuă să descrie sosirea în România a unor “hoarde de nomazi barbari care au venit dinspre est pentru a răspândi teroare", iar maghiarii sunt uneori descriși ca străini care au ocupat Transilvania. ECRI mai notează că numele cursului de istorie predat elevilor români este "Istoria românilor", și nu "Istoria României". S-ar părea de asemenea că deși cele mai multe referiri ofensatoare la adresa rromilor au fost șterse din manualele școlare, se acordă în continuare prea puțină atenție contribuției lor la dezvoltarea societății românești"
 
-Iată cum răspunde Ministerul Educației și Cercetării la aceste remarci ale ECRI - ([sursa](https://rm.coe.int/government-comments-on-the-third-report-on-romania-romanian-translatio/16808b5b9b)):
+Iată cum răspunde Ministerul Educației și Cercetării la remarcile ECRI ([sursa](https://rm.coe.int/government-comments-on-the-third-report-on-romania-romanian-translatio/16808b5b9b)):
 
 > "În ceea ce privește denumirea disciplinei „Istoria românilor”, și nu „Istoria României”, precizăm că acesta a fost stabilită imediat după anul 1989 și a ținut cont de anumite particularități ale istoriei naționale (denumirea statului –România - a apărut la jumătatea sec. al XIX-lea și, prin urmare, "Istoria României" ar include numai ultimul secol și jumătate). Ținând însă cont de recomandările Consiliului Europei, România a introdus din anul școlar 2004-2005, cursuri de istorie integrată, denumite „Istorie”. Odată cu introducerea noilor programe pentru clasele a VIII-a și a XII-a, în următorii ani va dispărea și sintagma "Istoria românilor". În noile programe vor fi introduse noi teme privind istoria minorităților din România și a minorității române în țările vecine."
 
@@ -308,9 +313,9 @@ Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin ca
 
 Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manualelor "Georg Eckert", prezentând cea de-a doua evaluare a manualelor de istorie integrată, a atras atenția că doar autorii manualelor pentru clasele a V-a și a VI-a au ținut cont de observațiile și sugestiile din primul raport și doar aceste manuale întrunesc calitățile unei lucrări didactice realizate după principiile integrării și multiperspectivităţii.
 
-Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fața Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului "Istoria Moldovei". El a propus organizarea unui referendum național, dar conducerea Moldovei au acceptat, ulterior, compromisul cu structurile europene: "Istoria - curs integrat". 
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fața Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului "Istoria Moldovei". El a propus organizarea unui referendum național, dar conducerea Moldovei au acceptat, ulterior, compromisul cu structurile europene: "Istoria - curs integrat".
 
-Astfel, în anii 2006-2009, în R. Moldova au fost ulitizate noile manuale de istorie integrată. Procese similare au loc și in România vecină.
+Astfel, în anii 2006-2009, în R. Moldova au fost utilizate noile manuale de istorie integrată. Procese similare au loc și în România vecină.
 
 Însa în 2010 după venirea la guvernare a forțelor politice de centru-dreapta Ministerul Educației din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
 
@@ -320,17 +325,23 @@ Astfel, în anii 2006-2009, în R. Moldova au fost ulitizate noile manuale de is
 
 Recent (în august 2020), grupul de inițiativă al prezentei petiții, a contactat specialiști ai institutului german "Institutul Georg Eckert - Institutul Leibniz pentru Cercetarea Internațională a manualelor", menționat mai sus, care i-au confirmat, că sunt, citez "perfect de acord că denumirea de 'Istoria românilor' este exclusivă și nu contribuie la o educație fără discriminare etnică, așa cum preconizează toate recomandările europene în acest sens".
 
-## 4. Concluzie și cerințe
+## 4. Cerințe
 
 Ținând cont de cele expuse mai sus, 
-- în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova, 
-- în numele poporului Republicii Moldova, reunit sub numele general de Moldoveni,
 
-*cerem* Ministerului Educației a:
+- în numele pluralismului de opinii și egalității tuturor etniilor/naționalităților din Republica Moldova,
+- în numele poporului Republicii Moldova, în măsura în care îl reprezentăm, reunit sub numele generic de Moldoveni,
 
-a) de-etniza (elimina factorul mono-etnic din) denumirea obiectului școlar de istorie națională, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" etc.
+**CEREM**
 
-b) concepe și prezenta un curriculum pentru obiectul de Istorie, care să elimine angajarea politică neobiectivă și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale din manualele școlare.
+- **Consiliului pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova**:
+  -  de a recunoaște că utilizarea unicului etnonim "românilor" în denumirea obiectului republican de istorie națională este discriminatorie, prin evidențierea unui singur grup etnic dintre cele locuitoare în Republica Moldova.
+
+- **Ministerului Educației**:
+
+  - de a de-etniza (elimina factorul mono-etnic din) denumirea obiectului școlar de istorie națională, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" etc.
+
+  - de a concepe și prezenta un curriculum pentru obiectul de Istorie, care să elimine angajarea politică neobiectivă și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale din manualele școlare.
 
 ## 5 Bibliografie
 * Council of Europe, the Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)

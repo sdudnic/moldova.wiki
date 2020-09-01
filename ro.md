@@ -17,7 +17,7 @@ Este un moment de profundă confuzie pentru părinții și elevii ce se consider
 
 Pe când în Republica Moldova există o *limbă oficială* consfințită în Constituția Republicii, în legislație nu se constată nicio *etnie oficială*.
 
-Componența etnică a populației Republicii Moldova, conform rezultatelor recensământului național, este prezentată în următorul tabel, în care aflăm cifrele oficiale ale recensământului populației din 2004 și 2014. Recensământul înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
+Recensămintele populației din anii 1989, 2004, 2014 arată ca majoritatea populației Republicii Moldova - 69-76% - se autoidentifică de naționalitate/etnie moldovenească. Componența națională/etnică a populației Republicii Moldova, este prezentată în următorul tabel, care prezintă cifrele oficiale ale Recensământului populației din anii 2004 și 2014. Recensămintele înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
 
 ![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 
@@ -304,17 +304,19 @@ Article 3 and 4 Ministry of Education Framework Order 6134/2016 Segregation is a
 
 Ministrul Educației, V. Ţvircun, a semnat în luna iulie 2006 un ordin prin care a introdus, începând cu 1 septembrie 2006, cursul de "istorie integrată", în curriculumul școlar în locul "Istoria românilor" și "Istoria universală".
 
-Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manualelor "Georg Eckert", prezentând cea de-a doua evaluare a manualelor de istorie integrată, a atras atenția că doar autorii manualului pentru clasa a VI-a au ținut cont de observațiile și sugestiile din primul raport și doar acest manual întrunește calitățile unei lucrări didactice realizate după principiile integrării și multiperspectivităţii.
+Stefan Ihrig, reprezentantul Institutului de Analiză Internațională a Manualelor "Georg Eckert", prezentând cea de-a doua evaluare a manualelor de istorie integrată, a atras atenția că doar autorii manualelor pentru clasele a V-a și a VI-a au ținut cont de observațiile și sugestiile din primul raport și doar aceste manuale întrunesc calitățile unei lucrări didactice realizate după principiile integrării și multiperspectivităţii.
 
-Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fața Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului ca “Istoria Moldovei”. El a acceptat, însă mai apoi s-a insistat pe compromis "Istoria - curs integrat". 
+Încercări de a modifica denumirea obiectului de istorie cu ajutorul Consiliului Europei au fost multiple, de către parlamentarii PCRM, în 2002, 2004, 2006. Moldova a fost susținută de Consiliul Europei sa accepte o varianta de compromis - "Istorie - curs integrat". Dl Stepaniuc Victor (în acea perioada în calitate de deputat și președinte al Comisiei parlamentare pentru cultură, știință, educație, tineret, sport și mijloace de informare în masă) a insistat în fața Secretarului General de atunci al Consiliului Europei, Dl Walter Schwimmer (diplomat austriac, secretarul general al CE între 1999-2004) pentru varianta denumirii obiectului "Istoria Moldovei". El a propus organizarea unui referendum național, dar conducerea Moldovei au acceptat, ulterior, compromisul cu structurile europene: "Istoria - curs integrat". 
 
-În 2010 Ministerul Educației din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
+Astfel, în anii 2006-2009, în R. Moldova au fost ulitizate noile manuale de istorie integrată. Procese similare au loc și in România vecină.
+
+Însa în 2010 după venirea la guvernare a forțelor politice de centru-dreapta Ministerul Educației din Moldova a restabilit denumirea obiectului în "Istoria Românilor".
 
 În 2012, Asociația Istoricilor și Politologilor PRO-Moldova, în frunte cu directorul executiv al acesteia, istoricul Sergiu Nazaria, se adresează cu o cerere la Curtea de Apel (CA) a RM prin care cer anularea ordinului Ministerului Educației privind introducerea în programele școlare a obiectului "Istoria Românilor". Curtea examinează cererea pe 7 septembrie și respinge acțiunea, considerând-o nefondată și care nu ține de competența ei. Asociația depune atunci un recurs la Curtea Supremă de Justiție acțiunile continua până în 2014, fără niciun rezultat. 
 
 În februarie 2020, la Chișinău s-a desfășurat Conferința internațională "Educația istorică în Moldova Independentă: experiența națională și internațională", organizată de Asociația Istoricilor și Politologilor "PRO-Moldova", în care s-a reiterat ca Moldova rămâne unicul stat în cu istorie monoetnică în școli.  
 
-Recent (în august 2020), grupul de inițiativă al acestei petiții, a contactat specialiști ai institutului german "Institutul Georg Eckert - Institutul Leibniz pentru Cercetarea Internațională a manualelor", menționat mai sus, care i-au confirmat, că sunt, citez "perfect de acord că denumirea de 'Istoria românilor' este exclusivă și nu contribuie la o educație fără discriminare etnică, așa cum preconizează toate recomandările europene în acest sens".
+Recent (în august 2020), grupul de inițiativă al prezentei petiții, a contactat specialiști ai institutului german "Institutul Georg Eckert - Institutul Leibniz pentru Cercetarea Internațională a manualelor", menționat mai sus, care i-au confirmat, că sunt, citez "perfect de acord că denumirea de 'Istoria românilor' este exclusivă și nu contribuie la o educație fără discriminare etnică, așa cum preconizează toate recomandările europene în acest sens".
 
 ## 4. Concluzie și cerințe
 

@@ -17,11 +17,13 @@ Este un moment de profundă confuzie pentru părinții și elevii ce se consider
 
 Pe când în Republica Moldova există o *limbă oficială* consfințită în Constituția Republicii, în legislație nu se constată nicio *etnie oficială*.
 
-Recensămintele populației din anii 1989, 2004, 2014 arată ca majoritatea populației Republicii Moldova - 69-76% - se autoidentifică de naționalitate/etnie moldovenească. Componența națională/etnică a populației Republicii Moldova din următorul tabel, prezintă cifrele oficiale ale Recensământului Național al populației din anii 2004 și 2014. Amintim că recensămintele înregistrează declarația personală a cetățenilor în ce privește apartenența lor etnică/naționalitatea, deci este vorba de autoidentificare: 
+Recensămintele populației din anii 1989, 2004, 2014 arată ca majoritatea populației Republicii Moldova - 69-76% - se autoidentifică de naționalitate/etnie moldovenească. Componența națională/etnică a populației Republicii Moldova din următorul tabel, prezintă cifrele oficiale ale Recensământului Național al populației din anii 2004 și 2014: 
 
 ![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 
 _Fig. 1 - Tabelul reprezentând diferite naționalități/etnii din Republica Moldova (sursa: Biroul Național de Statistică al Moldovei, statistica.md, Rezultatele recensământului populației din 2014)_
+
+Amintim că recensămintele înregistrează declarația personală a cetățenilor în ce privește apartenența lor etnică/naționalitatea, deci este vorba de autoidentificare - unica metodă modernă de determinare a apartenenței etnice a unui individ, luat în parte. Suma autoidentificarilor personale prezintă o metodă democratică, independentă, științific adaptată, de a identifica, a măsura cantitativ și de a analiza grupurile etnice din interiorul unei comunități. 
 
 Din tabel se vede că în cadrul ultimului recensământ, din 2014, Moldoveni s-au declarat 73.5% din cetățeni, români - 6.9%, ucraineni - 6.5%, găgăuzi - 4.5%, ruși - 4% etc. Subliniem ca este opinia directă, brută, declarată a cetățenilor. Nu este aplicat niciun filtru subiectiv a unor "experți" individuali, sau grupuri "științifice", politice, sau de altă natură.
 

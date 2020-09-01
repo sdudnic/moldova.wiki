@@ -339,11 +339,9 @@ Recent (în august 2020), grupul de inițiativă al prezentei petiții, a contac
 
 - **Ministerului Educației**, Guvernului și Parlamentului Republicii Moldova:
 
-  - de a de-etniza (elimina factorul mono-etnic din) denumirea obiectului școlar de istorie națională, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" etc.
-
-  - de a concepe și prezenta un curriculum pentru obiectul de Istorie, care să elimine angajarea politică neobiectivă și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale din manualele școlare.
-
-  - de a pune în funcție o baza normativă/juridică, care ar împiedica funcționarii publici, actuali sau viitori, de a utiliza formulări și alte metode discriminatorii, care ar pune în preferință, sau din contra, ar neglija, grupuri de cetățeni Moldovei, indiferent de apartenența lor etnică, națională, socială sau de alta natură, în cadrul educației publice de stat din Republica Moldova, pentru ca toți cetățenii acestui stat sa se simtă incluși, utili, și împliniți în statul nostru comun.
+  - **de a de-etniza** (elimina factorul mono-etnic din) **denumirea obiectului școlar de istorie** națională, luând ca exemplu oricare altă țară din Europa. Denumiri acceptate pot fi, de exemplu "Istoria", "Istoria și Geografia"; sau "Istoria națională", "Istoria Moldovei", "Istoria Republicii Moldova" etc.;
+  - **de a modifica prezentul curriculum** pentru obiectul de Istorie, pentru a elimina angajarea politică neobiectivă și monopolul unei ideologii etnocentrice din expunerea datelor și faptelor istoriei naționale din manualele școlare;
+  - de a pune în funcție o **bază normativ-juridică**, care ar împiedica funcționarii publici, actuali sau viitori, de a utiliza formulări și alte metode discriminatorii, care ar pune în preferință, sau din contra, ar neglija, grupuri de cetățeni ai R. Moldova, indiferent de apartenența lor etnică, națională, socială sau de altă natură, în cadrul educației publice de stat din Republica Moldova, pentru că toți cetățenii acestui stat sa se simtă incluși, utili, și împliniți în statul nostru comun.
 
 ## 5 Bibliografie
 * Council of Europe, the Fifth periodic report of the Republic of Moldova on the implementation of the framework convention for the protection of national minorities [(22 May 2019)](https://rm.coe.int/5th-sr-moldova-en/168094d328)
@@ -353,9 +351,13 @@ Recent (în august 2020), grupul de inițiativă al prezentei petiții, a contac
 * Mirela-Luminita Murgescu (2002): [Rewriting school textbooks as a tool of understanding and stability, Southeast European and Black Sea Studies, 2:1, 90-104](https://doi.org/10.1080/14683850208454674)
 <img src="https://github.com/serge987/Moldova/blob/master/content/murgescu.jpg" alt="Murgescu, 2002, Rewriting school textbooks" width="400"/>
 
+---
+---
 
+<p>
+<small>
 
-### PS. Cine poate influența situația
+PS. Cine poate influența situația
 
 Desigur, situația poate fi redresată de însuși Ministerul Educației, Culturii și Cercetării din Republica Moldova, în frunte cu Ministrul în funcție respectiv, în caz de analizare, înțelegere a problemei, și voinței de a contribui la o ameliorare. Ne vom adresa cu o varianta a acestei scrisori la Minister în ultimul rând, deoarece considerăm că ministerul nu va rămâne surd la argumentele grupului de inițiativă, ci va încerca să-i intimideze demersul.
 Conform Legii Învățământului și în limitele regulamentelor curente ale proiectului Guvernului
@@ -364,7 +366,7 @@ O adresare către Președintele Republicii Moldova a fost deja făcută în aces
 În cazul, foarte probabil, în care ministerul nu va considera aceasta întrebare drept prioritară, sau problematică, se va face o adresare la grupul de asociații ce lupta pentru egalitate în Europa "European Directory of Equality Bodies", agenția specializata a UE "European Union Agency for Fundamental Rights/Agence des droits fondamentaux de l'Union européenne", agențiile și departamentele specializate ale Consiliului Europei, Curții Europene pentru Drepturile Omului, OSCE, ONU, în paralel, pentru a influența Guvernul, și respectiv, Ministerul pentru a face pași în acest domeniu.
 Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom remarca că pentru a preveni orice încercări de presiuni din partea organismelor naționale asupra grupului de inițiativă, se va face apel inițial către organismele internaționale, și doar apoi la cele naționale:
 
-#### Internațional (pentru înregistrarea problemei, informare și influențare)
+Internațional (pentru înregistrarea problemei, informare și influențare)
 
 - ONU (Organizația Națiunilor Unite)
   - UNESCO
@@ -387,7 +389,7 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 - România
   - Consiliul Național pentru Combaterea Discriminării;
 
-#### Moldova (pentru suport)
+Moldova (pentru suport)
 
 * Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova;
 * Societatea Internațională a Drepturilor Omului, Secția din Republica Moldova;
@@ -404,16 +406,19 @@ Mai jos urmează o lista la care va fi/este/a fost adresat acest studiu. Vom rem
 * Fundația Est-Europeană
 * EUROCLIO - European Association of History Educators [site web](https://www.euroclio.eu/)
 
-#### Moldova (pentru a informa)
+Moldova (pentru a informa)
 
 * Guvernul Republicii Moldova (Prim Ministrul, Ministerul Educației, Culturii și Cercetării);
 * Parlamentul Republicii Moldova;
 * Președinția Republicii Moldova;
 
-## Proceduri
+Proceduri
 * petiție la [Consiliul pentru prevenirea și eliminarea discriminării și asigurarea egalității în Republica Moldova](http://egalitate.md/)
 * petiție la "Avocatul Poporului" [Ombudsmen in Moldova](http://ombudsman.md/)
 * petiție la Soros's ["Open Society Foundations"](https://www.opensocietyfoundations.org/contact) [ombudsperson](ombudsperson@opensocietyfoundations.org)
 * petiție la [UNESCO, FR](http://portal.unesco.org/fr/ev.php-URL_ID=15243&URL_DO=DO_TOPIC&URL_SECTION=201.html)
 * petiție la [Comitetul European al Drepturilor Sociale](https://www.coe.int/en/web/european-social-charter)
 * petiție la [CEDO](https://echr.coe.int/)
+
+</small>
+</p>

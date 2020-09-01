@@ -17,7 +17,7 @@ Este un moment de profundă confuzie pentru părinții și elevii ce se consider
 
 Pe când în Republica Moldova există o *limbă oficială* consfințită în Constituția Republicii, în legislație nu se constată nicio *etnie oficială*.
 
-Recensămintele populației din anii 1989, 2004, 2014 arată ca majoritatea populației Republicii Moldova - 69-76% - se autoidentifică de naționalitate/etnie moldovenească. Componența națională/etnică a populației Republicii Moldova, este prezentată în următorul tabel, care prezintă cifrele oficiale ale Recensământului populației din anii 2004 și 2014. Recensămintele înregistrează declarația cetățenilor Republicii Moldova în ce privește apartenența lor etnică/naționalitatea: 
+Recensămintele populației din anii 1989, 2004, 2014 arată ca majoritatea populației Republicii Moldova - 69-76% - se autoidentifică de naționalitate/etnie moldovenească. Componența națională/etnică a populației Republicii Moldova, prezentată în următorul tabel, prezintă cifrele oficiale ale Recensământului populației din anii 2004 și 2014. Amintim că recensămintele înregistrează declarația personală a cetățenilor în ce privește apartenența lor etnică/naționalitatea, deci este vorba de autoidentificare: 
 
 ![Tabelul reprezentând diferite naționalități/etnii din Republica Moldova](https://github.com/serge987/Moldova/blob/master/content/image.png?raw=true)
 

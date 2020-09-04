@@ -66,6 +66,8 @@ Definește ***discriminare rasială*** ca fiind
 
 * În **dreptul francez**, se indică, în [legea despre lupta contra discriminării și codul muncii](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000588617&categorieLien=id), că "Nico persoana nu poate fi înlăturată [...] din cauza originii, [...] apartenentei sau non-apartenentei, adevărate sau presupuse, la o etnie, națiune sau rasă".
 
+*pe teren* constatăm practic absența/înlăturarea tuturor etniilor din manualul de istorie națională, cu excepția celei române, exprimată prin simplul motiv ca despre ele aproape nu se pomenește nimic în conținutul acestor manuale, cum vom vedea mai jos. 
+
 * * *
 
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):

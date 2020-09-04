@@ -55,15 +55,16 @@ Existența unei ideologii de stat conform căreia moldovenii sunt români, și e
 
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965))
 
-Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
+Definește ***discriminare rasială*** ca fiind 
+> orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice.
 
 În particular, de aici putem conclude ca "discriminare rasială" poate fi definită și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
 
 *pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cât și în conținutul manualelor și a curriculei școlare, analizate mai jos. 
 
-* The People's Law Dictionary de Gerald și Kathleen Hill, definește [discriminarea](https://dictionary.law.com/Default.aspx?selected=532) ca "tratamentul inegal al persoanelor, dintr-un motiv care nu are nimic de-a face cu drepturile sau capacitatea legală";
+* **The People's Law Dictionary** de Gerald și Kathleen Hill, definește [discriminarea](https://dictionary.law.com/Default.aspx?selected=532) ca "tratamentul inegal al persoanelor, dintr-un motiv care nu are nimic de-a face cu drepturile sau capacitatea legală";
 
-* În dreptul francez, se indică, în [legea despre lupta contra discriminării și codul muncii](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000588617&categorieLien=id), că "Nico persoana nu poate fi înlăturată [...] din cauza originii, [...] apartenentei sau non-apartenentei, adevărate sau presupuse, la o etnie, națiune sau rasă".
+* În **dreptul francez**, se indică, în [legea despre lupta contra discriminării și codul muncii](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000588617&categorieLien=id), că "Nico persoana nu poate fi înlăturată [...] din cauza originii, [...] apartenentei sau non-apartenentei, adevărate sau presupuse, la o etnie, națiune sau rasă".
 
 * * *
 

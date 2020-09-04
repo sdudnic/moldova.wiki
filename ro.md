@@ -44,6 +44,29 @@ Familiile ce nu doresc să educe copiii în stilul Ministerului Educației sunt
 Existența unei ideologii de stat conform căreia moldovenii sunt români, și exprimarea acesteia prin denumirea obiectului școlar, favorizează un risc sporit de conflicte atât între părinți și copii, între părinți și profesori, cât și între copii ce se considera români, și cei ce nu se consideră, inducând în caz de conflicte confuzie și tensiune în clasele școlilor din Republică.
 
 ## 2. Cadrul legal
+### Preambul - Definirea discriminării
+* **Legea cu privire la asigurarea egalității** (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
+> * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
+> * _discriminare directă_ – tratarea unei persoane în baza oricăruia dintre criteriile prohibitive în manieră mai puțin favorabilă decât tratarea altei persoane într-o situație comparabilă;  
+> * _discriminare indirectă_ – orice prevedere, acțiune, criteriu sau practică aparent neutră care are drept efect dezavantajarea unei persoane față de o altă persoană în baza criteriilor stipulate de prezenta lege, în afară de cazul în care acea prevedere, acțiune, criteriu sau practică se justifică în mod obiectiv, printr-un scop legitim și dacă mijloacele de atingere a acelui scop sunt proporționale, adecvate și necesare;  
+> * _discriminare prin asociere_ – orice faptă de discriminare săvârșită împotriva unei persoane care, deși nu face parte dintr-o categorie de persoane identificată potrivit criteriilor stipulate de prezenta lege, este asociată cu una sau mai multe persoane aparținând unei astfel de categorii de persoane;  
+> * _segregare rasială_ – orice acțiune sau inacțiune care conduce direct sau indirect la separarea ori diferențierea persoanelor pe baza criteriilor de rasă, culoare, origine națională sau etnică;  
+> * _hărţuire_ – orice comportament nedorit care conduce la crearea unui mediu intimidant, ostil, degradant, umilitor sau ofensator, având drept scop sau efect lezarea demnității unei persoane pe baza criteriilor stipulate de prezenta lege;
+
+* **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965))
+
+Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
+
+În particular, de aici putem conclude ca "discriminare rasială" poate fi definită și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
+
+*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cât și în conținutul manualelor și a curriculei școlare, analizate mai jos. 
+
+* The People's Law Dictionary de Gerald și Kathleen Hill, definește [discriminarea](https://dictionary.law.com/Default.aspx?selected=532) ca "tratamentul inegal al persoanelor, dintr-un motiv care nu are nimic de-a face cu drepturile sau capacitatea legală";
+
+* În dreptul francez, se indică, în [legea despre lupta contra discriminării și codul muncii](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000588617&categorieLien=id), că "Nico persoana nu poate fi înlăturată [...] din cauza originii, [...] apartenentei sau non-apartenentei, adevărate sau presupuse, la o etnie, națiune sau rasă".
+
+* * *
+
 Următoarele documente naționale și internaționale sunt studiate presupunând încălcări din partea Ministerului (sursele către documente consultabile online sunt prezentate mai jos):
 
 ### 2.1 Legislația internațională
@@ -54,11 +77,7 @@ discriminării și o violare serioasă a drepturilor copiilor în cauză" [(surs
 #### ONU
 * **Convenția internațională privind eliminarea tuturor formelor de discriminare rasială** ([sursa](https://lege5.ro/Gratuit/he2damby/conventia-internationala-privind-eliminarea-tuturor-formelor-de-discriminare-rasiala-din-21121965))
 
-Definește ***discriminare rasială*** ca fiind "orice deosebire, excludere, restricție sau preferință întemeiată pe rasă, culoare, ascendență sau origine națională sau etnică, care are ca scop sau efect de a distruge sau compromite recunoașterea, folosința sau exercitarea, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale în domeniile politic, economic, social și cultural sau în oricare alt domeniu al vieții publice".
-
-În particular, de aici putem conclude ca "discriminare rasială" poate fi definită și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
-
-*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cât și în conținutul manualelor și a curriculei școlare, analizate mai jos. 
+În afara definiției "discriminării rasiale", din paragraful precedent, Convenția mai menționează: 
 
 > Art.4 Statele părți [...] se angajează [...] c)să nu permită autorităților publice sau instituțiilor publice, naționale sau locale să incite la discriminare rasială sau s-o încurajeze.
 
@@ -142,7 +161,7 @@ Dăm mai jos, o listă, non-exhaustivă, a convențiilor și textelor juridice a
 > Art.2 *Dreptul la instruire*  
 > Nimănui nu i se poate refuza dreptul la instruire. Statul, în exercitarea funcțiilor pe care și le va asuma în domeniul educației și învățământului, va respecta dreptul părinților de a asigura această educație și acest învățământ conform convingerilor lor religioase și filozofice.  
 > Art.14 *Interzicerea discriminării*  
-> Exercitarea drepturilor și libertăților recunoscute de prezenta Convenție trebuie să fie asigurată fără nicio deosebire bazată, în special, pe [...] limbă, [...], opinii [...], origine națională [...], apartenență la o minoritate națională [...] sau orice altă situație.
+> Exercitarea drepturilor și libertăților recunoscute de prezenta Convenție trebuie să fie asigurată fără nicio deosebire bazată, în special, pe [...] opinii [...], origine națională [...], apartenență la o minoritate națională [...]
 > * Protocolul nr. 12; Art.1 *Interzicerea generală a discriminării*
 > 1. Exercitarea oricărui drept prevăzut de lege trebuie să fie asigurată fără nicio discriminare bazată, în special, pe [...] limbă, opinii [...], origine națională[...], apartenența la o minoritate națională [...] sau oricare altă situație.  
 > 2. Nimeni nu va fi discriminat de o autoritate publică pe baza oricăruia dintre motivele menționate în paragraful 1.
@@ -220,6 +239,9 @@ Fig.4 Pagină din manualul de istorie adăugând "cea Română" la denumirea ofi
 * **Carta Drepturilor Fundamentale** a Uniunii Europene ([sursa](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:12012P/TXT&from=EN))
 Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminarea), 22 (diversitatea) și 24 (drepturile copilului la opinie).
 
+#### USA
+* [**Legislația statului Washington**](https://app.leg.wa.gov/RCW/default.aspx?cite=28A.230.020), impune școlilor următoarele restricții de curriculă: "Toate școlile generale vor oferi instrucțiuni de [...], geografie, istoria Statelor Unite, gramatică engleză, [...]", deci, dacă o scoală ar impune "istoria americanilor" în locul celei "a Statelor Unite", aceasta ar putea constitui un motiv de litigiu judiciar.
+
 ### 2.2 Legislația națională
 
 **Constituția Republicii Moldova** 
@@ -232,7 +254,7 @@ Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminar
 (1) Statul are ca fundament unitatea poporului R. Moldova. R. Moldova este patria comună și indivizibilă a tuturor cetățenilor săi.
 (2) Statul recunoaște și garantează dreptul tuturor cetățenilor la păstrarea, la dezvoltarea și la exprimarea identității lor etnice[...]
 
-*pe teren* - statul impune, prin educație, la nivel național, studierea literaturii românești și istoriei românilor, cu toate ca Românii nu reprezinta nici naționalitatea majoritară, nici etnie sau naționalitate oficială de stat. Limba oficială moldovenească (art.13 din Constituția RM), urmând aceeași tendință, este renumita și predată la copii ca "română".
+*pe teren* - statul impune, prin educație, la nivel național, studierea literaturii românești și istoriei românilor, cu toate că Românii nu reprezintă nici naționalitatea majoritară, nici etnie sau naționalitate oficială de stat. Limba oficială moldovenească (art.13 din Constituția RM), urmând aceeași tendință, este renumita și predată la copii ca "română".
 
  * Art.16(2) "Toți cetățenii Republicii Moldova sînt egali în fața legii și a autorităților publice, fără deosebire de [...] naționalitate, origine etnică ..."
 
@@ -241,14 +263,6 @@ Art. 14 (dreptul la educație potrivit propriilor convingeri), 21 (nediscriminar
  * Art.31(1) "Libertatea conștiinței este garantată. Ea trebuie să se manifeste în spirit de toleranță și de respect reciproc"
 
 *pe teren* - libertatea conștiinței este limitata de ideologia românismului, predata oficial în manualele școlare. Lipsa de alternativă a ideologiei de stat nu favorizează dezvoltarea libertății conștiinței. Familiile în care punctul de vedere este diferit decât cel oficial sunt defavorizate fata de cele care se conformează acestuia, deoarece copiii din aceste familii nimeresc în situații confuze, și au nevoie de eforturi mai mari pentru a asimila materialul școlar.
-
-* **Legea cu privire la asigurarea egalității** (nr. 121 din 25.05.2012 - [sursa](http://lex.justice.md/md/343361/)), definește următorii termeni: 
-> * _discriminare_ – orice deosebire, excludere, restricție ori preferință în drepturi și libertăți a persoanei sau a unui grup de persoane, precum și susținerea comportamentului discriminatoriu bazat pe criteriile reale, stipulate de prezenta lege sau pe criterii presupuse;  
-> * _discriminare directă_ – tratarea unei persoane în baza oricăruia dintre criteriile prohibitive în manieră mai puțin favorabilă decât tratarea altei persoane într-o situație comparabilă;  
-> * _discriminare indirectă_ – orice prevedere, acțiune, criteriu sau practică aparent neutră care are drept efect dezavantajarea unei persoane față de o altă persoană în baza criteriilor stipulate de prezenta lege, în afară de cazul în care acea prevedere, acțiune, criteriu sau practică se justifică în mod obiectiv, printr-un scop legitim și dacă mijloacele de atingere a acelui scop sunt proporționale, adecvate și necesare;  
-> * _discriminare prin asociere_ – orice faptă de discriminare săvârșită împotriva unei persoane care, deși nu face parte dintr-o categorie de persoane identificată potrivit criteriilor stipulate de prezenta lege, este asociată cu una sau mai multe persoane aparținând unei astfel de categorii de persoane;  
-> * _segregare rasială_ – orice acțiune sau inacțiune care conduce direct sau indirect la separarea ori diferențierea persoanelor pe baza criteriilor de rasă, culoare, origine națională sau etnică;  
-> * _hărţuire_ – orice comportament nedorit care conduce la crearea unui mediu intimidant, ostil, degradant, umilitor sau ofensator, având drept scop sau efect lezarea demnității unei persoane pe baza criteriilor stipulate de prezenta lege;
 
 * **Legea privind drepturile copilului** (nr. 338 din 15.12.1994 - [sursa](https://www.legis.md/cautare/getResults?doc_id=94939&lang=ro)):
 > * Art.3 Toți copiii sunt _egali_ în drepturi _fără deosebire de naționalitate, origine etnică_, sex, limbă, [...] convingeri...

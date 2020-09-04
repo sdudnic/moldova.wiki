@@ -60,7 +60,7 @@ Definește ***discriminare rasială*** ca fiind
 
 În particular, de aici putem conclude ca "discriminare rasială" poate fi definită și ca "preferință întemeiată pe origine națională sau etnică, ce are ca efect de a compromite, în condiții de egalitate, drepturile și libertățile fundamentale". 
 
-*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cât și în conținutul manualelor și a curriculei școlare, analizate mai jos. 
+*pe teren* se atestă că preferința etniei române de către Ministerul Educației în denumirea obiectului școlar de istorie, are ca efect compromiterea exercitării în condiții de egalitate a dreptului copiilor Republicii Moldova la descoperirea trecutului etniei/naționalității sale în cadrul spațiului comun al tuturor cetățenilor Republicii Moldova. <br>Aceasta "preferință" este atestată cât în denumirea manualului/obiectului școlar, cât și în conținutul manualelor și a curriculei școlare, analizate mai jos. 
 
 * **The People's Law Dictionary** de Gerald și Kathleen Hill, definește [discriminarea](https://dictionary.law.com/Default.aspx?selected=532) ca "tratamentul inegal al persoanelor, dintr-un motiv care nu are nimic de-a face cu drepturile sau capacitatea legală";
 

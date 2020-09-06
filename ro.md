@@ -111,11 +111,11 @@ Acest subiect poate constitui o încălcare a drepturilor etnice ale populației
 Am luat spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a textului din manual, se poate constata cu stupoare, că *cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparențe (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori* !
 
 <img src="https://github.com/serge987/Moldova/blob/master/content/cerbusca.jpg" alt="Manualul de istoria românilor" width="300"/>
-Fig.2 Un exemplu din manual de "istoria românilor"
+Fig.2 Un exemplu de statistică dintr-un manual de "istoria românilor"
 
 Statistică asemănătoare o regăsim și în [curricula liceală de istorie, 2019](https://mecc.gov.md/sites/default/files/iru_liceu.pdf), unde despre minorități nu se vorbește  deloc (eg. "ucrainean", "evreu", "bulgar" nu se întâlnește niciodată), cuvântul "moldovean/eni" se întâlnește doar o singură dată, "rus" doar cu referire la Imperiu, pe când "românesc/român" de sute de ori.  
 
-Prioritatea părinților la fel nu este luată în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc indoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
+Prioritatea părinților la fel nu este luată în considerare: toți copiii indiferent de opiniile părinților învață exclusiv despre români, respectiv are loc îndoctrinarea etnică a copiilor la școală, indiferent de poziția părinților expusă acasă, ducând copiii în confuzie și necesitatea de a alege între școală și părinți, în caz dacă opiniile respective diferă. 
 
 * **Declarația privind drepturile popoarelor indigene ale Adunării Generale a ONU** - [UN Declaration on the Rights of Indigenous Peoples, EN](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf) [RU](https://www.un.org/esa/socdev/unpfii/documents/DRIPS_ru.pdf)
 
@@ -150,7 +150,7 @@ Istoria se studiază în toate statele europene. În majoritatea obiectul se num
 Fig.3 Denumirea obiectului școlar de istorie în țările Europei
 
 
-Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalităţile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
+Pentru elevii cu vârste între 10 și 14 ani studiul istoriei este obligatoriu în toate școlile din Europa, iar diferențele apar în legătură cu momentul de debut al studiului (la 5, 7 sau 10 ani), precum și în ceea ce privește vârsta la care istoria devine obiect de studiu opțional (14, 15 sau 17 ani). Alte diferențe se referă la timpul de învățare alocat săptămânal (între 45 și peste 90 de minute), la forma – disciplinară sau integrată de studiu, precum și la modelul de construire al programelor școlare: liniar, concentric sau în spirală. Pe de altă parte, alte elemente comune înregistrate de studiul menționat se referă la tendințele comune cu privire la finalitățile studiului istoriei – înțelegerea de către elevi a lumii în care trăiesc, contribuția la dezvoltarea cetățeniei europene și la dezvoltarea gândirii critice, precum și la renunțarea la criteriul cronologic de organizare a conținuturilor în favoarea celui tematic (EUROCLIO, 2003, [link](http://hiphi.ubbcluj.ro/studii/Public/File/cursuri/suporturi_conversie/Didactica-istoriei_I.pdf)).
 
 Dăm mai jos o listă non-exhaustivă a convențiilor și textelor juridice ale Consiliului Europei, ce sunt subiect al posibilei încălcări de către Ministerul Educației:
 
@@ -171,7 +171,7 @@ Dăm mai jos o listă non-exhaustivă a convențiilor și textelor juridice ale 
 > Art.2 *Dreptul la instruire*  
 > Nimănui nu i se poate refuza dreptul la instruire. Statul, în exercitarea funcțiilor pe care și le va asuma în domeniul educației și învățământului, va respecta dreptul părinților de a asigura această educație și acest învățământ conform convingerilor lor religioase și filozofice.  
 > Art.14 *Interzicerea discriminării*  
-> Exercitarea drepturilor și libertăților recunoscute de prezenta Convenție trebuie să fie asigurată fără nicio deosebire bazată, în special, pe [...] opinii [...], origine națională [...], apartenență la o minoritate națională [...]
+> Exercitarea drepturilor și libertăților recunoscute de prezenta Convenție trebuie să fie asigurată fără nicio deosebire bazată, în special, pe [...], opinii [...], origine națională [...], apartenență la o minoritate națională [...].
 > * Protocolul nr. 12; Art.1 *Interzicerea generală a discriminării*
 > 1. Exercitarea oricărui drept prevăzut de lege trebuie să fie asigurată fără nicio discriminare bazată, în special, pe [...] limbă, opinii [...], origine națională[...], apartenența la o minoritate națională [...] sau oricare altă situație.  
 > 2. Nimeni nu va fi discriminat de o autoritate publică pe baza oricăruia dintre motivele menționate în paragraful 1.
@@ -252,18 +252,17 @@ Fig.4 Pagină din manualul de istorie adăugând "cea Română" la denumirea ofi
 
 * **Tratatul privind funcționarea Uniunii Europene** [(MD)](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex:12012E/TXT)
 
-> Art.10 În definirea și punerea în aplicare a politicilor și acțiunilor sale, Uniunea caută să combată orice discriminare pe motive de sex, rasă sau origine etnică[...].
-Art.19 Consiliul [...] poate lua măsurile necesare în vederea combaterii oricărei discriminări bazate pe sex, rasă sau origine etnică[...]. 
-Art.21(1) Se interzice discriminarea de orice fel, bazată pe motive precum [...] originea etnică sau socială, [...] convingerile, opiniile [...], apartenența la o minoritate națională, [...].
-(2) În domeniul de aplicare a tratatelor și fără a aduce atingere dispozițiilor speciale ale acestora, se interzice orice discriminare pe motiv de cetățenie.
-
->Art.24(1) Copiii [...] își pot exprima în mod liber opinia. Aceasta se ia în considerare în problemele care îi privesc, în funcție de vârsta și gradul lor de maturitate.
+> Art.10 În definirea și punerea în aplicare a politicilor și acțiunilor sale, Uniunea caută să combată orice discriminare pe motive de sex, rasă sau origine etnică[...].  
+Art.19 Consiliul [...] poate lua măsurile necesare în vederea combaterii oricărei discriminări bazate pe sex, rasă sau origine etnică[...].  
+Art.21(1) Se interzice discriminarea de orice fel, bazată pe motive precum [...] originea etnică sau socială, [...] convingerile, opiniile [...], apartenența la o minoritate națională, [...].  
+(2) În domeniul de aplicare a tratatelor și fără a aduce atingere dispozițiilor speciale ale acestora, se interzice orice discriminare pe motiv de cetățenie.  
+Art.24(1) Copiii [...] își pot exprima în mod liber opinia. Aceasta se ia în considerare în problemele care îi privesc, în funcție de vârsta și gradul lor de maturitate.  
 (2) În toate acțiunile referitoare la copii, indiferent dacă sunt realizate de autorități publice sau de instituții private, interesul superior al copilului trebuie să fie considerat primordial.
 
 * **Rezoluția Parlamentului European din 7 februarie 2018** referitoare la protecție și nediscriminare în ceea ce privește minoritățile în statele membre ale UE (2017/2937(RSP)) [EN](https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX:52018IP0032&qid=1599249280140&from=EN) indică că "discriminarea bazată pe originea etnică este menționată ca cea mai des întâlnită formă de discriminare"
 
 #### 3.1.5 USA
-* [**Legislația statului Washington**](https://app.leg.wa.gov/RCW/default.aspx?cite=28A.230.020), impune școlilor următoarele restricții de curriculă: "Toate școlile generale vor oferi instrucțiuni de [...], geografie, istoria Statelor Unite, gramatică engleză, [...]", deci, dacă o scoală ar impune "istoria americanilor" în locul celei "a Statelor Unite", aceasta ar putea constitui un motiv de litigiu judiciar.
+* [**Legislația statului Washington**](https://app.leg.wa.gov/RCW/default.aspx?cite=28A.230.020) impune școlilor următoarele restricții de curriculă: "Toate școlile generale vor oferi instrucțiuni de [...], geografie, istoria Statelor Unite, gramatică engleză, [...]", deci, dacă o scoală ar impune "istoria americanilor" în locul celei "a Statelor Unite", aceasta ar putea constitui un motiv de litigiu judiciar.
 
 ### 3.2 Legislația națională
 

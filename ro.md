@@ -136,7 +136,7 @@ Prioritatea părinților la fel nu este luată în considerare: toți copiii ind
 > (2) Statele părți vor lua toate măsurile corespunzătoare astfel încât copilul să fie efectiv protejat împotriva oricărei forme de discriminare sau de sancțiuni motivate de situația juridică, activitățile, opiniile declarate sau convingerile părinților săi, ale reprezentanților săi legali sau ale membrilor familiei sale.  
 > Art.8(1) Statele părți se angajează să respecte dreptul copilului de a-și păstra identitatea [...]
 
-*pe teren* se constată că identitatea familiilor Moldovenești ce nu se consideră române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care cedează locul identității pur moldovenești a acestor familii. Copiii de etnie românească sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în așa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect.
+*pe teren* se constată că identitatea familiilor Moldovenești ce nu se consideră române este înlocuită cu identitatea românească. Denumirea cursului oficial de istorie națională nu lasă dubii în aceasta privință: istoria este a "românilor", care preia locul identității pur moldovenești a acestor familii. Copiii de etnie românească sunt unicii etnia cărora apare în denumirea obiectului școlar obligatoriu, în așa fel copiii sunt puși în condiții inegale în timpul studiului acestui obiect.
 
 * Deschizând o paranteză, putem aminti și **Rezoluția 60/7 a Adunării Generale a ONU**, despre Memoria Holocaustului, care incita (punct 2) țările membre să elaboreze programe educative în acest sens. 
 

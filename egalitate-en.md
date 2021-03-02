@@ -1,30 +1,20 @@
-Initiative group
-For the History of Moldova
-Chișinău
-__ September 2020
-md-history@googlegroups.com
+`Initiative group`
+`For the History of Moldova`
+`Chișinău`
+`__ September 2020`
+`md-history@googlegroups.com`
 
 
 
-Council for Preventing and Eliminating Discrimination and
-Ensuring Equality
-in the Republic of Moldova
-blvd. Ștefan cel Mare și Sfînt nr. 180 off. 405
-MD-2004 Chișinau
-info@egalitate.md
+`Council for Preventing and Eliminating Discrimination and`
+`Ensuring Equality`
+`in the Republic of Moldova`
+`blvd. Ștefan cel Mare și Sfînt nr. 180 off. 405`
+`MD-2004 Chișinau`
+`info@egalitate.md`
 
 
-
-
-PETITION
-N 150/20
-for non-discrimination
-in the naming of national history
-of the Republic of Moldova
-
-
-
-
+### PETITION for non-discrimination in the naming of national history of the Republic of Moldova
 
 We, the undersigned, the Initiative Group “For the History of Moldova” (hereinafter the Group), ask the Council for Preventing and Eliminating Discrimination and Ensuring Equality in the Republic of Moldova (hereinafter the Council) to take the necessary steps such that the Ministry of Education, Culture and Research of the Republic of Moldova (hereinafter the Ministry of Education) renames the national school subject “History of Romanians” (or variants of names containing this phrase) in order to cease the practices of the ministry considered by the Group as ethnic discrimination.
 
@@ -32,7 +22,8 @@ We shall further provide the arguments that explain the Group’s position in th
 
 We shall only analyze the name of the subject as a source of discrimination, without expressing our opinion on the content of the textbooks, subject of a much more complex and subjective study. This study does not cover the content of history textbooks and is not intended to make any changes to thereto, although the petition’s authors would obviously want the textbooks to have a balanced content as well, highlighting objective facts, and not personal attitudes of the authors. The content of the textbooks, however, will be analyzed very briefly, in order to understand the background of the problem and to better explain the essence of the issue of the naming of the school object.
 We would like to point out that the petition is evolving, new materials being added all the time, the latest version, in the state's language being available online at https://github.com/sdudnic/moldova/wiki/ro
-1. General issues
+
+## 1. General issues
 It is a moment of deep confusion for the parents from the Republic of Moldova who consider themselves Jews, Moldovans, Ukrainians, Russians, Gagauzians, etc. when they have to explain to their children, from an early age, why they all need to learn a "history" dedicated exclusively to "romanians". In our opinion, the situation would be also confusing if this subject was called, for example, “History of Moldovans”, “History of Ukrainians” or “History of Romani” - in any of these cases the ethnic feelings of other ethnic groups would be hurt. They may feel as “separate” ethnicities, whose history does not deserve to be included in the name of a school subject for a reason or another.
 While in the Republic of Moldova there is an official language laid down in the Constitution of the Republic, there is no official ethnicity/nationality found in the legislation.
 
@@ -47,15 +38,16 @@ The table shows that during the last census, in 2014, 73.5% of population declar
 
 The Republic of Moldova remains the only country in Europe (probably in the world) with an ethnic element in the name of the school object of history. No other European country includes an ethnic element in the name of the school object of history. None. Not even Romania.
 
-2. Definitions
-2.1. Ethnicity and Nationality
+## 2. Definitions
+### 2.1. Ethnicity and Nationality
 In this document, we consider the notions of ethnicity and nationality as equivalent. This is because in national documents (birth certificates, national censuses, etc.) there is no difference between these notions, the principle being: one citizenship - several nationalities (ethnicities).
-2.2. Discrimination
+
+### 2.2. Discrimination
 We consider ethnic discrimination as including, but not exclusively, the preference/highlighting of a certain group of citizens over other groups of citizens based on ethnic/national criteria, which would have the effect of favoring this group over others, in expressing rights and fundamental human freedoms, in particular the right to inclusive education, the individual's right to decide which ethnic group it is or is not part of, the study of the common historical past, the recognition of the participation of individuals, and the ethnic groups they belong to, or considers that they are, in part, in shaping the past of the common state - the Republic of Moldova.
 
 We consider this definition to be appropriate to the following national and international or foreign legal texts:
 
-• The law on ensuring equality (no. 121 of 25.05.2012), defines the following terms:
+ * The law on ensuring equality (no. 121 of 25.05.2012), defines the following terms:
 discrimination - any difference, exclusion, restriction or preference in the rights and freedoms of the person or a group of persons, as well as the support of discriminatory behavior based on real criteria, stipulated by this law or on presumed criteria;
 direct discrimination - treating a person on the basis of any of the prohibitive criteria in a less favorable manner than treating another person in a comparable situation;
 indirect discrimination - any provision, action, criterion or seemingly neutral practice which has the effect of disadvantaging a person to another person on the basis of the criteria stipulated in this law, unless that provision, action, criterion or practice is justified in objectively, by a legitimate purpose and whether the means to achieve that purpose are proportionate, appropriate and necessary;
@@ -65,62 +57,63 @@ harassment - any unwanted behavior that leads to the creation of an intimidating
 
 • The International Convention on the Elimination of All Forms of Racial Discrimination defines racial discrimination as "any distinction, exclusion, restriction or preference based on race, color, ancestry or national or ethnic origin, which has as its object or effect the destruction or compromise of recognition, use or the exercise, on equal terms, of human rights and fundamental freedoms in the political, economic, social and cultural spheres or in any other field of public life."
 
-• The Romanian legislation uses, in the Government Ordinance no. 137/2000, on the prevention and sanctioning of all forms of discrimination, in Art.2, a similar definition, discrimination being "any difference, exclusion, restriction or preference, based on race, nationality, ethnicity, [...] beliefs, ... or any other criterion which has as its object or effect the restriction or removal of the recognition, use or exercise, on equal terms, of human rights and fundamental freedoms or of rights recognized by law, in the political, economic, social and cultural field or in any other field of public life" (emphasis added indicates common parts with the definition of discrimination in the petition)
+ * The Romanian legislation uses, in the Government Ordinance no. 137/2000, on the prevention and sanctioning of all forms of discrimination, in Art.2, a similar definition, discrimination being "any difference, exclusion, restriction or preference, based on race, nationality, ethnicity, [...] beliefs, ... or any other criterion which has as its object or effect the restriction or removal of the recognition, use or exercise, on equal terms, of human rights and fundamental freedoms or of rights recognized by law, in the political, economic, social and cultural field or in any other field of public life" (emphasis added indicates common parts with the definition of discrimination in the petition)
 
 In particular, we can conclude from this that "racial discrimination" can also be defined as "preference based on national or ethnic origin, which has the effect of restricting or removing the recognition, on an equal footing, of fundamental rights and freedoms".
 
 in fact it is attested that the preference of the Romanian ethnic group by the Ministry of Education in naming the school object of history has the effect of compromising the exercise on equal terms of rights of children of the Republic of Moldova to discover the past of its ethnicity/nationality in the common space of all citizens of the Republic of Moldova. As in the name or content of the national history textbook, the participation of other ethnic groups is significantly restricted, practically removed. This "preference" as well as "restriction" is attested both in the name of the textbook/school object, as well as in the content of the textbooks and the school curriculum, as we will see below.
 
-• In Romania, order no. 6134/2016 on the prohibition of school segregation in pre-university education units, Art.3, defines segregation as "a serious form of discrimination and has as a consequence the unequal access of children to a quality education, violation of the exercise of equal rights to education as well as human dignity"
+ * In Romania, order no. 6134/2016 on the prohibition of school segregation in pre-university education units, Art.3, defines segregation as "a serious form of discrimination and has as a consequence the unequal access of children to a quality education, violation of the exercise of equal rights to education as well as human dignity"
 
-• The People's Law Dictionary by Gerald and Kathleen Hill, defines discrimination as "unequal treatment of persons, on a ground that has nothing to do with rights or legal capacity";
+ * The People's Law Dictionary by Gerald and Kathleen Hill, defines discrimination as "unequal treatment of persons, on a ground that has nothing to do with rights or legal capacity";
 
 Non-Romanian ethnicities/nationalities are treated unequally in the name and content of the national history textbook, and this has nothing to do with the rights or legal capacity of those ethnic/national groups.
 
-• Under French law, the Anti-Discrimination Act and the Labor Code state that "No person shall be removed [...] on the grounds of origin, [...] affiliation or non-affiliation, true or presumed, to an ethnicity, nation or race".
+ * Under French law, the Anti-Discrimination Act and the Labor Code state that "No person shall be removed [...] on the grounds of origin, [...] affiliation or non-affiliation, true or presumed, to an ethnicity, nation or race".
 
 It can admittedly be observed, in practice, the absence/removal of all ethnic groups in the textbook of national history, the exception being the Romanian one, expressed by the mere fact that we have almost any mention on them in the content of these textbooks, as we will see below.
-2.3 Discriminated subjects
+
+## 2.3 Discriminated subjects
 Here are the subjects which, in the opinion of the working group, are discriminated by this name of the school subject:
 
-a) children, citizens of the Republic of Moldova, of national/ethnic minority, non-Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
-b) children, citizens of the Republic of Moldova, of national/ethnic majority (Moldovans), who do not consider themselves Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
-c) the possible discrimination analyzed covers the whole period this name of the school subject exists in the Republic of Moldova, with small exceptions, it is almost the whole period of independence of the Republic of Moldova. This means that discriminated subjects include not only current pupils, but also all pupils who have learned this subject since the 1990s.
-d) the families of the children referred to at point (a), as they are obliged to make an additional didactic effort within the family, and to explain to the children why they are not on the cover of the history textbook;
-e) the families of the children referred to at point (b). If the Moldovan family does not consider themselves Romanians, they are disadvantaged compared to families conforming to the state ideology, because they have to cope with the double didactic task and potential confrontation with possible conflicts between teachers, pupils and parents regarding this ideology;
-f) history teachers, who, regardless of their nationality and own opinion on this national subject, are obliged to teach history as seen on the cover of the textbook, namely the exclusive history of Romanians. How does a history teacher, who is not, or does not consider himself Romanian, feel about teaching the history of Romanians?
+ a) children, citizens of the Republic of Moldova, of national/ethnic minority, non-Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
+ b) children, citizens of the Republic of Moldova, of national/ethnic majority (Moldovans), who do not consider themselves Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
+ c) the possible discrimination analyzed covers the whole period this name of the school subject exists in the Republic of Moldova, with small exceptions, it is almost the whole period of independence of the Republic of Moldova. This means that discriminated subjects include not only current pupils, but also all pupils who have learned this subject since the 1990s.
+ d) the families of the children referred to at point (a), as they are obliged to make an additional didactic effort within the family, and to explain to the children why they are not on the cover of the history textbook;
+ e) the families of the children referred to at point (b). If the Moldovan family does not consider themselves Romanians, they are disadvantaged compared to families conforming to the state ideology, because they have to cope with the double didactic task and potential confrontation with possible conflicts between teachers, pupils and parents regarding this ideology;
+ f) history teachers, who, regardless of their nationality and own opinion on this national subject, are obliged to teach history as seen on the cover of the textbook, namely the exclusive history of Romanians. How does a history teacher, who is not, or does not consider himself Romanian, feel about teaching the history of Romanians?
 
 Families that do not want to educate their children in the style of the Ministry of Education are discriminated compared to other families that conform to the state ideology. Namely, the parents of non-Romanian Moldovans must make an additional didactic effort both to dispute the ideology imposed by the Ministry and to explain its point of view, which will be in constant competition with the ideas suggested by teachers and the history textbook. This creates unequal conditions for families conforming and non-conforming to the state ideology. This situation can be a source of additional potential tensions between Moldovan pupils and parents, between Moldovan pupils and teachers, and between Moldovan pupils and pupils who consider themselves Romanians.
 
 The existence of a state ideology according to which Moldovans are Romanians, and its expression through the name of the school subject, favours an increased risk of conflicts both between parents and children, between parents and teachers, and between children who consider themselves Romanians and those who do not consider as such, creating confusion and tension in the classrooms of the schools in case of any conflict.
 
-3. The legal framework
+# 3. The legal framework
 The following national and international documents have been studied for violations admitted by the Ministry (sources to documents available online are presented below):
 
-3.1 International legislation
+## 3.1 International legislation
 The segregation of children in schools is described by the Council of Europe as “the worst form of discrimination and a serious violation of the rights of the children concerned”. Although all Member States have taken on the responsibility to eliminate ethnic segregation in schools, the information from filed studies shows worryingly, not only that segregation persists, but also that at European level the percentage of segregated schools and classes has increased.
 
-3.1.1 UN
-• International Convention on the Elimination of All Forms of Racial Discrimination
+### 3.1.1 UN
+ * International Convention on the Elimination of All Forms of Racial Discrimination
 In addition to the definition of "racial discrimination" in the preceding paragraph, the Convention also mentions:
-Art.4 States Parties [...] undertake [...] c) not to permit public authorities or public institutions, national or local, to promote or incite racial discrimination.
+> Art.4 States Parties [...] undertake [...] c) not to permit public authorities or public institutions, national or local, to promote or incite racial discrimination.
 
-in fact, in parallel with education focused on Romanian identity (and especially, on the object of national history) there can be observed a proliferation of associations, groups and parties aimed at segregating Romanian ethnic groups within a Romanian nation state, various Russophobic demonstrations, in particular protests at the Russian embassies, at the separation line with the Transnistrian region, etc. The authors believe that ethnocentric education encourages the emergence in society of extremely negative feelings about some peoples or ethnicities, and positive/compassionate towards others.
+**in fact**, in parallel with education focused on Romanian identity (and especially, on the object of national history) there can be observed a proliferation of associations, groups and parties aimed at segregating Romanian ethnic groups within a Romanian nation state, various Russophobic demonstrations, in particular protests at the Russian embassies, at the separation line with the Transnistrian region, etc. The authors believe that ethnocentric education encourages the emergence in society of extremely negative feelings about some peoples or ethnicities, and positive/compassionate towards others.
 
-Art.7 commits the signatory states "to take immediate and effective measures in the fields of education, education, culture and information, to combat prejudices leading to racial discrimination and to promote understanding, tolerance and friendship between nations and racial or ethnic groups".
+> Art.7 commits the signatory states "to take immediate and effective measures in the fields of education, education, culture and information, to combat prejudices leading to racial discrimination and to promote understanding, tolerance and friendship between nations and racial or ethnic groups".
 
-• UNESCO Convention against Discrimination in Education 1960
-Art.3 In order to eliminate or prevent any discrimination [...], the States Parties undertake:
-a) to abrogate any statutory provisions and any administrative instructions and to discontinue any administrative practices which involve discrimination in education;
+ * UNESCO Convention against Discrimination in Education 1960
+> Art.3 In order to eliminate or prevent any discrimination [...], the States Parties undertake:
+ a) to abrogate any statutory provisions and any administrative instructions and to discontinue any administrative practices which involve discrimination in education;
 
 This article, used by the ECHR in the case of the Transnistrian teachers’ trial against Moldova and Russia for the case of Latin-script schools, can probably be applied in this case, if it is confirmed that the name given to the textbook by the Ministry of Education discriminates non-Romanians by excluding them, and favours the Romanians by offering them exclusivity to appear on the cover.
 
 This issue may be a violation of the ethnic rights of the population of the Republic of Moldova, and possibly a violation of children’s rights to a fair education.
 
-• Universal Declaration of Human Rights
-Art.26 (2): Education shall be directed to the full development of the human personality and to the strengthening of respect for human rights and fundamental freedoms. It shall promote understanding, tolerance and friendship among all nations and racial groups [...] (3) Parents have a prior right to choose the kind of education that shall be given to their children.
+ * Universal Declaration of Human Rights
+> Art.26 (2): Education shall be directed to the full development of the human personality and to the strengthening of respect for human rights and fundamental freedoms. It shall promote understanding, tolerance and friendship among all nations and racial groups [...] (3) Parents have a prior right to choose the kind of education that shall be given to their children.
 
-in fact, tolerance and friendship between peoples are not given due consideration, as the analyzed history textbook contains almost nothing about other nations. Everything is focused on the Romanian ethnicity, starting with the title and ending with the content. As for example the history textbook – “Istoria românilor și universala (History of Romanians and world history): Fourth grade textbook/Pavel Cerbușca; Ministry of Education of the Republic of Moldova - Ch.: Î.E.P. Știința, 2016”. After the lexical analysis of the text in the textbook, we have discovered with a certain amount of dismay that the word “Moldovan”/”Moldovans” is used 8 times, the word “Russian” 3 times (the Russian language, Russian armies and Russian writer), the words Ukraine, Ukrainian/Ukrainians, Jew, Bulgarian, Gypsy/Roma, Gagauz, German, Armenian are not used at all (!), while the word “Romanian” is used 92 times in various forms!
+**in fact**, tolerance and friendship between peoples are not given due consideration, as the analyzed history textbook contains almost nothing about other nations. Everything is focused on the Romanian ethnicity, starting with the title and ending with the content. As for example the history textbook – “Istoria românilor și universala (History of Romanians and world history): Fourth grade textbook/Pavel Cerbușca; Ministry of Education of the Republic of Moldova - Ch.: Î.E.P. Știința, 2016”. After the lexical analysis of the text in the textbook, we have discovered with a certain amount of dismay that the word “Moldovan”/”Moldovans” is used 8 times, the word “Russian” 3 times (the Russian language, Russian armies and Russian writer), the words Ukraine, Ukrainian/Ukrainians, Jew, Bulgarian, Gypsy/Roma, Gagauz, German, Armenian are not used at all (!), while the word “Romanian” is used 92 times in various forms!
 
 
 Fig. 2 An example of statistics of a textbook of the “History of Romanians”
@@ -129,10 +122,10 @@ Similar statistics can be found in the high school curriculum on history, 2019, 
 
 No consideration is given to parents’ priority: all children learn exclusively about Romanians regardless of the opinions of their parents. Respectively, school promotes ethnic indoctrination of children regardless of the position of their parents exposed at home, thus confusing children and imposing them to choose between school and parents, if those opinions differ.
 
-• Declaration on the Rights of Indigenous Peoples of the UN General Assembly
-Art.14 (2) Indigenous individuals, particularly children, have the right to all levels and forms of education of the State without discrimination. (3) States shall, in conjunction with indigenous peoples, take effective measures, in order for indigenous individuals, particularly children, including those living outside their communities, to have access, when possible, to an education in their own culture and provided in their own language.
+ * Declaration on the Rights of Indigenous Peoples of the UN General Assembly
+> Art.14 (2) Indigenous individuals, particularly children, have the right to all levels and forms of education of the State without discrimination. (3) States shall, in conjunction with indigenous peoples, take effective measures, in order for indigenous individuals, particularly children, including those living outside their communities, to have access, when possible, to an education in their own culture and provided in their own language.
 
-in fact, notwithstanding the results of national censuses, the Ministry imposes nationalist clichés on the indigenous population statistically declared explicitly as “Moldovans”, imposing the ethnonim “Romanian” in the name of the subject of history. We shall note that the same clichés are applied to national subjects of language (according to Art.13 of the Constitution declared as “Moldovan”), and literature, but these are not currently the subject of this petition.
+**in fact**, notwithstanding the results of national censuses, the Ministry imposes nationalist clichés on the indigenous population statistically declared explicitly as “Moldovans”, imposing the ethnonim “Romanian” in the name of the subject of history. We shall note that the same clichés are applied to national subjects of language (according to Art.13 of the Constitution declared as “Moldovan”), and literature, but these are not currently the subject of this petition.
 
 Art.15 (1) Indigenous peoples have the right to the dignity and diversity of their cultures, traditions, histories and aspirations which shall be appropriately reflected in education and public information. (2) States shall take effective measures, in consultation and cooperation with the indigenous peoples concerned, to combat prejudice and eliminate discrimination and to promote tolerance, understanding and good relations among indigenous peoples and all other segments of society.
 
@@ -393,12 +386,4 @@ to recognize that the use of the only ethnonym “Romanians” in the name of th
 
 This Petition is signed by the
 - members of the initiative group of the petition “For the History of Moldova” (annex 1),
-- to which are joined (annex 2) the signatures, 1557 in number, of the signatories of the online petition (web address: https://www.petitieonline.com/history-md)
-
-
-
-
-Made in Chisinau, on September XX, 2020   
-
-
-petition "for the History of Moldova" N 150/20
+- to which are joined (annex 2) the signatures, 15XX in number, of the signatories of the online petition (web address: https://www.petitieonline.com/history-md)

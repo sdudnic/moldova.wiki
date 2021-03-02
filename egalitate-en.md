@@ -1,20 +1,4 @@
-`Initiative group`
-`For the History of Moldova`
-`Chișinău`
-`__ September 2020`
-`md-history@googlegroups.com`
-
-
-
-`Council for Preventing and Eliminating Discrimination and`
-`Ensuring Equality`
-`in the Republic of Moldova`
-`blvd. Ștefan cel Mare și Sfînt nr. 180 off. 405`
-`MD-2004 Chișinau`
-`info@egalitate.md`
-
-
-### PETITION for non-discrimination in the naming of national history of the Republic of Moldova
+# Discrimination and the naming of National History in the Republic of Moldova
 
 We, the undersigned, the Initiative Group “For the History of Moldova” (hereinafter the Group), ask the Council for Preventing and Eliminating Discrimination and Ensuring Equality in the Republic of Moldova (hereinafter the Council) to take the necessary steps such that the Ministry of Education, Culture and Research of the Republic of Moldova (hereinafter the Ministry of Education) renames the national school subject “History of Romanians” (or variants of names containing this phrase) in order to cease the practices of the ministry considered by the Group as ethnic discrimination.
 

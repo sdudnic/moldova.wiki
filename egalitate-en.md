@@ -60,12 +60,17 @@ It can admittedly be observed, in practice, the absence/removal of all ethnic gr
 ## 2.3 Discriminated subjects
 Here are the subjects which, in the opinion of the working group, are discriminated by this name of the school subject:
 
- a) children, citizens of the Republic of Moldova, of national/ethnic minority, non-Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
- b) children, citizens of the Republic of Moldova, of national/ethnic majority (Moldovans), who do not consider themselves Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
- c) the possible discrimination analyzed covers the whole period this name of the school subject exists in the Republic of Moldova, with small exceptions, it is almost the whole period of independence of the Republic of Moldova. This means that discriminated subjects include not only current pupils, but also all pupils who have learned this subject since the 1990s.
- d) the families of the children referred to at point (a), as they are obliged to make an additional didactic effort within the family, and to explain to the children why they are not on the cover of the history textbook;
- e) the families of the children referred to at point (b). If the Moldovan family does not consider themselves Romanians, they are disadvantaged compared to families conforming to the state ideology, because they have to cope with the double didactic task and potential confrontation with possible conflicts between teachers, pupils and parents regarding this ideology;
- f) history teachers, who, regardless of their nationality and own opinion on this national subject, are obliged to teach history as seen on the cover of the textbook, namely the exclusive history of Romanians. How does a history teacher, who is not, or does not consider himself Romanian, feel about teaching the history of Romanians?
+a) **children**, citizens of the Republic of Moldova, of national/ethnic **minority**, non-Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
+
+b) **children**, citizens of the Republic of Moldova, of national/ethnic **majority **(Moldovans), who do not consider themselves Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
+
+c) the possible discrimination analyzed covers the whole period this name of the school subject exists in the Republic of Moldova, with small exceptions, it is almost the whole period of independence of the Republic of Moldova. This means that discriminated subjects include not only current pupils, but also all pupils who have learned this subject since the 1990s.
+ 
+d) **the families** of the children referred to at point (a), as they are obliged to make an additional didactic effort within the family, and to explain to the children why they are not on the cover of the history textbook;
+ 
+e) the families of the children referred to at point (b). If the Moldovan family does not consider themselves Romanians, they are disadvantaged compared to families conforming to the state ideology, because they have to cope with the double didactic task and potential confrontation with possible conflicts between teachers, pupils and parents regarding this ideology;
+ 
+f) history teachers, who, regardless of their nationality and own opinion on this national subject, are obliged to teach history as seen on the cover of the textbook, namely the exclusive history of Romanians. How does a history teacher, who is not, or does not consider himself Romanian, feel about teaching the history of Romanians?
 
 Families that do not want to educate their children in the style of the Ministry of Education are discriminated compared to other families that conform to the state ideology. Namely, the parents of non-Romanian Moldovans must make an additional didactic effort both to dispute the ideology imposed by the Ministry and to explain its point of view, which will be in constant competition with the ideas suggested by teachers and the history textbook. This creates unequal conditions for families conforming and non-conforming to the state ideology. This situation can be a source of additional potential tensions between Moldovan pupils and parents, between Moldovan pupils and teachers, and between Moldovan pupils and pupils who consider themselves Romanians.
 

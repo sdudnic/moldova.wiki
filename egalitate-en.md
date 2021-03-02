@@ -262,11 +262,11 @@ drawn up by the European Union in 2000, states that (point 2) “individuals [..
 
 allows all Member States of the European Community to take all appropriate action to combat discrimination based on ethnic origin or belief;
 
- - The European Union Charter of Fundamental Rights
+ - **The European Union Charter of Fundamental Rights**
 
 > Art. 14 (Right to education according to one’s own convictions), 21 (Non-discrimination), 22 (Diversity) and 24 (Child’s right to opinion).
 
- - Treaty on the Functioning of the European Union (MD)
+ - **Treaty on the Functioning of the European Union (MD)**
 
 > Art.10 In defining and implementing its policies and actions, the Union shall seek to combat any discrimination based on sex, racial or ethnic origin [...].
 > Art.19 The Council [...] may take the necessary measures to combat any discrimination based on sex, race or ethnic origin [...].

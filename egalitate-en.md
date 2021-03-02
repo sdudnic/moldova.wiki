@@ -27,21 +27,26 @@ The Republic of Moldova remains the only country in Europe (probably in the worl
 In this document, we consider the notions of ethnicity and nationality as equivalent. This is because in national documents (birth certificates, national censuses, etc.) there is no difference between these notions, the principle being: one citizenship - several nationalities (ethnicities).
 
 ## 2.2. Discrimination
-We consider ethnic discrimination as including, but not exclusively, the preference/highlighting of a certain group of citizens over other groups of citizens based on ethnic/national criteria, which would have the effect of favoring this group over others, in expressing rights and fundamental human freedoms, in particular the right to inclusive education, the individual's right to decide which ethnic group it is or is not part of, the study of the common historical past, the recognition of the participation of individuals, and the ethnic groups they belong to, or considers that they are, in part, in shaping the past of the common state - the Republic of Moldova.
+
+We consider **ethnic discrimination** as including, but not exclusively, the preference/highlighting of a certain group of citizens over other groups of citizens based on ethnic/national criteria, which would have the effect of favoring this group over others, in expressing rights and fundamental human freedoms, in particular the right to inclusive education, the individual's right to decide which ethnic group it is or is not part of, the study of the common historical past, the recognition of the participation of individuals, and the ethnic groups they belong to, or considers that they are, in part, in shaping the past of the common state - the Republic of Moldova.
 
 We consider this definition to be appropriate to the following national and international or foreign legal texts:
 
- * The law on ensuring equality (no. 121 of 25.05.2012), defines the following terms:
-discrimination - any difference, exclusion, restriction or preference in the rights and freedoms of the person or a group of persons, as well as the support of discriminatory behavior based on real criteria, stipulated by this law or on presumed criteria;
+ * The Moldovan **law on ensuring equality** (no. 121 of 25.05.2012), defines the following terms:
+
+_discrimination_ - any difference, exclusion, restriction or preference in the rights and freedoms of the person or a group of persons, as well as the support of discriminatory behavior based on real criteria, stipulated by this law or on presumed criteria;
 direct discrimination - treating a person on the basis of any of the prohibitive criteria in a less favorable manner than treating another person in a comparable situation;
-indirect discrimination - any provision, action, criterion or seemingly neutral practice which has the effect of disadvantaging a person to another person on the basis of the criteria stipulated in this law, unless that provision, action, criterion or practice is justified in objectively, by a legitimate purpose and whether the means to achieve that purpose are proportionate, appropriate and necessary;
-discrimination by association - any act of discrimination committed against a person who, although not part of a category of persons identified according to the criteria stipulated by this law, is associated with one or more persons belonging to such a category of persons;
+
+_indirect discrimination_ - any provision, action, criterion or seemingly neutral practice which has the effect of disadvantaging a person to another person on the basis of the criteria stipulated in this law, unless that provision, action, criterion or practice is justified in objectively, by a legitimate purpose and whether the means to achieve that purpose are proportionate, appropriate and necessary;
+
+_discrimination by association_ - any act of discrimination committed against a person who, although not part of a category of persons identified according to the criteria stipulated by this law, is associated with one or more persons belonging to such a category of persons;
 racial segregation - any action or inaction that leads directly or indirectly to the separation or differentiation of persons based on criteria of race, color, national or ethnic origin;
-harassment - any unwanted behavior that leads to the creation of an intimidating, hostile, degrading, humiliating or offensive environment, with the purpose or effect of harming a person's dignity based on the criteria stipulated by this law;
 
- * The International Convention on the Elimination of All Forms of Racial Discrimination defines racial discrimination as "any distinction, exclusion, restriction or preference based on race, color, ancestry or national or ethnic origin, which has as its object or effect the destruction or compromise of recognition, use or the exercise, on equal terms, of human rights and fundamental freedoms in the political, economic, social and cultural spheres or in any other field of public life."
+_harassment _- any unwanted behavior that leads to the creation of an intimidating, hostile, degrading, humiliating or offensive environment, with the purpose or effect of harming a person's dignity based on the criteria stipulated by this law;
 
- * The Romanian legislation uses, in the Government Ordinance no. 137/2000, on the prevention and sanctioning of all forms of discrimination, in Art.2, a similar definition, discrimination being "any difference, exclusion, restriction or preference, based on race, nationality, ethnicity, [...] beliefs, ... or any other criterion which has as its object or effect the restriction or removal of the recognition, use or exercise, on equal terms, of human rights and fundamental freedoms or of rights recognized by law, in the political, economic, social and cultural field or in any other field of public life" (emphasis added indicates common parts with the definition of discrimination in the petition)
+ * **The International Convention on the Elimination of All Forms of Racial Discrimination** defines racial discrimination as "any distinction, exclusion, restriction or preference based on race, color, ancestry or national or ethnic origin, which has as its object or effect the destruction or compromise of recognition, use or the exercise, on equal terms, of human rights and fundamental freedoms in the political, economic, social and cultural spheres or in any other field of public life."
+
+ * The **Romanian legislation** uses, in the Government Ordinance no. 137/2000, on the prevention and sanctioning of all forms of discrimination, in Art.2, a similar definition, discrimination being "any difference, exclusion, restriction or preference, based on race, nationality, ethnicity, [...] beliefs, ... or any other criterion which has as its object or effect the restriction or removal of the recognition, use or exercise, on equal terms, of human rights and fundamental freedoms or of rights recognized by law, in the political, economic, social and cultural field or in any other field of public life" (emphasis added indicates common parts with the definition of discrimination in the petition)
 
 In particular, we can conclude from this that "racial discrimination" can also be defined as "preference based on national or ethnic origin, which has the effect of restricting or removing the recognition, on an equal footing, of fundamental rights and freedoms".
 
@@ -62,7 +67,7 @@ Here are the subjects which, in the opinion of the working group, are discrimina
 
 a) **children**, citizens of the Republic of Moldova, of national/ethnic **minority**, non-Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
 
-b) **children**, citizens of the Republic of Moldova, of national/ethnic **majority **(Moldovans), who do not consider themselves Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
+b) **children**, citizens of the Republic of Moldova, of national/ethnic **majority** (Moldovans), who do not consider themselves Romanians, as they are excluded from the name of the textbook, in favour of Romanians;
 
 c) the possible discrimination analyzed covers the whole period this name of the school subject exists in the Republic of Moldova, with small exceptions, it is almost the whole period of independence of the Republic of Moldova. This means that discriminated subjects include not only current pupils, but also all pupils who have learned this subject since the 1990s.
  

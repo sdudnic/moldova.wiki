@@ -309,16 +309,16 @@ imposes the following curriculum restrictions on schools: "All general schools w
 
  - **Law no. 121 of 25.05.2012 on equality**
 
-has already been mentioned above with the definition of discrimination. Other points in this law mention:
- Serious forms of discrimination are:
-    a) promoting or practicing discrimination by public authorities;
-    b) supporting discrimination through the media;
-    c) placing discriminatory messages and symbols in public places;
-    d) discrimination of persons on the basis of two or more criteria;
-    e) discrimination committed by two or more persons;
-    f) discrimination committed two or more times;
-    g) discrimination committed against a group of persons;
-    h) racial segregation.
+has already been mentioned above with the definition of discrimination. Other points in this law mention:  
+ Serious forms of discrimination are:  
+    a) promoting or practicing discrimination by public authorities;  
+    b) supporting discrimination through the media;  
+    c) placing discriminatory messages and symbols in public places;  
+    d) discrimination of persons on the basis of two or more criteria;  
+    e) discrimination committed by two or more persons;  
+    f) discrimination committed two or more times;  
+    g) discrimination committed against a group of persons;  
+    h) racial segregation.  
 
 **in fact** the Ministry of Education, highlights a single ethnic/national group, on the cover of textbooks, which appear in the classrooms of national schools, in public libraries, etc.
 There are also many media outlets, for which the segregation of people of one ethnicity in various republican and extra-republican political projects has become the norm. One of the main causes of these marginal behaviors is the national education of young citizens, who are inspired by history to build a future, whose uniqueness is indisputable and whose alternative is not analyzed by the history education system.

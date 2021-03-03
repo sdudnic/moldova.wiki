@@ -1,7 +1,7 @@
 # Studiu: Discriminare în denumirea obiectului școlar de istorie națională în R. Moldova 
 în contextul diversității și egalității etnice a elevilor
 
-> Documentul, original în limba moldovenească, va fi tradus în [rusă](ru), [engleză](en) și [franceză](fr), după finalizarea originalului. 
+> Documentul, original în limba moldovenească, va fi tradus în [rusă](ru), [engleză](egalitate-en) și [franceză](fr), după finalizarea originalului. 
 
 ### Preambul
 Acest document reprezintă un studiu la obiectul discriminării etnice a elevilor din școlile Republicii Moldova de către Ministerul Educației. Ministerul impune, în curriculumul școlar, un obiect obligatoriu pentru toți elevii din Republica Moldova - "Istoria Românilor..." - numit în cinstea unei singure etnii, reclamată de 6,9% din populația țării la ultimul recensământ național. Se vor analiza istoricul, situația actuala, legislația națională si internațională, în domeniu, practica altor state.

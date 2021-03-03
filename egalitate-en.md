@@ -141,7 +141,7 @@ Art. 8 (1) States Parties undertake to respect the right of the child to preserv
 
 History is studied in all the european states. In most cases the object is called "History", in some cases the name also includes the name of the country, but in no country (at least in Europe), except Moldova, is any ethnic name specified:
 
-![The name of the school object of history in the countries of Europe](https://1.bp.blogspot.com/-t7isTU3M-cg/XdgojmtC-WI/AAAAAAABI-4/d5hZZtU6GKQFoiW0GSUwlF0N1Ep-WVXQwCLcBGAsYHQ/s1600/%2521ro.png)  
+![The name of the school object of history in the countries of Europe](https://www.petitions.net/uploads/images/!en.png)  
 
 _Fig.3_ The name of the school object of history in the countries of Europe
 

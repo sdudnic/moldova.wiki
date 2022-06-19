@@ -43,15 +43,24 @@ Amintesc ca aceasta întrebare este data de presupușii experți în discriminar
 #### 3) poate denumirea discipline școlare "Istoria românilor" să fie analizată în contextul unei forme de discriminare atât timp, cât programul de studii include istoria locală, istoria națională, regională și universală, inclusiv culturile minorităților naționale în localități dens populate de reprezentanții acestor minorități?
 Autorii au multe de spus și la acest subiect. Însă suntem conștienți, ca dacă noi nu de trei ani nu obținem o decizie de prezenta a discriminării în doua cuvinte ce constituie denumirea manualului, în ce mileniu vom obține ceva în ce constituie conținutul întreg al unui manual de istorie? Doua cuvinte la subiect: nu totul ce declara ministerul învățământului despre "inclusivitatea" teoretica a cursului de istorie trebuie de crezut fără a face verificări pe teren. Am luat spre exemplu la conținutul unui manual de istorie - "Istoria românilor și universală: Man. pentru cl. a IV-a / Pavel Cerbușca; Min. Educației al Rep. Moldova - Ch.: Î.E.P. Știința, 2016". După analiza lexicală a textului din manual, se poate constata cu stupoare, că cuvântul "moldovean"/"moldoveni" în manual se întâlnește de 8 ori, cel "rus" are trei aparențe (limba "rusă", "oștile ruse" și "scriitor rus"), cuvintele "ucrain/ean/eni", "evreu", "bulgar", "țigan/rom", "găgăuz", "neamț", "armean" nu se întâlnesc niciodată(!), pe când cuvântul "român" se întâlnește sub diverse forme de 92 ori ! Acest exemplu și altele se regăsește în petiția noastră pentru istoria Moldovei, și daca autorii acestor întrebări s-ar fi ostenit sa o citească în integralitate, probabil nu ar fi apărut asa întrebări către deputați, și de când lucrul Consiliului pentru nediscriminare a trecut pe spatele sărmanilor deputați, care și asa au mult pe capu lor, sa-mi fie iertata ironia.
 
-#### 4) dacă denumirea actuală a disciplinei școlare "Istoria românilor" poate fi considerată drept o segregare etnică în domeniul educației?
+#### 4-6) dacă denumirea actuală a disciplinei școlare "Istoria românilor" poate fi considerată 
+ - drept o segregare etnică în domeniul educației? 
+ - ca aducând atingere demnității persoanelor aparținând altor etnii, decât celei române? 
+ - ca promovând ideea superiorități unei etniei vizate?
 aici as dori sa întreb expertul în discriminare care a pus aceasta întrebare de când "segregare etnica" este divizata în domenii. Iarăși, dacă mult-stimabilii experți care pun asa întrebări ar fi citit petiția noastră în integralitate, ar fi știut ca ECRI (Comisia Europeană împotriva Rasismului și Intoleranței) au făcut remarci României în acest context menționând "că numele cursului de istorie predat elevilor români este 'Istoria românilor', și nu 'Istoria României' și care a fost ulterior respectiv schimbata. Nu as dori repet citatele din petiția noastră, însă din întrebări se înțelege, ca textul petiției nu a fost studiat cu rigoarea necesara pentru expertiza (dacă, în genere, a fost citit)
-
-#### 5) dacă denumirea actuală a disciplinei școlare "Istoria românilor" poate fi considerată ca aducând atingere demnității persoanelor aparținând altor etnii, decât celei române? 
-
-#### 6) dacă denumirea actuală a disciplinei școlare "Istoria românilor" poate fi considerată ca promovând ideea superiorități unei etniei vizate?
  
 #### 7) consensul european în privința denumirii disciplinei constituie un argument fondat pe măsură să atragă necesitatea adoptării aceleiași abordări?
+
 Aceasta ultima întrebare _este_ pertinenta. Aici deputații parlamentari se pot pronunța, având competentele necesare: dacă nicio alta țară europeană nu mai numește obiectul în stil mono-etnic (inclusiv România), ar trebui sau nu Republica Moldova să se alinieze la acest capitol cu Europa, sau avem o situație unică care ar îndreptăți o ideologie de stat promovata de minister la acest capitol.
 
-Acest comportament îl considerăm și îl vom trata ca abuz de putere sau/și obstrucționarea justiției, deoarece blocarea deliberata a petiției în cadrul Consiliului obstrucționează procedurile ulterioare și rezultatele la care se așteaptă petiționarii.
+### Obstrucționarea justiției
+Acțiunile, sau, mai degrabă, inacțiunea Consulului prejudiciază inițiativa noastră, a petiționarilor, ne zădărnicește eforturile, și limitează speranțele unei inițiative similare pe viitor în acest format a cetățenilor Republicii Moldova, precum și drepturile eventualelor victime enumerate. Acesta stagnare a lucrurilor pentru a nu evalua, se poate califica într-o țara europeana drept Obstrucționarea justiției, ca exemplu în Romania OJ este înscrisă în Codul Penal și se tratează ca atare. Obstrucționarea justiției nu poate fi acceptabilă într-o țara în care respectarea statului de drept trebuie este o prioritate. 
+
+### Concluzii și observații
+
+Analizând textele trimise de către Consiliu, suntem nevoiți sa constatam următoarele : 
+a) Consilierii (dacă și au studiat textul petiției care le-a fost adresata) fie nu l-au studiat destul de minuțios, fie nu sunt destul de competenți ca grup ca sa poată formula o decizie în acest sens. 
+b) Consilierii nu au generat decât întrebări, reformulate din petiție, nicio analiza nu pare sa fi fost făcută, cel putin, din toate răspunsurile lor nicio analiza nu a fost constatata, nicio noua informație adusa. 
+c) Cauzele acestora pot fi diverse, de la eșecul cadrelor alese pentru a studia întrebările pentru care nu au capacitați, până la tărăgănarea cointeresata a acestei întrebări. 
+d) indiferent de cauze, situația nu poate continua asa, noi acest comportament îl considerăm și îl vom trata ca abuz de putere sau/și obstrucționarea justiției, deoarece blocarea deliberata a petiției în cadrul Consiliului obstrucționează procedurile ulterioare și rezultatele la care se așteaptă petiționarii.
  
